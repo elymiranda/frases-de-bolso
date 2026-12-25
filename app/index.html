@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Frases de bolso</title>
+  <meta name="theme-color" content="#14161c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Frases de bolso</h1>
+    <button id="btn-config" class="icone" aria-label="Opções">⚙︎</button>
+  </header>
+
+  <nav id="modos" aria-label="Momentos"></nav>
+
+  <main>
+    <article id="cartao" aria-live="polite">
+      <p id="frase">Escolha um momento.</p>
+      <p id="autor"></p>
+    </article>
+
+    <div id="controles">
+      <button id="btn-favorita" class="icone" aria-label="Favoritar">☆</button>
+      <button id="btn-tocar" class="principal" aria-label="Tocar">▶</button>
+      <button id="btn-proxima" class="icone" aria-label="Próxima frase">⏭</button>
+    </div>
+
+    <label id="sequencia"><input type="checkbox" id="chk-sequencia"> Tocar em sequência</label>
+    <p id="contador"></p>
+  </main>
+
+  <dialog id="config">
+    <h2>Opções</h2>
+    <label><input type="checkbox" id="chk-pesadas"> Mostrar frases pesadas</label>
+    <label>Pausa entre frases em sequência
+      <select id="sel-pausa">
+        <option value="3">3 s</option>
+        <option value="6" selected>6 s</option>
+        <option value="12">12 s</option>
+        <option value="20">20 s</option>
+      </select>
+    </label>
+    <label>No modo Dormir, parar depois de
+      <select id="sel-timer">
+        <option value="0">não parar</option>
+        <option value="10">10 min</option>
+        <option value="20" selected>20 min</option>
+        <option value="40">40 min</option>
+      </select>
+    </label>
+    <button id="btn-fechar">Fechar</button>
+  </dialog>
+
+  <audio id="player" preload="auto"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

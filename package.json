@@ -1,0 +1,10 @@
+{
+  "name": "frases-de-bolso",
+  "private": true,
+  "type": "module",
+  "description": "Frases do Notion com voz, separadas por momento.",
+  "scripts": {
+    "sincronizar": "node scripts/sincronizar.mjs",
+    "app": "npx --yes serve app"
+  }
+}

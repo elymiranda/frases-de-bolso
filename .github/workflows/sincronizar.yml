@@ -1,0 +1,45 @@
+name: Sincronizar frases do Notion
+
+on:
+  schedule:
+    - cron: '17 9 * * *' # todo dia às 06:17 de Fortaleza
+  workflow_dispatch: # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sincronizar
+  cancel-in-progress: false
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar ffmpeg (para salvar em MP3)
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+
+      - name: Gerar áudios das frases novas
+        run: node scripts/sincronizar.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Publicar mudanças
+        run: |
+          git config user.name "frases-de-bolso[bot]"
+          git config user.email "frases-de-bolso@users.noreply.github.com"
+          git add app
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Atualiza frases e áudios ($(date +%Y-%m-%d))"
+            git push
+          fi
