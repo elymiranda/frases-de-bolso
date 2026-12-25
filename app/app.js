@@ -31,7 +31,7 @@ let estado = {
   baralho: [],
   atual: null,
   sequencia: false,
-  esperaProxima: null,
+  tocandoPausa: false,
   fimDoTimer: null,
 };
 
@@ -72,12 +72,20 @@ function mostrar(frase) {
 
 function tocar() {
   if (!estado.atual) return;
+  estado.tocandoPausa = false;
   player.src = `audios/${estado.atual.audio}`;
   player.play().catch(() => {});
 }
 
+// A pausa entre frases é um áudio de silêncio, não um setTimeout: com a tela
+// desligada o navegador congela timers, mas segue tocando áudio sem parar.
+function tocarPausa() {
+  estado.tocandoPausa = true;
+  player.src = `silencio-${estado.pausa}.mp3`;
+  player.play().catch(() => {});
+}
+
 function avancar({ tocarDepois = true } = {}) {
-  clearTimeout(estado.esperaProxima);
   mostrar(proximaFrase());
   if (tocarDepois) tocar();
 }
@@ -109,7 +117,7 @@ $('modos').append(...MODOS.map((m) => {
 $('btn-tocar').addEventListener('click', () => {
   if (!player.paused) { player.pause(); return; }
   if (!estado.atual) avancar();
-  else if (player.src && player.currentTime > 0 && !player.ended) player.play();
+  else if (!estado.tocandoPausa && player.src && player.currentTime > 0 && !player.ended) player.play();
   else tocar();
   if (estado.sequencia && estado.modo === 'serenidade' && estado.timer) {
     estado.fimDoTimer = Date.now() + estado.timer * 60000;
@@ -132,23 +140,32 @@ $('chk-sequencia').addEventListener('change', (e) => {
     ? Date.now() + estado.timer * 60000 : null;
 });
 
-player.addEventListener('play', atualizarBotaoTocar);
-player.addEventListener('pause', atualizarBotaoTocar);
-player.addEventListener('ended', () => {
+player.addEventListener('play', () => {
   atualizarBotaoTocar();
-  if (!estado.sequencia) return;
+  if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+});
+player.addEventListener('pause', () => {
+  atualizarBotaoTocar();
+  if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
+});
+// Tudo encadeado pelo fim de cada áudio, para funcionar em segundo plano.
+player.addEventListener('ended', () => {
+  if (estado.tocandoPausa) { avancar(); return; }
+  if (!estado.sequencia) { atualizarBotaoTocar(); return; }
   if (estado.fimDoTimer && Date.now() > estado.fimDoTimer) {
     estado.sequencia = false;
     $('chk-sequencia').checked = false;
+    atualizarBotaoTocar();
     return;
   }
-  estado.esperaProxima = setTimeout(() => avancar(), estado.pausa * 1000);
+  tocarPausa();
 });
 
 if ('mediaSession' in navigator) {
   navigator.mediaSession.setActionHandler('play', () => player.play());
   navigator.mediaSession.setActionHandler('pause', () => player.pause());
   navigator.mediaSession.setActionHandler('nexttrack', () => avancar());
+  navigator.mediaSession.setActionHandler('stop', () => { estado.sequencia = false; $('chk-sequencia').checked = false; player.pause(); });
 }
 
 // Opções

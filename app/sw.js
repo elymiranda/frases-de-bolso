@@ -1,6 +1,7 @@
 // Guarda o app e os áudios já ouvidos no aparelho, para abrir rápido e funcionar offline.
-let VERSAO = 'frases-de-bolso-v1';
-let BASE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icone.svg'];
+let VERSAO = 'frases-de-bolso-v2'; // v2: áudios com silêncio no início
+let BASE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icone.svg',
+  'silencio-3.mp3', 'silencio-6.mp3', 'silencio-12.mp3', 'silencio-20.mp3'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSAO).then((c) => c.addAll(BASE)).then(() => self.skipWaiting()));

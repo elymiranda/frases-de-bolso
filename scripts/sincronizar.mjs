@@ -206,7 +206,8 @@ async function main() {
       if (temFfmpeg) {
         let temp = `${destino}.tmp.wav`;
         await writeFile(temp, wav);
-        await exec('ffmpeg', ['-y', '-loglevel', 'error', '-i', temp, '-ac', '1', '-b:a', '64k', destino]);
+        // Meio segundo de silêncio no início: sem ele, celulares e fones Bluetooth costumam engolir a primeira sílaba.
+        await exec('ffmpeg', ['-y', '-loglevel', 'error', '-i', temp, '-af', 'adelay=500:all=1,apad=pad_dur=0.3', '-ac', '1', '-b:a', '64k', destino]);
         await unlink(temp);
       } else {
         await writeFile(destino, wav);
