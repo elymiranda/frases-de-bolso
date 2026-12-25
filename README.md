@@ -36,7 +36,7 @@ Em **Actions → Sincronizar frases do Notion → Run workflow**. Cada execuçã
 ### 4. Publicar o app (Cloudflare Pages + Access)
 1. Em https://dash.cloudflare.com → *Workers & Pages* → *Create* → *Pages* → *Connect to Git*, escolha este repositório.
 2. Build: *Framework preset* = None, *Build command* vazio, *Build output directory* = `app`.
-3. Para deixar privado: no projeto do Pages → *Settings* → *Access policy* → ative e coloque seu e-mail. Só quem receber o código nesse e-mail abre o app e os áudios.
+3. Para deixar privado: no painel da Cloudflare → *Zero Trust* → *Access* → *Applications* → *Add an application* → *Self-hosted*. Em *Domain*, ponha o endereço do app (ex.: `frases-de-bolso.pages.dev`); na política, *Include → Emails* = seu e-mail. O plano gratuito cobre isso. Só quem receber o código nesse e-mail abre o app e os áudios.
 4. No celular, abra o endereço `*.pages.dev`, faça o login e use *Adicionar à tela inicial*.
 
 A cada atualização do repositório (pela automação ou por você), o Cloudflare publica a versão nova sozinho.
