@@ -6,7 +6,7 @@
 // Roda na publicação do app (pages.yml), com uma ordem sorteada nova a cada dia;
 // as faixas não ficam no repositório. Precisa do ffmpeg.
 
-import { readFile, writeFile, mkdir, readdir, unlink } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir, unlink, rm, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -21,9 +21,14 @@ let PAUSA_S = Number(process.env.PAUSA_FAIXA || 6);
 let MODOS = ['serenidade', 'motivacao', 'reflexao', 'ironia', 'zoacao', 'aleatorio'];
 let SEMENTE = process.env.SEMENTE || new Date().toISOString().slice(0, 10); // muda a ordem todo dia
 
-async function duracao(arquivo) {
-  let { stdout } = await exec('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', arquivo]);
-  return Number(stdout.trim());
+let TAXA = 24000; // amostras por segundo (mono, 16 bits)
+
+// Decodifica para WAV: emendar áudio não comprimido mantém as durações exatas.
+// (Emendar MP3 perde alguns centésimos por junção, e o índice ia ficando atrasado.)
+async function paraWav(origem, destino) {
+  await exec('ffmpeg', ['-y', '-v', 'error', '-i', origem, '-ar', String(TAXA), '-ac', '1', '-c:a', 'pcm_s16le', destino]);
+  let { size } = await stat(destino);
+  return (size - 44) / 2 / TAXA; // segundos, contados pelas amostras
 }
 
 // Embaralhamento estável: a mesma lista de frases sempre gera a mesma ordem.
@@ -42,8 +47,11 @@ async function main() {
   let frases = JSON.parse(await readFile(path.join(APP, 'frases.json'), 'utf8'));
   await mkdir(PASTA, { recursive: true });
 
-  let silencio = path.join(PASTA, '.silencio.mp3');
-  await exec('ffmpeg', ['-y', '-v', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono', '-t', String(PAUSA_S), '-c:a', 'libmp3lame', '-b:a', '64k', silencio]);
+  let temp = path.join(PASTA, '.temp');
+  await mkdir(temp, { recursive: true });
+  let silencio = path.join(temp, 'silencio.wav');
+  await exec('ffmpeg', ['-y', '-v', 'error', '-f', 'lavfi', '-i', `anullsrc=r=${TAXA}:cl=mono`, '-t', String(PAUSA_S), '-c:a', 'pcm_s16le', silencio]);
+  let wavs = new Map(); // cada frase é decodificada uma vez só, mesmo aparecendo em duas faixas
 
   let indice = {};
   for (let modo of MODOS) {
@@ -58,10 +66,14 @@ async function main() {
     let itens = [];
     let t = 0;
     for (let f of ordem) {
-      let audio = path.join(APP, 'audios', f.audio);
+      if (!wavs.has(f.audio)) {
+        let wav = path.join(temp, f.audio.replace(/\.\w+$/, '.wav'));
+        wavs.set(f.audio, { wav, duracao: await paraWav(path.join(APP, 'audios', f.audio), wav) });
+      }
+      let { wav, duracao } = wavs.get(f.audio);
       itens.push({ id: f.id, inicio: Number(t.toFixed(2)) });
-      lista.push(`file '${audio.replace(/'/g, "'\\''")}'`, `file '${silencio}'`);
-      t += (await duracao(audio)) + PAUSA_S;
+      lista.push(`file '${wav}'`, `file '${silencio}'`);
+      t += duracao + PAUSA_S;
     }
     let listaPath = path.join(PASTA, '.lista.txt');
     await writeFile(listaPath, lista.join('\n'));
@@ -71,7 +83,7 @@ async function main() {
     indice[modo] = { arquivo, duracao: Number(t.toFixed(2)), itens };
     console.log(`${modo}: ${ordem.length} frases, ${(t / 60).toFixed(1)} min`);
   }
-  await unlink(silencio);
+  await rm(temp, { recursive: true, force: true });
   await writeFile(path.join(PASTA, 'indice.json'), JSON.stringify(indice) + '\n');
 
   // Remove faixas antigas.

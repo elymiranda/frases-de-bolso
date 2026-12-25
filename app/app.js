@@ -55,7 +55,8 @@ function tocarFaixa(faixa, indice) {
   estado.naFaixa = true;
   estado.tocandoPausa = false;
   let src = `faixas/${faixa.arquivo}`;
-  let iniciar = () => { player.currentTime = faixa.itens[indice].inicio; player.play().catch(() => {}); };
+  // Começa um pouco antes da frase, ainda no silêncio da pausa anterior, para não perder a primeira sílaba.
+  let iniciar = () => { player.currentTime = Math.max(0, faixa.itens[indice].inicio - 0.3); player.play().catch(() => {}); };
   if (!player.src.endsWith(src)) {
     player.src = src;
     player.loop = true;
