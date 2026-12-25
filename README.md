@@ -33,13 +33,12 @@ Em **Settings → Secrets and variables → Actions → New repository secret**,
 ### 3. Primeira geração
 Em **Actions → Sincronizar frases do Notion → Run workflow**. Cada execução gera até 300 áudios; se a cota gratuita do Gemini acabar, o resto sai na execução do dia seguinte.
 
-### 4. Publicar o app (Cloudflare Pages + Access)
-1. Em https://dash.cloudflare.com → *Workers & Pages* → *Create* → *Pages* → *Connect to Git*, escolha este repositório.
-2. Build: *Framework preset* = None, *Build command* vazio, *Build output directory* = `app`.
-3. Para deixar privado: no painel da Cloudflare → *Zero Trust* → *Access* → *Applications* → *Add an application* → *Self-hosted*. Em *Domain*, ponha o endereço do app (ex.: `frases-de-bolso.pages.dev`); na política, *Include → Emails* = seu e-mail. O plano gratuito cobre isso. Só quem receber o código nesse e-mail abre o app e os áudios.
-4. No celular, abra o endereço `*.pages.dev`, faça o login e use *Adicionar à tela inicial*.
+### 4. Publicar o app (GitHub Pages)
+1. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
+2. Em **Actions → Publicar app no GitHub Pages → Run workflow**, rode a primeira vez. Depois disso, o app é publicado sozinho a cada sincronização.
+3. O endereço é https://elymiranda.github.io/frases-de-bolso/. No celular, abra e use *Adicionar à tela inicial*.
 
-A cada atualização do repositório (pela automação ou por você), o Cloudflare publica a versão nova sozinho.
+Enquanto o repositório for público, frases e áudios ficam visíveis para quem tiver o link. Para fechar, deixe o repositório privado e publique pelo Cloudflare Pages com o Cloudflare Access na frente (só seu e-mail entra).
 
 ## Estrutura
 
@@ -51,6 +50,7 @@ scripts/
   sincronizar.mjs    Notion → Gemini → app (Node 20+, sem dependências)
 .github/workflows/
   sincronizar.yml    roda todo dia e no botão "Run workflow"
+  pages.yml          publica o app no GitHub Pages
 ```
 
 Para trocar a voz ou o tom de um modo, edite `VOZ` e `ESTILOS` no começo de `scripts/sincronizar.mjs`.

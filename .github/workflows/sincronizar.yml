@@ -41,5 +41,6 @@ jobs:
             echo "Nada mudou."
           else
             git commit -m "Atualiza frases e áudios ($(date +%Y-%m-%d))"
+            git pull --rebase origin main
             git push
           fi
