@@ -1,5 +1,5 @@
 // Guarda o app e os áudios já ouvidos no aparelho, para abrir rápido e funcionar offline.
-let VERSAO = 'frases-de-bolso-v2'; // v2: áudios com silêncio no início
+let VERSAO = 'frases-de-bolso-v3'; // v3: faixas contínuas por modo
 let BASE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icone.svg',
   'silencio-3.mp3', 'silencio-6.mp3', 'silencio-12.mp3', 'silencio-20.mp3'];
 
@@ -20,6 +20,9 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
 
   // Áudios: do cache, se já tiver; senão baixa e guarda.
+  // Faixas longas: deixa o navegador buscar direto (ele pede pedaços do arquivo para avançar).
+  if (url.pathname.includes('/faixas/') && url.pathname.endsWith('.mp3')) return;
+
   if (url.pathname.includes('/audios/')) {
     e.respondWith(
       caches.open(VERSAO).then(async (cache) => {

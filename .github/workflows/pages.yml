@@ -7,6 +7,8 @@ on:
   workflow_run: # depois de cada sincronização (commits do bot não disparam o "push")
     workflows: ['Sincronizar frases do Notion']
     types: [completed]
+  schedule:
+    - cron: '43 9 * * *' # republica todo dia (nova ordem das faixas), mesmo sem frases novas
   workflow_dispatch:
 
 permissions:
@@ -28,6 +30,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar ffmpeg
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+
+      - name: Montar faixas contínuas (ordem sorteada a cada publicação)
+        run: node scripts/montar-faixas.mjs
 
       - uses: actions/configure-pages@v5
 

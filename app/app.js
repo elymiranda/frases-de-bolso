@@ -33,7 +33,51 @@ let estado = {
   sequencia: false,
   tocandoPausa: false,
   fimDoTimer: null,
+  faixas: {},        // app/faixas/indice.json: uma faixa contínua por modo
+  naFaixa: false,    // tocando a faixa contínua (funciona com a tela desligada)
 };
+
+let porId = new Map();
+
+// Em sequência, os modos com faixa tocam um arquivo único: o celular não
+// interrompe isso com a tela desligada, ao contrário de trocar de áudio.
+function faixaDoModo() {
+  return estado.sequencia ? estado.faixas[estado.modo] : null;
+}
+
+function itemAtualDaFaixa(faixa, tempo) {
+  let i = 0;
+  while (i + 1 < faixa.itens.length && faixa.itens[i + 1].inicio <= tempo + 0.05) i++;
+  return i;
+}
+
+function tocarFaixa(faixa, indice) {
+  estado.naFaixa = true;
+  estado.tocandoPausa = false;
+  let src = `faixas/${faixa.arquivo}`;
+  let iniciar = () => { player.currentTime = faixa.itens[indice].inicio; player.play().catch(() => {}); };
+  if (!player.src.endsWith(src)) {
+    player.src = src;
+    player.loop = true;
+    player.addEventListener('loadedmetadata', iniciar, { once: true });
+    player.load();
+  } else {
+    iniciar();
+  }
+}
+
+function soltarPlayer() {
+  player.pause();
+  player.loop = false;
+  player.removeAttribute('src');
+  player.load();
+}
+
+function sairDaFaixa() {
+  if (!estado.naFaixa) return;
+  estado.naFaixa = false;
+  soltarPlayer();
+}
 
 function frasesDoModo() {
   return estado.frases.filter((f) => {
@@ -72,6 +116,14 @@ function mostrar(frase) {
 
 function tocar() {
   if (!estado.atual) return;
+  let faixa = faixaDoModo();
+  if (faixa) {
+    let i = Math.floor(Math.random() * faixa.itens.length);
+    mostrar(porId.get(faixa.itens[i].id));
+    tocarFaixa(faixa, i);
+    return;
+  }
+  sairDaFaixa();
   estado.tocandoPausa = false;
   player.src = `audios/${estado.atual.audio}`;
   player.play().catch(() => {});
@@ -86,6 +138,13 @@ function tocarPausa() {
 }
 
 function avancar({ tocarDepois = true } = {}) {
+  let faixa = faixaDoModo();
+  if (faixa && estado.naFaixa && tocarDepois) {
+    let i = (itemAtualDaFaixa(faixa, player.currentTime) + 1) % faixa.itens.length;
+    mostrar(porId.get(faixa.itens[i].id));
+    tocarFaixa(faixa, i);
+    return;
+  }
   mostrar(proximaFrase());
   if (tocarDepois) tocar();
 }
@@ -94,8 +153,10 @@ function escolherModo(id) {
   estado.modo = id;
   guardar('modo', id);
   estado.baralho = [];
+  estado.naFaixa = false;
+  estado.tocandoPausa = false;
+  soltarPlayer();
   document.querySelectorAll('.modo').forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === id));
-  player.pause();
   avancar({ tocarDepois: false });
 }
 
@@ -117,7 +178,7 @@ $('modos').append(...MODOS.map((m) => {
 $('btn-tocar').addEventListener('click', () => {
   if (!player.paused) { player.pause(); return; }
   if (!estado.atual) avancar();
-  else if (!estado.tocandoPausa && player.src && player.currentTime > 0 && !player.ended) player.play();
+  else if ((estado.naFaixa || !estado.tocandoPausa) && player.src && player.currentTime > 0 && !player.ended) player.play();
   else tocar();
   if (estado.sequencia && estado.modo === 'serenidade' && estado.timer) {
     estado.fimDoTimer = Date.now() + estado.timer * 60000;
@@ -136,6 +197,7 @@ $('btn-favorita').addEventListener('click', () => {
 
 $('chk-sequencia').addEventListener('change', (e) => {
   estado.sequencia = e.target.checked;
+  if (!estado.sequencia) sairDaFaixa();
   estado.fimDoTimer = estado.sequencia && estado.modo === 'serenidade' && estado.timer
     ? Date.now() + estado.timer * 60000 : null;
 });
@@ -148,8 +210,24 @@ player.addEventListener('pause', () => {
   atualizarBotaoTocar();
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
 });
-// Tudo encadeado pelo fim de cada áudio, para funcionar em segundo plano.
+// Na faixa contínua, acompanha qual frase está tocando e o timer do modo Dormir.
+player.addEventListener('timeupdate', () => {
+  if (!estado.naFaixa) return;
+  let faixa = estado.faixas[estado.modo];
+  if (!faixa) return;
+  let frase = porId.get(faixa.itens[itemAtualDaFaixa(faixa, player.currentTime)].id);
+  if (frase && frase !== estado.atual) mostrar(frase);
+  if (estado.fimDoTimer && Date.now() > estado.fimDoTimer) {
+    estado.fimDoTimer = null;
+    estado.sequencia = false;
+    $('chk-sequencia').checked = false;
+    sairDaFaixa();
+  }
+});
+
+// Fora da faixa (Qualquer uma, Favoritas): encadeado pelo fim de cada áudio.
 player.addEventListener('ended', () => {
+  if (estado.naFaixa) return;
   if (estado.tocandoPausa) { avancar(); return; }
   if (!estado.sequencia) { atualizarBotaoTocar(); return; }
   if (estado.fimDoTimer && Date.now() > estado.fimDoTimer) {
@@ -191,6 +269,13 @@ async function iniciar() {
     estado.frases = await res.json();
   } catch {
     estado.frases = [];
+  }
+  porId = new Map(estado.frases.map((f) => [f.id, f]));
+  try {
+    let res = await fetch('faixas/indice.json', { cache: 'no-cache' });
+    estado.faixas = res.ok ? await res.json() : {};
+  } catch {
+    estado.faixas = {};
   }
   if (!estado.frases.length) {
     $('frase').textContent = 'Os áudios ainda estão sendo gerados. Volte daqui a pouco.';
