@@ -24,8 +24,11 @@ let NOTION_TOKEN = process.env.NOTION_TOKEN;
 let NOTION_DATABASE_ID = process.env.NOTION_DATABASE_ID || '43b710edcde381f0a5b6f7d609422580';
 let GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 let MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
-let DELAY_MS = Number(process.env.DELAY_MS || 7000);
-let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 300);
+let DELAY_MS = Number(process.env.DELAY_MS || 21000); // plano gratuito: 3 pedidos por minuto
+let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 10); // plano gratuito: 10 pedidos por dia
+
+// Ordem de geração: primeiro as marcadas como "Nova", depois por modo, nesta ordem.
+let PRIORIDADE = ['serenidade', 'motivacao', 'reflexao', 'ironia', 'zoacao'];
 
 // Uma voz só (a Alnilam, escolhida no teste); o que muda entre os modos é a interpretação.
 let VOZ = process.env.GEMINI_VOZ || 'Alnilam';
@@ -191,6 +194,7 @@ async function main() {
   for (let f of validas) {
     if (f.nova || !(await existe(path.join(PASTA_AUDIOS, f.audio)))) pendentes.push(f);
   }
+  pendentes.sort((a, b) => (b.nova - a.nova) || (PRIORIDADE.indexOf(a.modo) - PRIORIDADE.indexOf(b.modo)));
   console.log(`${pendentes.length} precisam de áudio${pendentes.length > MAX_POR_EXECUCAO ? ` (faço ${MAX_POR_EXECUCAO} agora, o resto na próxima)` : ''}.\n`);
 
   let geradas = 0, falhas = 0;
