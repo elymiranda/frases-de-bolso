@@ -1,1 +1,1115 @@
-[]
+[
+ {
+  "id": "43b710ed-cde3-814a-a273-d6009200d111",
+  "frase": "Você deve se forçar a considerar argumentos opostos, especialmente quando eles desafiam suas ideias favoritas",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-deve-se-forcar-a-considerar-argumentos-oposto-7ca6ad.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8153-ad81-ddc2d5d948db",
+  "frase": "Você não tem direitos, você tem no máximo concessões que podem ser revogadas a qualquer momento",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-nao-tem-direitos-voce-tem-no-maximo-concessoe-baa7a6.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816a-98be-e8dcc53f72aa",
+  "frase": "Determinada coisa não garante nada, mas você tem que colocar as chances a seu favor",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "determinada-coisa-nao-garante-nada-mas-voce-tem-qu-409b24.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816a-a970-fa6e60e9cdaf",
+  "frase": "Você sofre demais pq seu limite é baixo pra lidar com essas situações",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-sofre-demais-pq-seu-limite-e-baixo-pra-lidar-033a6c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819a-95e3-ce6148635802",
+  "frase": "Você pode assumir risco grande de dano pequeno. Não pode assumir risco pequeno de dano grande",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-pode-assumir-risco-grande-de-dano-pequeno-nao-979b9e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b5-8308-f511901ab78b",
+  "frase": "A pessoa fala as coisas dessa forma, imagina o que ele pensa e não disse, pense aí o que fica nesse filtro",
+  "autor": null,
+  "categorias": [
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-pessoa-fala-as-coisas-dessa-forma-imagina-o-que-34e706.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e8-8adc-fb97019b7c1d",
+  "frase": "Você pode ignorar a realidade, mas não as consequências da realidade",
+  "autor": "Ayn Rand",
+  "categorias": [
+   "Filosófica",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-pode-ignorar-a-realidade-mas-nao-as-consequen-ce32fc.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8110-9782-edbc972c646a",
+  "frase": "Uma das barreiras que impedem as pessoas de cometer crimes é justamente porque elas sentem que o crime é errado. No momento que um cara que já foi condenado, estava na cadeia e ganha a presidência da república e ainda fala que tá só roubando celular pra tomar uma cervejinha... deixa o pessoal mais entusiasmado e com a percepção que o crime compensa.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "uma-das-barreiras-que-impedem-as-pessoas-de-comete-35296b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8110-ab3c-eae06d88c96d",
+  "frase": "Ter o direito de fazer uma coisa não é o mesmo que estar certo em fazê-la",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ter-o-direito-de-fazer-uma-coisa-nao-e-o-mesmo-que-106962.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8118-887c-d18491006cba",
+  "frase": "Uma coisa morta pode ir com a corrente, mas só uma coisa viva pode ir contra ela",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "uma-coisa-morta-pode-ir-com-a-corrente-mas-so-uma-2513df.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8118-af01-d1833134d978",
+  "frase": "Talvez ele quisesse ter visto uma ausência de …",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "talvez-ele-quisesse-ter-visto-uma-ausencia-de-721cde.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8119-9269-d418a82f9c77",
+  "frase": "Texto religioso transformado em doutrinas inflexíveis",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "texto-religioso-transformado-em-doutrinas-inflexiv-7991f8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-811f-b09a-c33b4825370c",
+  "frase": "Talvez eu calado vocês escutem melhor",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Filosófica",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "talvez-eu-calado-voces-escutem-melhor-a6b698.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8134-952e-f922ff8be989",
+  "frase": "Uma das poucas leis férreas da história é que os luxos tendem a se tornar necessidades e gerar novas obrigações.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "uma-das-poucas-leis-ferreas-da-historia-e-que-os-l-a6ba76.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8134-b42a-d19400e3fd26",
+  "frase": "Também já foi constatado por certos estudos que receber a recompensa (isto é, alcançar bons retornos) não é tão prazeroso quanto a antecipação.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tambem-ja-foi-constatado-por-certos-estudos-que-re-98c6ef.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8137-afbe-fc5b50d9fd1e",
+  "frase": "Um homem em paz não negocia com a loucura",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "um-homem-em-paz-nao-negocia-com-a-loucura-9304a3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8146-ae26-ed196d608fcd",
+  "frase": "Tornar os problemas ainda mais pesados não vai ajudar",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tornar-os-problemas-ainda-mais-pesados-nao-vai-aju-55f669.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8159-88e1-fe96e0e1dab1",
+  "frase": "Todo populista se apresenta como o incorporado do povo contra alguma elite corrupta",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "todo-populista-se-apresenta-como-o-incorporado-do-5fa22e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815c-b1a6-e3a451b755fc",
+  "frase": "Tenho tido o cuidado de criticar pouco, muito eventualmente, e no máximo, o que está errado. Prefiro falar de esperança, vibe positiva e prosperidade com as pessoas. Ver as situações que não estão sob nosso controle apenas com viés cognitivo da antipatia pode levar você a cometer equívocos grosseiros e criar inúmeros pontos cegos.",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tenho-tido-o-cuidado-de-criticar-pouco-muito-event-98d3d0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815e-96e2-df3443cadbd2",
+  "frase": "Talent and potential mean nothing if you can't consistently do the boring things when you don't feel like doing them",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "talent-and-potential-mean-nothing-if-you-can-t-con-0d73a3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8161-86dc-f5abd84603a7",
+  "frase": "Triângulo da segurança: 1 - fácil, 2 - barato, 3 - seguro. Escolha 2 (não existe mágica)",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "triangulo-da-seguranca-1-facil-2-barato-3-seguro-e-9ef90b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816f-8748-fe2e31dcab1f",
+  "frase": "Vc sempre será vilão em uma história mal contada",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vc-sempre-sera-vilao-em-uma-historia-mal-contada-5172da.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8182-a2d3-e75190a3c984",
+  "frase": "Tá aí, nunca precisei ser rico pra ser feliz. Nunca me faltou nada e agora tenho 3 filhos.",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Finanças",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ta-ai-nunca-precisei-ser-rico-pra-ser-feliz-nunca-ca5aa1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8188-b89c-d21b102f0d1e",
+  "frase": "Soma de todos os medos",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "soma-de-todos-os-medos-75eff1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818c-ad20-c207fb0e6063",
+  "frase": "Uma boa conversa não tem ganhador. Não se precisa concordar ou rebater tudo que o outro diz. Uma boa conversa não é uma gincana. Quando você entra em uma conversa sempre querendo ganhar uma discussão, todo mundo perde e a conversa acaba pelo fato de você apenas querer enfiar goela abaixo a sua ideia",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Serenidade",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "uma-boa-conversa-nao-tem-ganhador-nao-se-precisa-c-544fb2.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ac-9dee-f7ef4820de72",
+  "frase": "Tira a emoção da jogada que a análise fica melhor.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tira-a-emocao-da-jogada-que-a-analise-fica-melhor-3519ef.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b5-9ab6-cc371d291b46",
+  "frase": "Trabalho é pra fazer bem feito. Se te alegra ótimo, mas alegria é família, amigos, hobbies, sonhos, lugares. É um pouco triste se vc precisa tanto do trabalho pra ser feliz.",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Serenidade",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "trabalho-e-pra-fazer-bem-feito-se-te-alegra-otimo-791d67.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b9-9bc1-c157d81f6974",
+  "frase": "Todo conhecimento parte da dúvida. A dúvida leva à busca por respostas. A resposta viria de pesquisas sérias e amplo debate científico. Mas o debate está interditado. Não pode haver dúvidas; isto agora é negacionismo. Onde o debate está interditado não há conhecimento.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "todo-conhecimento-parte-da-duvida-a-duvida-leva-a-e003f3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d1-aab1-cbfea208101d",
+  "frase": "Todo excesso esconde uma falta",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "todo-excesso-esconde-uma-falta-bed5ef.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81fb-9191-f5f421c73e61",
+  "frase": "Suas escolhas definem sua essência...",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "suas-escolhas-definem-sua-essencia-9e8a68.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81fb-b677-c876fd15758a",
+  "frase": "Supersalário não é direito, é distorção",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "supersalario-nao-e-direito-e-distorcao-fc8b68.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-810a-93b5-ee6af9d85f7f",
+  "frase": "Quando as pessoas querem acreditar, a realidade não é mais importante",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quando-as-pessoas-querem-acreditar-a-realidade-nao-10780d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8118-9f50-d65437ecc098",
+  "frase": "Saber que vamos morrer um dia não deve ser um apoio para decisões ruins",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "saber-que-vamos-morrer-um-dia-nao-deve-ser-um-apoi-c31d28.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8141-a8f2-f6bbbb3dcc8c",
+  "frase": "Saber ouvir é importante. Tem pessoas que estão o tempo todo julgando, vendo pontos de exceção, o que é certo ou errado.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "saber-ouvir-e-importante-tem-pessoas-que-estao-o-t-a0e82c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814b-aece-ddc8dc526b79",
+  "frase": "Se a gente traz a tecnologia na frente, não necessariamente estaremos resolvendo o problema dos outros",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-a-gente-traz-a-tecnologia-na-frente-nao-necessa-3bebbe.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8166-8e57-d45fc60e6337",
+  "frase": "Quero menos informações",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quero-menos-informacoes-5edb8b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816e-aaf0-c719958f5c7a",
+  "frase": "Qualquer um pode tomar o leme quando o mar está calmo.",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "qualquer-um-pode-tomar-o-leme-quando-o-mar-esta-ca-cf7b45.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8193-95ff-c191341de217",
+  "frase": "Se preocupa com o que você pode mudar. Isso você não pode mudar. E nem aconteceu ainda. E mesmo que aconteça, e daí? A filosofia não muda.",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-preocupa-com-o-que-voce-pode-mudar-isso-voce-na-26ecfc.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a4-adde-d7051112cee6",
+  "frase": "Se vc ficar procurando todo centavo que entrar e sair da sua conta vai dedicar sua vida a isso",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-vc-ficar-procurando-todo-centavo-que-entrar-e-s-3f9d91.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a7-8ec7-fb1992a12518",
+  "frase": "Sempre que vc relata seus problemas como justificativa para o que for você tá dando um passo para trás na vida",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "sempre-que-vc-relata-seus-problemas-como-justifica-83253b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b6-99bc-c3cf57d337b2",
+  "frase": "Se vai custar a minha paz, é caro demais",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-vai-custar-a-minha-paz-e-caro-demais-1de003.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e8-92c3-df2cafc57bae",
+  "frase": "Respeitar um ambiente que não é seu",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "respeitar-um-ambiente-que-nao-e-seu-fd1091.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8110-b47f-c1f5c45fef34",
+  "frase": "Pode reclamar, só não pode reclamar com todo o seu ser",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pode-reclamar-so-nao-pode-reclamar-com-todo-o-seu-3d4297.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8159-8415-d13876ecbb1a",
+  "frase": "O cérebro recompensa e fica cada vez melhor, até mesmo cria atalhos e otimizações, quando se faz coisas inteligentes e coisas burras. Quando essas coisas viram hábitos, você fica cada vez mais eficiente. No caso, tem cidadão eficiente demais na burrice e se gabando",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Zoação",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-cerebro-recompensa-e-fica-cada-vez-melhor-ate-me-49c46a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815d-99b1-e5d3136a7770",
+  "frase": "O risco existe pra ser tomado",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Motivação",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-risco-existe-pra-ser-tomado-715d03.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8162-8909-e27eaba608aa",
+  "frase": "Pare de fazer coisas que não gosta que vai parar de reclamar",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pare-de-fazer-coisas-que-nao-gosta-que-vai-parar-d-7df338.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8164-901e-eb74a97cbfce",
+  "frase": "Pensar no inverno durante o verão",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pensar-no-inverno-durante-o-verao-ac287b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-817f-9d80-ce31de540cd3",
+  "frase": "O dinheiro está na mente, não no bolso",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-dinheiro-esta-na-mente-nao-no-bolso-2072c6.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a4-931a-d32a535cacab",
+  "frase": "Por vezes, para se ter paz e manter o foco, é preciso responder críticas apenas de quem já chegou onde você quer chegar, seja no aspecto moral, intelectual, profissional... etc.",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "por-vezes-para-se-ter-paz-e-manter-o-foco-e-precis-c3a094.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81eb-9548-ed3708863dd9",
+  "frase": "Parar de começar e começar a terminar",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "parar-de-comecar-e-comecar-a-terminar-437672.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-810a-88df-fc81d809c4fd",
+  "frase": "Ninguém que algum dia deu seu melhor se arrependeu disso.",
+  "autor": "George Halas",
+  "categorias": [
+   "Motivação",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ninguem-que-algum-dia-deu-seu-melhor-se-arrependeu-d8e0fa.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8122-8605-f90f2ff70521",
+  "frase": "Não importa o que você suporta e sim, como você suporta",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-importa-o-que-voce-suporta-e-sim-como-voce-sup-7b9b88.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8135-a6e8-d445df2f0e7c",
+  "frase": "Não há detalhe mais bonito que a atenção",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-ha-detalhe-mais-bonito-que-a-atencao-c9e684.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8146-bb35-e45adffeef4f",
+  "frase": "Mova-se em silêncio",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "mova-se-em-silencio-594d73.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8164-b55e-d5aaa55a144d",
+  "frase": "Não vou usar de violência, ainda que oral, pra revidar ofensas por palavras",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-vou-usar-de-violencia-ainda-que-oral-pra-revid-c25cf3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b4-921b-c6a9a5999939",
+  "frase": "Não aposte toda a sua satisfação/realização neste trabalho",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Serenidade",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-aposte-toda-a-sua-satisfacao-realizacao-neste-51f3ac.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b5-b7cc-e8dbfd048cb5",
+  "frase": "Nossos corpos só se fortalecem quando há esforço e enfrentam dificuldades, ficando mais hábeis e resistentes",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nossos-corpos-so-se-fortalecem-quando-ha-esforco-e-001e0b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81bf-bd9a-ff4694bb6ac7",
+  "frase": "Não conheço nenhum fato mais animador do que a incontestável capacidade do homem de elevar sua vida pelo esforço consciente.",
+  "autor": "Henry David Thoreau",
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-conheco-nenhum-fato-mais-animador-do-que-a-inc-ad4f08.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c5-937c-f04068120d6d",
+  "frase": "Nenhuma pessoa se reduz ao seu pior momento",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nenhuma-pessoa-se-reduz-ao-seu-pior-momento-9fd851.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81cd-9e69-c63463f48385",
+  "frase": "Nem toda música precisa ser densa, complexa a ponto de precisar ser decifrada. Entretanto, quando se tem acesso a uma letra, podemos criar uma identificação/envolvimento mais forte, termos momentos de reflexão, ou mesmo um marco afetivo com a música.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nem-toda-musica-precisa-ser-densa-complexa-a-ponto-f40634.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8131-8ac1-fcc01e802729",
+  "frase": "Jamais você vai ser criticado por alguém que está fazendo mais do que você, e sim por quem está fazendo menos ou nada",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "jamais-voce-vai-ser-criticado-por-alguem-que-esta-3fef19.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816e-b2ad-f8f3a506dda9",
+  "frase": "Ignorar conselhos de quem eu jamais seria",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Serenidade",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ignorar-conselhos-de-quem-eu-jamais-seria-6040b8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ac-a593-fa75a9778a57",
+  "frase": "Gentil o suficiente",
+  "autor": null,
+  "categorias": [
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "gentil-o-suficiente-409cdf.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81cb-b489-fd2cdd977e64",
+  "frase": "Homens sábios, mesmo que todas as leis fossem abolidas, agiriam da mesma forma",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "homens-sabios-mesmo-que-todas-as-leis-fossem-aboli-200507.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ee-9aab-e28b19fd811b",
+  "frase": "Interagir de forma justa e proporcional",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "interagir-de-forma-justa-e-proporcional-938f30.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ef-81d9-f3503da802ae",
+  "frase": "Mesmo sangrando, não entregarei poder ao caos",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "mesmo-sangrando-nao-entregarei-poder-ao-caos-692a48.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815f-8e14-e57bc0b2d1aa",
+  "frase": "É melhor um final horroroso que um horror sem fim",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Finanças",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "e-melhor-um-final-horroroso-que-um-horror-sem-fim-032cd6.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8169-8bc4-f2dad4b27ef5",
+  "frase": "Entendo que as circunstâncias que estão ao meu redor são motivos pra eu me desenvolver e me adaptar sem culpar um terceiro e dar o melhor de mim pra moldar minha realidade e prosperar no cenário atual",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "entendo-que-as-circunstancias-que-estao-ao-meu-red-c3b6cc.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-817f-8aae-fd1d3b287cb4",
+  "frase": "É notável a vantagem que nós temos ao procurar não ser estúpidos, ao invés de tentar ser muito inteligentes.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Finanças",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "e-notavel-a-vantagem-que-nos-temos-ao-procurar-nao-e2e8b1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8194-a8db-c58edf833abe",
+  "frase": "É difícil manter hábitos positivos de forma consistente em ambiente negativo. Isso requer muita energia e força de vontade (recursos limitados). No curto prazo, resistimos, no longo prazo cedemos a estímulos do ambiente em que vivemos. Reduzir a exposição a maus estímulos.",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "e-dificil-manter-habitos-positivos-de-forma-consis-166456.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b7-8c63-d40c6225c987",
+  "frase": "Essa opinião tem o seu valor, mas prefiro não levá-la no meu caminho",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "essa-opiniao-tem-o-seu-valor-mas-prefiro-nao-leva-957c14.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8148-bdb8-de675fe25a7b",
+  "frase": "Se sua boca estiver aberta, você não está aprendendo. / Ninguém jamais foi despedido por escutar demais.",
+  "autor": "Buda / Calvin Coolidge",
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-sua-boca-estiver-aberta-voce-nao-esta-aprendend-810c25.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814c-b4b2-f738fdcadac8",
+  "frase": "Crescer dói",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "crescer-doi-955d1b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8178-9bfc-e7cf06f660ee",
+  "frase": "A gente pode até discordar em muita coisa, mas temos em comum a vontade que o produto dê certo",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Convivência",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-gente-pode-ate-discordar-em-muita-coisa-mas-temo-ddb561.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8194-b10d-ecfbc35ac44c",
+  "frase": "Creio que a chance de dar encheção de saco para você é nula, mas o teste do travesseiro é o melhor que há!",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "creio-que-a-chance-de-dar-enchecao-de-saco-para-vo-8e6913.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ba-8db7-fd29bcc31bb2",
+  "frase": "Algo foge do meu controle? Preciso necessariamente me transtornar ou entrar em aflição? Preciso entrar em guerra com essa pessoa por ela pensar diferente de mim?",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "algo-foge-do-meu-controle-preciso-necessariamente-c6759f.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81bd-ba6e-d572f2ee3647",
+  "frase": "Às vezes o silêncio é uma benção",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "as-vezes-o-silencio-e-uma-bencao-89b01b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c7-bfbe-cd5bba002b66",
+  "frase": "A porta só abre pra dentro.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Motivação"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-porta-so-abre-pra-dentro-56725a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d7-8141-d96e832562d9",
+  "frase": "Começo a falar apenas quando tenho certeza de que não é melhor deixar de dizer o que vou dizer.",
+  "autor": "Catão",
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "comeco-a-falar-apenas-quando-tenho-certeza-de-que-e06e48.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e4-a053-e6c9e808f535",
+  "frase": "Alguém sempre encontrará falhas em qualquer coisa que você faça",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Serenidade",
+   "Trabalho"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "alguem-sempre-encontrara-falhas-em-qualquer-coisa-5e4b20.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ee-9fdf-ec595148e764",
+  "frase": "A confiança é o seu ativo principal",
+  "autor": null,
+  "categorias": [
+   "Motivação",
+   "Trabalho",
+   "Finanças"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-confianca-e-o-seu-ativo-principal-092fa9.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f0-b363-fef68199dfe4",
+  "frase": "Discutir com um tolo não o muda; muda você.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Serenidade"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "discutir-com-um-tolo-nao-o-muda-muda-voce-d7f6a5.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f5-911a-c7c75683b826",
+  "frase": "A verdade é que não há nada de digno em ser superior a outra pessoa. A única nobreza genuína é ser superior a seu antigo eu.",
+  "autor": "Whitney M. Young Jr.",
+  "categorias": [
+   "Motivação",
+   "Filosófica"
+  ],
+  "modo": "motivacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-verdade-e-que-nao-ha-nada-de-digno-em-ser-superi-8f8255.mp3"
+ }
+]
