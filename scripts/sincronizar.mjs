@@ -211,7 +211,7 @@ async function main() {
       geradas++;
     } catch (erro) {
       if (erro.cotaDiaria) {
-        console.log('\nA cota diária do Gemini acabou. As que faltam saem na próxima execução.');
+        console.log(`\nA cota diária do Gemini acabou (${erro.message.slice(0, 160)}). As que faltam saem na próxima execução.`);
         break;
       }
       console.log(`   falhou: ${erro.message}`);
