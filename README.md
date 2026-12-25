@@ -31,7 +31,7 @@ Em **Settings → Secrets and variables → Actions → New repository secret**,
 3. No Notion, abra a base **Frases classificadas** → `•••` → *Conexões* → adicione "Frases de bolso".
 
 ### 3. Primeira geração
-Em **Actions → Sincronizar frases do Notion → Run workflow**. No plano gratuito do Gemini (10 pedidos por dia), cada execução gera 10 áudios: primeiro as frases marcadas como **Nova**, depois Serenidade, Motivação, Reflexão, Ironia e Zoação. Para gerar mais por dia (com faturamento ativado), mude `MAX_POR_EXECUCAO` e `DELAY_MS` no começo de `scripts/sincronizar.mjs`.
+Em **Actions → Sincronizar frases do Notion → Run workflow**. Com crédito no Gemini (nível pago 1, 100 pedidos por dia), cada execução gera até 95 áudios: primeiro as frases marcadas como **Nova**, depois Serenidade, Motivação, Reflexão, Ironia e Zoação. Sem crédito (plano gratuito: 10 por dia, 3 por minuto), use 10 e 21000 em `MAX_POR_EXECUCAO` e `DELAY_MS` no começo de `scripts/sincronizar.mjs`.
 
 ### 4. Publicar o app (GitHub Pages)
 1. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
