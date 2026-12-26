@@ -54,8 +54,13 @@ jobs:
           git add app scripts/finais-conferidos.json
           if git diff --cached --quiet; then
             echo "Nada mudou."
-          else
-            git commit -m "Atualiza frases e áudios ($(date +%Y-%m-%d))"
-            git pull --rebase origin main
-            git push
+            exit 0
           fi
+          git commit -m "Atualiza frases e áudios ($(date +%Y-%m-%d))"
+          # Outras execuções podem ter publicado antes: junta (em conflito, fica a versão desta) e tenta de novo.
+          for tentativa in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((RANDOM % 15 + 5))
+          done
+          exit 1

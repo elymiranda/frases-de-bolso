@@ -480,10 +480,23 @@ async function dispararWorkflow(arquivo, inputs) {
   throw new Error(`O GitHub recusou (${res.status}). Tente de novo em instantes.`);
 }
 
+let atrasadas = () => estado.pendentes.filter((p) => Date.now() - p.quando > 5 * 60e3);
+
 function guardarPendentes() {
   guardar('pendentes', estado.pendentes);
   let n = estado.pendentes.length;
-  $('pendentes').textContent = n ? `${n} ${n === 1 ? 'mudança aguardando' : 'mudanças aguardando'} publicação.` : '';
+  let velhas = atrasadas().length;
+  $('pendentes').textContent = n
+    ? `${n} ${n === 1 ? 'mudança aguardando' : 'mudanças aguardando'} publicação${velhas ? ` (${velhas} há mais de 5 min: talvez não tenha chegado)` : ''}.`
+    : '';
+  $('btn-reenviar').hidden = !velhas || !estado.token;
+}
+
+function inputsDe(p) {
+  return {
+    acao: p.acao, id: p.id || '', frase: p.frase || '',
+    categorias: (p.categorias || []).join(','), autor: p.autor || '', pesada: String(!!p.pesada),
+  };
 }
 
 // Aplica sobre a lista baixada as edições que ainda não chegaram; descarta as que já chegaram.
@@ -586,6 +599,21 @@ $('btn-excluir').addEventListener('click', async () => {
 });
 
 $('btn-baixar').addEventListener('click', () => baixarTodas());
+
+$('btn-reenviar').addEventListener('click', async () => {
+  let lista = atrasadas();
+  let ok = 0;
+  for (let p of lista) {
+    try {
+      await dispararWorkflow('editar-frase.yml', inputsDe(p));
+      p.quando = Date.now();
+      ok++;
+    } catch (erro) { avisar(erro.message); break; }
+  }
+  guardarPendentes();
+  vigiarPendentes();
+  if (ok) avisar(`${ok} ${ok === 1 ? 'mudança reenviada' : 'mudanças reenviadas'}. Em uns 3 minutos devem aparecer.`);
+});
 $('btn-config').addEventListener('click', () => atualizarStatusOffline());
 
 $('btn-sincronizar').addEventListener('click', async () => {

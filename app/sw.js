@@ -1,5 +1,5 @@
 // Guarda o app e os áudios já ouvidos no aparelho, para abrir rápido e funcionar offline.
-let VERSAO = 'frases-de-bolso-v10'; // muda a cada versão do app
+let VERSAO = 'frases-de-bolso-v11'; // muda a cada versão do app
 let AUDIOS = 'frases-de-bolso-audios'; // os áudios ficam num cache próprio, que sobrevive às atualizações
 let BASE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icone.svg',
   'silencio-1.mp3', 'silencio-3.mp3', 'silencio-6.mp3', 'silencio-12.mp3', 'silencio-20.mp3'];
