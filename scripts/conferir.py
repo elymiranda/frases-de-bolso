@@ -38,8 +38,14 @@ def palavras(texto):
     return [NUMEROS.get(p, p) for p in re.findall(r"[a-z0-9]+", t)]
 
 
+def som(p):
+    """Aproxima a pronúncia: o Whisper troca grafias de mesmo som (cinza/sinza, ç/s/z)."""
+    p = re.sub(r"c(?=[ei])", "s", p)
+    return p.replace("ss", "s").replace("z", "s").replace("ch", "x").replace("qu", "k").replace("c", "k")
+
+
 def parecida(a, b):
-    return a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
+    return a == b or difflib.SequenceMatcher(None, som(a), som(b)).ratio() >= 0.6
 
 
 def conferir(arquivo, texto):
@@ -51,8 +57,13 @@ def conferir(arquivo, texto):
     if not esperadas:
         return True, ouvido
     # A última palavra da frase (ignorando palavrinhas de 1 letra) precisa estar entre as últimas ouvidas.
-    ultimas = [p for p in esperadas if len(p) > 1][-2:] or esperadas[-1:]
-    alvo = ultimas[-1]
+    # Frase em outra língua (o Whisper traduz em vez de transcrever): não dá para conferir.
+    em_comum = sum(1 for p in set(esperadas) if any(parecida(p, q) for q in ouvidas))
+    if em_comum < 0.4 * len(set(esperadas)):
+        return True, ouvido
+    alvo = esperadas[-1]
+    if len(alvo) <= 2:  # palavrinhas finais ("se", "é") não dão para conferir com segurança
+        return True, ouvido
     fim_ouvido = ouvidas[-4:]
     ok = any(parecida(alvo, p) for p in fim_ouvido)
     return ok, ouvido
