@@ -13,6 +13,7 @@ let MODOS = [
   { id: 'aleatorio', nome: '🎲 Qualquer uma' },
   { id: 'favoritas', nome: '⭐ Favoritas' },
 ];
+let VERSAO_APP = '13 · 26/12 18h45';
 let REPO = 'elymiranda/frases-de-bolso';
 let CATEGORIAS = ['Serenidade', 'Motivação', 'Filosófica', 'Trabalho', 'Finanças', 'Política', 'Convivência', 'Ironia', 'Zoação'];
 let MAX_NA_SESSAO = 60;   // frases por sessão em sequência (depois recomeça)
@@ -673,6 +674,16 @@ $('btn-excluir').addEventListener('click', async () => {
 });
 
 $('btn-baixar').addEventListener('click', () => baixarTodas());
+
+$('versao-app').textContent = `Versão do app: ${VERSAO_APP}`;
+// Apaga a cópia do app guardada no aparelho (os áudios ficam) e recarrega da internet.
+$('btn-forcar').addEventListener('click', async () => {
+  try {
+    for (let r of (await navigator.serviceWorker?.getRegistrations?.()) || []) await r.unregister();
+    for (let nome of await caches.keys()) if (nome !== CACHE_AUDIOS) await caches.delete(nome);
+  } catch {}
+  location.replace(location.pathname + '?v=' + Date.now());
+});
 
 $('btn-reenviar').addEventListener('click', async () => {
   let lista = atrasadas();
