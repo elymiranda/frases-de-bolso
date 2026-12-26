@@ -13,6 +13,8 @@ let MODOS = [
   { id: 'aleatorio', nome: '🎲 Qualquer uma' },
   { id: 'favoritas', nome: '⭐ Favoritas' },
 ];
+let REPO = 'elymiranda/frases-de-bolso';
+let CATEGORIAS = ['Serenidade', 'Motivação', 'Filosófica', 'Trabalho', 'Finanças', 'Política', 'Convivência', 'Ironia', 'Zoação'];
 let MAX_NA_SESSAO = 60;   // frases por sessão em sequência (depois recomeça)
 let SILENCIO_INICIAL = 1; // segundos antes da primeira frase, para a saída de som "acordar"
 let RECUO = 0.3;          // ao pular, começa um pouco antes da frase (ainda no silêncio)
@@ -41,6 +43,8 @@ let estado = {
   sessao: null,      // { url, itens: [{ id, inicio }] } quando tocando em sequência
   montando: false,
   fimDoTimer: null,
+  token: guardado('token', ''),          // token do GitHub: só neste aparelho
+  pendentes: guardado('pendentes', []),  // edições enviadas que ainda não chegaram ao app
 };
 
 function frasesDoModo() {
@@ -79,6 +83,9 @@ function mostrar(frase) {
     ? 'Nenhuma favorita ainda. Toque na estrela de uma frase para guardá-la aqui.'
     : 'Nenhuma frase neste momento.';
   $('autor').textContent = frase?.autor ? `— ${frase.autor}` : '';
+  $('aviso').hidden = !frase?.pendente;
+  $('aviso').textContent = 'Atualizando… o áudio novo fica pronto em uns 2 a 3 minutos.';
+  $('acoes').hidden = !estado.token || !frase;
   let fav = !!frase && estado.favoritas.has(frase.id);
   $('btn-favorita').textContent = fav ? '★' : '☆';
   $('btn-favorita').classList.toggle('ativa', fav);
@@ -344,16 +351,204 @@ $('chk-pesadas').addEventListener('change', (e) => {
 $('sel-pausa').addEventListener('change', (e) => { estado.pausa = Number(e.target.value); guardar('pausa', estado.pausa); });
 $('sel-timer').addEventListener('change', (e) => { estado.timer = Number(e.target.value); guardar('timer', estado.timer); });
 
+// ---------- Editar pelo app ----------
+// O app pede ao GitHub para rodar o workflow "Editar frase", que altera o Notion,
+// gera o áudio só dessa frase e republica o app (uns 2 a 3 minutos).
+// Enquanto isso, a mudança aparece aqui na hora, marcada como "atualizando".
+
+function modoDaFrase(categorias) {
+  if (categorias.includes('Serenidade')) return 'serenidade';
+  if (categorias.includes('Motivação')) return 'motivacao';
+  if (categorias.includes('Ironia')) return 'ironia';
+  if (categorias.includes('Zoação')) return 'zoacao';
+  return 'reflexao';
+}
+
+let toastTimer;
+function avisar(texto) {
+  $('toast').textContent = texto;
+  $('toast').hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { $('toast').hidden = true; }, 5000);
+}
+
+async function dispararWorkflow(arquivo, inputs) {
+  let res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${arquivo}/dispatches`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${estado.token}`,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+    },
+    body: JSON.stringify({ ref: 'main', inputs }),
+  });
+  if (res.ok) return;
+  if (res.status === 401) throw new Error('Token inválido ou vencido. Confira em Opções.');
+  if (res.status === 403 || res.status === 404) throw new Error('O token não tem permissão. Ele precisa de acesso ao repositório e de "Actions: Read and write".');
+  throw new Error(`O GitHub recusou (${res.status}). Tente de novo em instantes.`);
+}
+
+function guardarPendentes() {
+  guardar('pendentes', estado.pendentes);
+  let n = estado.pendentes.length;
+  $('pendentes').textContent = n ? `${n} ${n === 1 ? 'mudança aguardando' : 'mudanças aguardando'} publicação.` : '';
+}
+
+// Aplica sobre a lista baixada as edições que ainda não chegaram; descarta as que já chegaram.
+function aplicarPendentes() {
+  let agora = Date.now();
+  estado.pendentes = estado.pendentes.filter((p) => {
+    if (agora - p.quando > 2 * 3600e3) return false; // desiste de mostrar depois de 2 h
+    let i = estado.frases.findIndex((f) => f.id === p.id);
+    if (p.acao === 'excluir') {
+      if (i < 0) return false;
+      estado.frases.splice(i, 1);
+      return true;
+    }
+    if (p.acao === 'alterar') {
+      if (i < 0) return false;
+      let f = estado.frases[i];
+      if (f.frase === p.frase && f.categorias.join() === p.categorias.join()) return false; // já chegou
+      estado.frases[i] = { ...f, frase: p.frase, autor: p.autor || null, categorias: p.categorias, pesada: p.pesada, modo: modoDaFrase(p.categorias), pendente: true };
+      return true;
+    }
+    // adicionar: só aparece quando o áudio existir
+    return !estado.frases.some((f) => f.frase === p.frase);
+  });
+  estado.porId = new Map(estado.frases.map((f) => [f.id, f]));
+  guardarPendentes();
+}
+
+function abrirEditor(frase) {
+  estado.editando = frase || null;
+  $('titulo-editor').textContent = frase ? 'Editar frase' : 'Nova frase';
+  $('txt-frase').value = frase?.frase || '';
+  $('txt-autor').value = frase?.autor || '';
+  $('chk-pesada-frase').checked = !!frase?.pesada;
+  let marcadas = new Set(frase?.categorias || (['aleatorio', 'favoritas'].includes(estado.modo) ? [] : [{ serenidade: 'Serenidade', motivacao: 'Motivação', ironia: 'Ironia', zoacao: 'Zoação', reflexao: 'Filosófica' }[estado.modo]]));
+  $('cats').querySelectorAll('input').forEach((c) => { c.checked = marcadas.has(c.value); });
+  $('editor').showModal();
+  $('txt-frase').focus();
+}
+
+$('cats').append(...CATEGORIAS.map((c) => {
+  let l = document.createElement('label');
+  l.innerHTML = `<input type="checkbox" value="${c}"> ${c}`;
+  return l;
+}));
+
+$('btn-adicionar').addEventListener('click', () => abrirEditor(null));
+$('btn-editar').addEventListener('click', () => estado.atual && abrirEditor(estado.atual));
+$('btn-cancelar').addEventListener('click', () => $('editor').close());
+
+$('form-editor').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  let texto = $('txt-frase').value.trim();
+  let categorias = [...$('cats').querySelectorAll('input:checked')].map((c) => c.value);
+  if (!texto) return avisar('Escreva a frase.');
+  if (!categorias.length) return avisar('Escolha pelo menos uma categoria.');
+  let original = estado.editando;
+  let pedido = {
+    acao: original ? 'alterar' : 'adicionar',
+    id: original?.id || '',
+    frase: texto,
+    autor: $('txt-autor').value.trim(),
+    categorias,
+    pesada: $('chk-pesada-frase').checked,
+  };
+  $('btn-salvar').disabled = true;
+  try {
+    await dispararWorkflow('editar-frase.yml', {
+      acao: pedido.acao, id: pedido.id, frase: pedido.frase,
+      categorias: pedido.categorias.join(','), autor: pedido.autor, pesada: String(pedido.pesada),
+    });
+    estado.pendentes = estado.pendentes.filter((p) => !(p.id && p.id === pedido.id));
+    estado.pendentes.push({ ...pedido, quando: Date.now() });
+    aplicarPendentes();
+    $('editor').close();
+    if (original) mostrar(estado.porId.get(original.id));
+    avisar(original ? 'Alteração enviada. O áudio novo fica pronto em uns 2 a 3 minutos.' : 'Frase enviada. Ela aparece no app em uns 2 a 3 minutos, já com áudio.');
+    vigiarPendentes();
+  } catch (erro) {
+    avisar(erro.message);
+  } finally {
+    $('btn-salvar').disabled = false;
+  }
+});
+
+$('btn-excluir').addEventListener('click', async () => {
+  let f = estado.atual;
+  if (!f || !confirm(`Excluir esta frase?\n\n"${f.frase.slice(0, 120)}"\n\nEla vai para a lixeira do Notion (dá para restaurar por 30 dias) e o áudio é apagado.`)) return;
+  try {
+    await dispararWorkflow('editar-frase.yml', { acao: 'excluir', id: f.id, frase: '', categorias: '', autor: '', pesada: 'false' });
+    estado.pendentes = estado.pendentes.filter((p) => p.id !== f.id);
+    estado.pendentes.push({ acao: 'excluir', id: f.id, quando: Date.now() });
+    aplicarPendentes();
+    estado.baralho = [];
+    if (estado.sessao) avancar(); else mostrar(proximaFrase());
+    avisar('Frase excluída. Ela some de vez na próxima publicação, em uns 2 a 3 minutos.');
+    vigiarPendentes();
+  } catch (erro) {
+    avisar(erro.message);
+  }
+});
+
+$('btn-sincronizar').addEventListener('click', async () => {
+  try {
+    await dispararWorkflow('sincronizar.yml', {});
+    avisar('Sincronização iniciada. Os áudios novos aparecem quando ela terminar.');
+  } catch (erro) {
+    avisar(erro.message);
+  }
+});
+
+function atualizarModoEditor() {
+  document.querySelectorAll('.so-editor').forEach((el) => { el.hidden = !estado.token; });
+  mostrar(estado.atual);
+}
+
+$('txt-token').value = estado.token;
+$('txt-token').addEventListener('change', (e) => {
+  estado.token = e.target.value.trim();
+  guardar('token', estado.token);
+  atualizarModoEditor();
+  avisar(estado.token ? 'Token guardado neste aparelho. Agora dá para editar as frases.' : 'Token removido.');
+});
+
+// Enquanto houver mudança pendente, rebaixa a lista a cada minuto (e ao voltar para o app).
+let vigia;
+function vigiarPendentes() {
+  clearInterval(vigia);
+  if (!estado.pendentes.length) return;
+  vigia = setInterval(() => { if (document.visibilityState === 'visible') recarregarFrases(); }, 60000);
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && estado.pendentes.length) recarregarFrases();
+});
+
+async function recarregarFrases() {
+  let antes = estado.pendentes.length;
+  await carregarFrases();
+  if (!estado.sessao && estado.atual) mostrar(estado.porId.get(estado.atual.id) || proximaFrase());
+  if (antes && !estado.pendentes.length) { avisar('Pronto: as mudanças já estão no app.'); clearInterval(vigia); }
+}
+
 // ---------- Início ----------
 
-async function iniciar() {
+async function carregarFrases() {
   try {
-    let res = await fetch('frases.json', { cache: 'no-cache' });
+    let res = await fetch(`frases.json?t=${Date.now()}`, { cache: 'no-store' });
     estado.frases = await res.json();
   } catch {
-    estado.frases = [];
+    if (!estado.frases.length) estado.frases = [];
   }
-  estado.porId = new Map(estado.frases.map((f) => [f.id, f]));
+  aplicarPendentes();
+}
+
+async function iniciar() {
+  await carregarFrases();
+  atualizarModoEditor();
+  vigiarPendentes();
   if (!estado.frases.length) {
     $('frase').textContent = 'Os áudios ainda estão sendo gerados. Volte daqui a pouco.';
     return;

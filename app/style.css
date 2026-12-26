@@ -108,3 +108,45 @@ dialog select, #btn-fechar {
   padding: .4rem .6rem;
 }
 #btn-fechar { width: 100%; margin-top: .5rem; padding: .7rem; cursor: pointer; }
+
+/* Edição pelo app */
+[hidden] { display: none !important; }
+#aviso { color: var(--destaque); font-size: .85rem; margin: .8rem 0 0; }
+#acoes { display: flex; gap: .5rem; margin-top: 1.2rem; }
+.discreto {
+  background: none;
+  color: var(--suave);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  padding: .35rem .8rem;
+  font-size: .85rem;
+  cursor: pointer;
+}
+details#edicao { margin: 1rem 0; color: var(--suave); }
+details#edicao summary { cursor: pointer; }
+.ajuda { font-size: .8rem; color: var(--suave); line-height: 1.4; }
+.ajuda a { color: var(--destaque); }
+dialog input[type=password], dialog input:not([type]), dialog textarea {
+  width: 100%;
+  background: var(--fundo);
+  color: var(--texto);
+  border: 1px solid var(--borda);
+  border-radius: .5rem;
+  padding: .6rem;
+  font: inherit;
+  margin: .4rem 0;
+}
+#btn-sincronizar { margin-top: .5rem; }
+fieldset#cats { border: 1px solid var(--borda); border-radius: .5rem; margin: .6rem 0; display: flex; flex-wrap: wrap; gap: .3rem .9rem; }
+fieldset#cats legend { color: var(--suave); padding: 0 .3rem; font-size: .85rem; }
+fieldset#cats label { margin: .2rem 0; font-size: .9rem; color: var(--texto); }
+.linha { display: flex; gap: .6rem; justify-content: flex-end; margin-top: .8rem; }
+.linha button { background: var(--fundo); color: var(--texto); border: 1px solid var(--borda); border-radius: .5rem; padding: .6rem 1rem; cursor: pointer; }
+.linha button.destaque { background: var(--destaque); color: var(--fundo); border-color: var(--destaque); }
+#toast {
+  position: fixed; left: 50%; bottom: calc(1.5rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  background: var(--cartao); border: 1px solid var(--borda); border-radius: .75rem;
+  padding: .7rem 1rem; max-width: 90vw; font-size: .9rem; z-index: 10;
+}
+header > div { display: flex; }

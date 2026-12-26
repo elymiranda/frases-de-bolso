@@ -1,0 +1,81 @@
+name: Editar frase (pelo app)
+
+# Disparado pelo app (botões Adicionar, Editar e Excluir) com um token do GitHub.
+# Aplica a mudança no Notion, gera (ou apaga) o áudio só dessa frase e publica o app:
+# do toque no celular ao app atualizado leva uns 2 a 3 minutos.
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'adicionar, alterar ou excluir'
+        required: true
+        type: choice
+        options: [adicionar, alterar, excluir]
+      id:
+        description: 'Id da página no Notion (alterar/excluir)'
+        required: false
+        default: ''
+      frase:
+        description: 'Texto da frase'
+        required: false
+        default: ''
+      categorias:
+        description: 'Categorias separadas por vírgula'
+        required: false
+        default: ''
+      autor:
+        description: 'Autor (opcional)'
+        required: false
+        default: ''
+      pesada:
+        description: 'true se a frase for pesada'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sincronizar # não roda ao mesmo tempo que a sincronização diária
+  cancel-in-progress: false
+
+jobs:
+  editar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar ffmpeg
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Aplicar no Notion
+        run: node scripts/editar-frase.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          ACAO: ${{ inputs.acao }}
+          ID: ${{ inputs.id }}
+          FRASE: ${{ inputs.frase }}
+          CATEGORIAS: ${{ inputs.categorias }}
+          AUTOR: ${{ inputs.autor }}
+          PESADA: ${{ inputs.pesada }}
+      - name: Gerar o áudio só desta frase (ou apagar, se excluída)
+        run: sleep 3 && node scripts/sincronizar.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SOMENTE_NOVAS: '1'
+          DELAY_MS: '1000'
+      - name: Publicar mudanças
+        run: |
+          git config user.name "frases-de-bolso[bot]"
+          git config user.email "frases-de-bolso@users.noreply.github.com"
+          git add app
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "App: ${{ inputs.acao }} frase"
+            git pull --rebase origin main
+            git push
+          fi

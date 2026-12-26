@@ -55,3 +55,17 @@ scripts/
 
 Para trocar a voz ou o tom de um modo, edite `VOZ` e `ESTILOS` no começo de `scripts/sincronizar.mjs`.
 Para rodar o app localmente: `npm run app`.
+
+## Editar frases pelo app
+
+Dá para adicionar (＋), alterar (✏️) e excluir (🗑️) frases direto do celular.
+Cada mudança vai para o Notion, o áudio daquela frase é gerado (ou apagado) e o app é republicado. Leva uns 2 a 3 minutos. Enquanto isso, o app já mostra a mudança, marcada como "atualizando".
+
+Configuração (uma vez por aparelho):
+
+1. Crie um token em https://github.com/settings/personal-access-tokens/new
+   - Repository access: **Only select repositories** → `frases-de-bolso`
+   - Permissions → Repository → **Actions: Read and write** (nada mais)
+2. No app: Opções → "Editar frases pelo app" → cole o token.
+
+O token fica guardado só no celular. Frases excluídas vão para a lixeira do Notion e podem ser restauradas por 30 dias.

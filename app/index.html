@@ -13,7 +13,10 @@
 <body>
   <header>
     <h1>Frases de bolso</h1>
-    <button id="btn-config" class="icone" aria-label="Opções">⚙︎</button>
+    <div>
+      <button id="btn-adicionar" class="icone so-editor" aria-label="Adicionar frase" hidden>＋</button>
+      <button id="btn-config" class="icone" aria-label="Opções">⚙︎</button>
+    </div>
   </header>
 
   <nav id="modos" aria-label="Momentos"></nav>
@@ -22,6 +25,11 @@
     <article id="cartao" aria-live="polite">
       <p id="frase">Escolha um momento.</p>
       <p id="autor"></p>
+      <p id="aviso" hidden></p>
+      <div id="acoes" class="so-editor" hidden>
+        <button id="btn-editar" class="discreto">✏️ Editar</button>
+        <button id="btn-excluir" class="discreto">🗑️ Excluir</button>
+      </div>
     </article>
 
     <div id="controles">
@@ -53,8 +61,33 @@
         <option value="40">40 min</option>
       </select>
     </label>
+    <details id="edicao">
+      <summary>Editar frases pelo app</summary>
+      <p class="ajuda">Cole um token do GitHub com acesso só a este repositório e permissão <b>Actions: Read and write</b>. Ele fica guardado apenas neste aparelho.
+        <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Criar token</a></p>
+      <input id="txt-token" type="password" placeholder="github_pat_..." autocomplete="off">
+      <button id="btn-sincronizar" class="discreto so-editor" hidden>🔄 Gerar áudios pendentes agora</button>
+      <p id="pendentes" class="ajuda"></p>
+    </details>
     <button id="btn-fechar">Fechar</button>
   </dialog>
+
+  <dialog id="editor">
+    <form method="dialog" id="form-editor">
+      <h2 id="titulo-editor">Nova frase</h2>
+      <textarea id="txt-frase" rows="4" required maxlength="1500" placeholder="Escreva a frase"></textarea>
+      <input id="txt-autor" placeholder="Autor (opcional)" maxlength="200">
+      <fieldset id="cats"><legend>Categorias</legend></fieldset>
+      <label><input type="checkbox" id="chk-pesada-frase"> Frase pesada</label>
+      <p class="ajuda">O áudio fica pronto em uns 2 a 3 minutos.</p>
+      <div class="linha">
+        <button type="button" id="btn-cancelar">Cancelar</button>
+        <button type="submit" id="btn-salvar" class="destaque">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" hidden></div>
 
   <audio id="player" preload="auto"></audio>
   <script src="app.js"></script>

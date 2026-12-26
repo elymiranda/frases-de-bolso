@@ -26,6 +26,8 @@ let GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 let MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
 let DELAY_MS = Number(process.env.DELAY_MS || 7000); // nível pago 1: 10 pedidos por minuto
 let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 95); // nível pago 1: 100 pedidos por dia
+// Após uma edição pelo app, gera só as marcadas como "Nova" (rápido); o resto fica para a sincronização diária.
+let SOMENTE_NOVAS = process.env.SOMENTE_NOVAS === '1';
 
 // Ordem de geração: primeiro as marcadas como "Nova", depois por modo, nesta ordem.
 let PRIORIDADE = ['serenidade', 'motivacao', 'reflexao', 'ironia', 'zoacao'];
@@ -192,7 +194,7 @@ async function main() {
 
   let pendentes = [];
   for (let f of validas) {
-    if (f.nova || !(await existe(path.join(PASTA_AUDIOS, f.audio)))) pendentes.push(f);
+    if (f.nova || (!SOMENTE_NOVAS && !(await existe(path.join(PASTA_AUDIOS, f.audio))))) pendentes.push(f);
   }
   pendentes.sort((a, b) => (b.nova - a.nova) || (PRIORIDADE.indexOf(a.modo) - PRIORIDADE.indexOf(b.modo)));
   console.log(`${pendentes.length} precisam de áudio${pendentes.length > MAX_POR_EXECUCAO ? ` (faço ${MAX_POR_EXECUCAO} agora, o resto na próxima)` : ''}.\n`);
