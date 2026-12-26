@@ -463,6 +463,19 @@
   "audio": "se-a-gente-traz-a-tecnologia-na-frente-nao-necessa-3bebbe.mp3"
  },
  {
+  "id": "43b710ed-cde3-8166-8e57-d45fc60e6337",
+  "frase": "Quero menos informações sobre o assunto",
+  "autor": null,
+  "categorias": [
+   "Serenidade",
+   "Filosófica"
+  ],
+  "modo": "serenidade",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quero-menos-informacoes-sobre-o-assunto-9e5133.mp3"
+ },
+ {
   "id": "43b710ed-cde3-816e-aaf0-c719958f5c7a",
   "frase": "Qualquer um pode tomar o leme quando o mar está calmo.",
   "autor": null,
@@ -1417,17 +1430,17 @@
  },
  {
   "id": "43b710ed-cde3-816e-b2ad-f8f3a506dda9",
-  "frase": "Ignorar conselhos de quem eu jamais seria",
+  "frase": "Tento ignorar conselhos de quem eu jamais seria",
   "autor": null,
   "categorias": [
-   "Filosófica",
    "Serenidade",
+   "Filosófica",
    "Convivência"
   ],
   "modo": "serenidade",
   "pesada": false,
   "favorita": false,
-  "audio": "ignorar-conselhos-de-quem-eu-jamais-seria-6040b8.mp3"
+  "audio": "tento-ignorar-conselhos-de-quem-eu-jamais-seria-bc9b6f.mp3"
  },
  {
   "id": "43b710ed-cde3-8171-b7f0-cc4bf1234cb5",
