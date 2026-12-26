@@ -490,6 +490,19 @@
   "audio": "qualquer-um-pode-tomar-o-leme-quando-o-mar-esta-ca-cf7b45.mp3"
  },
  {
+  "id": "43b710ed-cde3-8177-8936-f2296f6a3e15",
+  "frase": "Se não tem importância a ordem, acaba importando a ordem que você coloca",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-nao-tem-importancia-a-ordem-acaba-importando-a-d92856.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8193-95ff-c191341de217",
   "frase": "Se preocupa com o que você pode mudar. Isso você não pode mudar. E nem aconteceu ainda. E mesmo que aconteça, e daí? A filosofia não muda.",
   "autor": null,
@@ -502,6 +515,47 @@
   "pesada": false,
   "favorita": false,
   "audio": "se-preocupa-com-o-que-voce-pode-mudar-isso-voce-na-26ecfc.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8193-b225-cc06190d9799",
+  "frase": "Resolver o problema errado. Inútil",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "resolver-o-problema-errado-inutil-20390d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8195-b6b3-e48742371db8",
+  "frase": "Quando descobrirem que assim se vive bem melhor e se ganha mais dinheiro, talvez a lei de Gerson perca espaço, mas vai demorar, o país é continental e tudo muda muito, de região para região.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quando-descobrirem-que-assim-se-vive-bem-melhor-e-2491b1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8199-bac3-f88275a44e35",
+  "frase": "Quando uma pessoa tem crenças ou atitudes, ela muitas vezes procura evidências que as confirmem",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quando-uma-pessoa-tem-crencas-ou-atitudes-ela-muit-04a4d1.mp3"
  },
  {
   "id": "43b710ed-cde3-81a4-adde-d7051112cee6",
@@ -530,6 +584,20 @@
   "audio": "sempre-que-vc-relata-seus-problemas-como-justifica-83253b.mp3"
  },
  {
+  "id": "43b710ed-cde3-81b3-a6db-f6e8bb7b1603",
+  "frase": "Se você joga um jogo no qual outras pessoas têm aptidão e você não, você perderá.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-voce-joga-um-jogo-no-qual-outras-pessoas-tem-ap-5978ee.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81b6-99bc-c3cf57d337b2",
   "frase": "Se vai custar a minha paz, é caro demais",
   "autor": null,
@@ -542,6 +610,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "se-vai-custar-a-minha-paz-e-caro-demais-1de003.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c7-aef0-ef2daf38c11c",
+  "frase": "Princípios não são princípios quando você escolhe quando usá-los",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "principios-nao-sao-principios-quando-voce-escolhe-95b69e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81df-9589-c7ffe26a4a4b",
+  "frase": "Quem é ou já foi professor de qualquer coisa sabe: o ser humano em geral gosta de ter 1 caminho a seguir e de não ter que refletir sobre isso. É mais confortável, todos somos assim em maior ou menor grau.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quem-e-ou-ja-foi-professor-de-qualquer-coisa-sabe-d4f92c.mp3"
  },
  {
   "id": "43b710ed-cde3-81e8-92c3-df2cafc57bae",
@@ -557,6 +652,31 @@
   "audio": "respeitar-um-ambiente-que-nao-e-seu-fd1091.mp3"
  },
  {
+  "id": "43b710ed-cde3-8103-a0b9-db523bd69c6f",
+  "frase": "O criminoso é mais incentivado a roubar e cometer outros crimes que a pessoa a se defender ou a proteger sua propriedade privada",
+  "autor": null,
+  "categorias": [
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-criminoso-e-mais-incentivado-a-roubar-e-cometer-30e639.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8106-977e-cdc8ad971445",
+  "frase": "Por ambição e amor nas coisas",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "por-ambicao-e-amor-nas-coisas-8c8abe.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8110-b47f-c1f5c45fef34",
   "frase": "Pode reclamar, só não pode reclamar com todo o seu ser",
   "autor": null,
@@ -568,6 +688,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "pode-reclamar-so-nao-pode-reclamar-com-todo-o-seu-3d4297.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8117-aa38-c5895761a69d",
+  "frase": "Nunca confie em quem mente para si mesmo, pois quem mente pra si mesmo não tem saída. Ou ele acredita ou se olha no espelho e se acha um canalha. Vive a crença do autoengano",
+  "autor": "Paula Schmitt (podcast)",
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nunca-confie-em-quem-mente-para-si-mesmo-pois-quem-a0dde5.mp3"
  },
  {
   "id": "43b710ed-cde3-8159-8415-d13876ecbb1a",
@@ -582,6 +715,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "o-cerebro-recompensa-e-fica-cada-vez-melhor-ate-me-49c46a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815b-ad65-c625fd0515a6",
+  "frase": "\"O pobre é pobre pq o rico é rico\". A sina de quase todo governo é não entender o mecanismo de criação de riquezas, do livre mercado e mercado de capitais.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-pobre-e-pobre-pq-o-rico-e-rico-a-sina-de-quase-t-f238a6.mp3"
  },
  {
   "id": "43b710ed-cde3-815d-99b1-e5d3136a7770",
@@ -626,6 +772,72 @@
   "audio": "pensar-no-inverno-durante-o-verao-ac287b.mp3"
  },
  {
+  "id": "43b710ed-cde3-8166-8f26-d57b04d8dfc4",
+  "frase": "O que de fato te desmotiva?",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-que-de-fato-te-desmotiva-dc0b9d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8166-9a55-e62e87ddf29e",
+  "frase": "Numa guerra, a primeira vítima é a verdade. Toda vez que acontece uma tragédia existe um plano de contingência ou de manutenção da tragédia",
+  "autor": "Ésquilo",
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "numa-guerra-a-primeira-vitima-e-a-verdade-toda-vez-b02f2f.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816e-ae97-c037e5c048d2",
+  "frase": "O risco existe. Ele só está em outra parte da linha do tempo. Risco não pode ser destruído, apenas transformado.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-risco-existe-ele-so-esta-em-outra-parte-da-linha-3183d4.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8175-8a8e-dbf278e8c6ca",
+  "frase": "O mundo é repleto de coisas óbvias que ninguém, em hipótese alguma, observa.",
+  "autor": "Sherlock Holmes (citado em A Psicologia Financeira)",
+  "categorias": [
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-mundo-e-repleto-de-coisas-obvias-que-ninguem-em-f61f1a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8175-ace3-ce685f636592",
+  "frase": "O fanatismo e a inteligência nunca caminharam juntos",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-fanatismo-e-a-inteligencia-nunca-caminharam-junt-2f4cdc.mp3"
+ },
+ {
   "id": "43b710ed-cde3-817f-9d80-ce31de540cd3",
   "frase": "O dinheiro está na mente, não no bolso",
   "autor": null,
@@ -638,6 +850,57 @@
   "pesada": false,
   "favorita": false,
   "audio": "o-dinheiro-esta-na-mente-nao-no-bolso-2072c6.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818e-8b22-e15f87e7d20f",
+  "frase": "O que nós sabemos sobre o futuro é muito pouco comparado ao que nós não conseguimos – nem somos capazes de – saber.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-que-nos-sabemos-sobre-o-futuro-e-muito-pouco-com-b3b031.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8190-9d2a-ef63886663d3",
+  "frase": "Os índices de emprego e desemprego contemplam todos os cidadãos em idade de trabalho?",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "os-indices-de-emprego-e-desemprego-contemplam-todo-1042d2.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8198-bb5d-f92bae03db22",
+  "frase": "Passar um tempo ensinando os conceitos básicos",
+  "autor": null,
+  "categorias": [
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "passar-um-tempo-ensinando-os-conceitos-basicos-bdef9e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a4-819d-ef4fb5b2ed35",
+  "frase": "Precisamos descobrir o significado exato e as intenções",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "precisamos-descobrir-o-significado-exato-e-as-inte-0e58be.mp3"
  },
  {
   "id": "43b710ed-cde3-81a4-931a-d32a535cacab",
@@ -654,6 +917,56 @@
   "audio": "por-vezes-para-se-ter-paz-e-manter-o-foco-e-precis-c3a094.mp3"
  },
  {
+  "id": "43b710ed-cde3-81a4-b732-f316015db6da",
+  "frase": "O problema do seu post é este: sempre... gosto de falar.",
+  "autor": null,
+  "categorias": [
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-problema-do-seu-post-e-este-sempre-gosto-de-fala-d848f4.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ba-8517-d3579ce7b709",
+  "frase": "Por fins metodológicos, a entrevista deve ser sem a presença do gestor",
+  "autor": null,
+  "categorias": [
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "por-fins-metodologicos-a-entrevista-deve-ser-sem-a-b4911b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81bb-90d6-fae4cd48e4ab",
+  "frase": "Para onde olho, há degeneração",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "para-onde-olho-ha-degeneracao-5150b0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c0-9557-e43b4572c409",
+  "frase": "O que promove justiça social é a responsabilidade fiscal, é o olhar cuidadoso da gestão, é a tomada de decisões difíceis quando necessário pelo bem de todos.",
+  "autor": "Governador de São Paulo",
+  "categorias": [
+   "Política",
+   "Finanças",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-que-promove-justica-social-e-a-responsabilidade-a98a63.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81eb-9548-ed3708863dd9",
   "frase": "Parar de começar e começar a terminar",
   "autor": null,
@@ -665,6 +978,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "parar-de-comecar-e-comecar-a-terminar-437672.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f3-84b3-f116f8d1bdf2",
+  "frase": "Ordem de grandeza",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ordem-de-grandeza-875d5e.mp3"
  },
  {
   "id": "43b710ed-cde3-810a-88df-fc81d809c4fd",
@@ -680,6 +1006,18 @@
   "audio": "ninguem-que-algum-dia-deu-seu-melhor-se-arrependeu-d8e0fa.mp3"
  },
  {
+  "id": "43b710ed-cde3-8121-a816-d714db0f7b9e",
+  "frase": "Não confie apenas em uma biblioteca na qual você pode buscar alguma coisa a qualquer momento",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-confie-apenas-em-uma-biblioteca-na-qual-voce-p-43e18d.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8122-8605-f90f2ff70521",
   "frase": "Não importa o que você suporta e sim, como você suporta",
   "autor": null,
@@ -693,6 +1031,19 @@
   "audio": "nao-importa-o-que-voce-suporta-e-sim-como-voce-sup-7b9b88.mp3"
  },
  {
+  "id": "43b710ed-cde3-8123-9adc-d6aacc0a6125",
+  "frase": "Muitas vezes a pessoa até conhece bons conceitos e os segue, mas não entende porque tais conceitos são bons e úteis pra sua vida... e aí começa a seguir um conceito sem senso crítico algum.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "muitas-vezes-a-pessoa-ate-conhece-bons-conceitos-e-872033.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8135-a6e8-d445df2f0e7c",
   "frase": "Não há detalhe mais bonito que a atenção",
   "autor": null,
@@ -704,6 +1055,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "nao-ha-detalhe-mais-bonito-que-a-atencao-c9e684.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813c-b3ef-d1098707bbb9",
+  "frase": "Não está ouvindo. Está recarregando a munição",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-esta-ouvindo-esta-recarregando-a-municao-40f73e.mp3"
  },
  {
   "id": "43b710ed-cde3-8146-bb35-e45adffeef4f",
@@ -720,6 +1084,46 @@
   "audio": "mova-se-em-silencio-594d73.mp3"
  },
  {
+  "id": "43b710ed-cde3-8158-861d-c4645c0ca20e",
+  "frase": "Muitas vezes ao invés de gastarmos tempo para economizar dinheiro, deveríamos estar gastando dinheiro para economizar tempo.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "muitas-vezes-ao-inves-de-gastarmos-tempo-para-econ-de5c9f.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815d-bcb2-d77e59b9b5c1",
+  "frase": "Nós aprendemos com a história que não aprendemos com a história",
+  "autor": "Friedrich Hegel",
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nos-aprendemos-com-a-historia-que-nao-aprendemos-c-70d06e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815f-83e7-f746be93a3ff",
+  "frase": "Muitos de nós vivemos em uma esteira de consumir informações que expiram. Buffett, por sua vez, busca informações com um tempo de vida longo.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "muitos-de-nos-vivemos-em-uma-esteira-de-consumir-i-ddf188.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8164-b55e-d5aaa55a144d",
   "frase": "Não vou usar de violência, ainda que oral, pra revidar ofensas por palavras",
   "autor": null,
@@ -732,6 +1136,46 @@
   "pesada": false,
   "favorita": false,
   "audio": "nao-vou-usar-de-violencia-ainda-que-oral-pra-revid-c25cf3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816f-ac72-ea13e42eb5cf",
+  "frase": "Não confie na coisa certa feita pela razão errada",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-confie-na-coisa-certa-feita-pela-razao-errada-7ade57.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8186-94dd-e3d758d81960",
+  "frase": "Ninguém é enganado voluntariamente",
+  "autor": "Paula Schmitt",
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ninguem-e-enganado-voluntariamente-6f8844.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a6-a110-e6a233ddbaef",
+  "frase": "Não se pode ignorar por muito tempo resultados ou ausência deles",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-se-pode-ignorar-por-muito-tempo-resultados-ou-561521.mp3"
  },
  {
   "id": "43b710ed-cde3-81b4-921b-c6a9a5999939",
@@ -759,6 +1203,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "nossos-corpos-so-se-fortalecem-quando-ha-esforco-e-001e0b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b7-b44b-d58e635bf639",
+  "frase": "Na ética, o certo é o certo e o errado é errado. Não importa o custo, as intenções ou consequências",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "na-etica-o-certo-e-o-certo-e-o-errado-e-errado-nao-f14254.mp3"
  },
  {
   "id": "43b710ed-cde3-81bf-bd9a-ff4694bb6ac7",
@@ -801,6 +1257,98 @@
   "audio": "nem-toda-musica-precisa-ser-densa-complexa-a-ponto-f40634.mp3"
  },
  {
+  "id": "43b710ed-cde3-81d7-b927-e17de82b38cd",
+  "frase": "Muitos de nós não escutamos com a intenção de entender, escutamos com a intenção de responder",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "muitos-de-nos-nao-escutamos-com-a-intencao-de-ente-40d6ae.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81df-b1b9-ce1ea2e5a432",
+  "frase": "Não tome um cego por guia",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-tome-um-cego-por-guia-bad58a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e4-b5ad-c5a45b44b4d0",
+  "frase": "Mostre-me o homem e eu lhe direi o crime",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "mostre-me-o-homem-e-eu-lhe-direi-o-crime-c98059.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ec-be8b-ce902c55440b",
+  "frase": "Não estou interessado no que está acontecendo aqui e agora / atenção parcial contínua",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-estou-interessado-no-que-esta-acontecendo-aqui-a22258.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f4-984e-ccdf3cdb9f80",
+  "frase": "Negociações devem ser do tipo ganha-ganha",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Convivência",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "negociacoes-devem-ser-do-tipo-ganha-ganha-1b98d0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-810b-9f0b-f4173a408485",
+  "frase": "Governos não criam riquezas, mas podem criar pobreza. Quem cria riqueza é a livre iniciativa. É o câmbio de produtos e serviços por valores.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "governos-nao-criam-riquezas-mas-podem-criar-pobrez-6e2fbf.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8123-be08-f1e0fa8ceb24",
+  "frase": "Jamais presuma que ali há boas intenções",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "jamais-presuma-que-ali-ha-boas-intencoes-78d9a3.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8131-8ac1-fcc01e802729",
   "frase": "Jamais você vai ser criticado por alguém que está fazendo mais do que você, e sim por quem está fazendo menos ou nada",
   "autor": null,
@@ -813,6 +1361,72 @@
   "pesada": false,
   "favorita": false,
   "audio": "jamais-voce-vai-ser-criticado-por-alguem-que-esta-3fef19.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8136-84fb-e29be6fc47f1",
+  "frase": "Jamais morreria pelas minhas crenças, porque elas podem estar erradas.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "jamais-morreria-pelas-minhas-crencas-porque-elas-p-3d20ab.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814c-a270-d0188b0e5f1a",
+  "frase": "Meia-verdade é uma mentira inteira",
+  "autor": "Provérbio iídiche",
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "meia-verdade-e-uma-mentira-inteira-afb082.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814f-a5dd-cc6faf075f03",
+  "frase": "Gênio é o homem capaz de tomar uma atitude mediana quando todos à sua volta não têm ideia do que fazer.",
+  "autor": "Napoleão (citado em A Psicologia Financeira)",
+  "categorias": [
+   "Filosófica",
+   "Finanças",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "genio-e-o-homem-capaz-de-tomar-uma-atitude-mediana-b96963.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815e-8681-fcb316c46d17",
+  "frase": "Limitação proposital não deve ser motivo de orgulho",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "limitacao-proposital-nao-deve-ser-motivo-de-orgulh-71d127.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816e-b107-cb43e3cfa8a9",
+  "frase": "Malandro envelhecido: conter o impulso de falar a própria opinião sobre tudo",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "malandro-envelhecido-conter-o-impulso-de-falar-a-p-3a23a1.mp3"
  },
  {
   "id": "43b710ed-cde3-816e-b2ad-f8f3a506dda9",
@@ -829,6 +1443,44 @@
   "audio": "ignorar-conselhos-de-quem-eu-jamais-seria-6040b8.mp3"
  },
  {
+  "id": "43b710ed-cde3-8171-b7f0-cc4bf1234cb5",
+  "frase": "Me ajude a entender melhor essa questão sob a sua perspectiva",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "me-ajude-a-entender-melhor-essa-questao-sob-a-sua-566c52.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8197-9b85-f937fe161dea",
+  "frase": "Meta ou falsa conquista?",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "meta-ou-falsa-conquista-cd5560.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819d-a638-db93472ddb20",
+  "frase": "Cuidado com maravilhas artificiais",
+  "autor": null,
+  "categorias": [
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "cuidado-com-maravilhas-artificiais-f4fa12.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ac-a593-fa75a9778a57",
   "frase": "Gentil o suficiente",
   "autor": null,
@@ -839,6 +1491,32 @@
   "pesada": false,
   "favorita": false,
   "audio": "gentil-o-suficiente-409cdf.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b2-94e6-cbb57476ed11",
+  "frase": "Mau exemplo que vem de cima",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "mau-exemplo-que-vem-de-cima-4bea80.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c4-87c5-f3c28b8bfb59",
+  "frase": "Governos sustentando pessoas com o dinheiro de quem produz, os beneficiados saem da faixa de desemprego, mas não há produção e geração de riqueza. Aí tome imposto. A taxa de desemprego é medida pela quantidade de pessoas procurando emprego",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "governos-sustentando-pessoas-com-o-dinheiro-de-que-5fac17.mp3"
  },
  {
   "id": "43b710ed-cde3-81cb-b489-fd2cdd977e64",
@@ -852,6 +1530,58 @@
   "pesada": false,
   "favorita": false,
   "audio": "homens-sabios-mesmo-que-todas-as-leis-fossem-aboli-200507.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e2-a8af-d2973ae1ee99",
+  "frase": "Inteligência x sabedoria",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "inteligencia-x-sabedoria-442926.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e8-856f-e7289054f4ad",
+  "frase": "Justiça tendenciosa é sempre desacreditada",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "justica-tendenciosa-e-sempre-desacreditada-e3fc9e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ed-8cad-ef469aa85c0e",
+  "frase": "Fragilidade de confiança",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "fragilidade-de-confianca-73a889.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ee-8dd7-e49a547000aa",
+  "frase": "Independente de esquerda ou de direita, ninguém quer perder seu filho pro crime, não é?",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "independente-de-esquerda-ou-de-direita-ninguem-que-502120.mp3"
  },
  {
   "id": "43b710ed-cde3-81ee-9aab-e28b19fd811b",
@@ -878,6 +1608,111 @@
   "pesada": false,
   "favorita": false,
   "audio": "mesmo-sangrando-nao-entregarei-poder-ao-caos-692a48.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81fb-9a88-dd6af9ec7ecb",
+  "frase": "Você fez isso, pois provavelmente pq algo estava te incomodando, posso saber o que é para não acontecer mais?",
+  "autor": null,
+  "categorias": [
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-fez-isso-pois-provavelmente-pq-algo-estava-te-3e4afa.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8112-b624-e70683ccdaeb",
+  "frase": "Enquanto muitas pessoas focam em consumir informações que não irão lembrar sequer no próximo mês, Buffett foca em conhecimentos e companhias que pouco se alteram (ou que nem se alteram).",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "enquanto-muitas-pessoas-focam-em-consumir-informac-bde5f8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8123-af5c-ed6bcc7b1857",
+  "frase": "É preciso ter um dom enorme para extrair o melhor de alguém. Com a cultura de críticas, comparações e fofocas o mais lógico é extrair justamente o oposto.",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "e-preciso-ter-um-dom-enorme-para-extrair-o-melhor-80b554.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8126-a5fa-d62d24ecf239",
+  "frase": "Evasão de compromissos",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "evasao-de-compromissos-1ab2af.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-812c-ac7e-e64be455e502",
+  "frase": "Eu não posso ver mais jovem de 14, 15 anos assaltando e sendo violentado, assassinado pela polícia, às vezes inocente, ou às vezes porque roubou um celular.",
+  "autor": null,
+  "categorias": [
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "eu-nao-posso-ver-mais-jovem-de-14-15-anos-assaltan-23153d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8138-a72d-eece2c80e70c",
+  "frase": "Então quando você ensina um conceito, muitas pessoas pegam aquele conceito e o tornam em algo absoluto. E saem repetindo como papagaio.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "entao-quando-voce-ensina-um-conceito-muitas-pessoa-628095.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813b-b59a-e51ce197d66f",
+  "frase": "Eu sou completamente convencido de que, até para aceitar fatos explícitos e incontestes, o ser humano precisa de fé, precisa escolher acreditar. E que ninguém deixa de acreditar em algo por falta de provas, mas sim por recusa deliberada, seja lá por qual motivo. Essas discussões de grupo são exemplos disso.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "eu-sou-completamente-convencido-de-que-ate-para-ac-3914eb.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813e-a103-ee0d11e8afd9",
+  "frase": "É natural do ser humano proteger os semelhantes",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "e-natural-do-ser-humano-proteger-os-semelhantes-ffeab7.mp3"
  },
  {
   "id": "43b710ed-cde3-815f-8e14-e57bc0b2d1aa",
@@ -922,6 +1757,33 @@
   "audio": "e-notavel-a-vantagem-que-nos-temos-ao-procurar-nao-e2e8b1.mp3"
  },
  {
+  "id": "43b710ed-cde3-818c-9f21-db05f00b35d8",
+  "frase": "Espremer a realidade para se encaixar no modelo mental",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "espremer-a-realidade-para-se-encaixar-no-modelo-me-11694d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818d-ab36-e5af4cd5a970",
+  "frase": "Então o educador (incluindo obviamente o educador financeiro) tem que: 1) passar um tempo ensinando os conceitos básicos; 2) depois, deve passar um tempo gerando senso crítico em seus alunos sobre os conceitos ensinados (se não vira religião).",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Filosófica",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "entao-o-educador-incluindo-obviamente-o-educador-f-4a22fa.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8194-a8db-c58edf833abe",
   "frase": "É difícil manter hábitos positivos de forma consistente em ambiente negativo. Isso requer muita energia e força de vontade (recursos limitados). No curto prazo, resistimos, no longo prazo cedemos a estímulos do ambiente em que vivemos. Reduzir a exposição a maus estímulos.",
   "autor": null,
@@ -936,6 +1798,20 @@
   "audio": "e-dificil-manter-habitos-positivos-de-forma-consis-166456.mp3"
  },
  {
+  "id": "43b710ed-cde3-81b1-a56d-ea185f156797",
+  "frase": "Fale manso, mas use o porrete",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "fale-manso-mas-use-o-porrete-167ac0.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81b7-8c63-d40c6225c987",
   "frase": "Essa opinião tem o seu valor, mas prefiro não levá-la no meu caminho",
   "autor": null,
@@ -947,6 +1823,147 @@
   "pesada": false,
   "favorita": false,
   "audio": "essa-opiniao-tem-o-seu-valor-mas-prefiro-nao-leva-957c14.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b8-88cc-d35d3a52559c",
+  "frase": "Em nenhum ângulo isso é justo, razoável ou tolerável.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "em-nenhum-angulo-isso-e-justo-razoavel-ou-tolerave-01c5f8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81be-bae7-c287dcf1e396",
+  "frase": "Faltou sensibilidade e saber do que estava falando",
+  "autor": null,
+  "categorias": [
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "faltou-sensibilidade-e-saber-do-que-estava-falando-dd7c55.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81bf-8346-dc4650ed5fc7",
+  "frase": "Escuridão, escassez e rancor",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "escuridao-escassez-e-rancor-33d1e5.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e5-ba37-c872c4f3eade",
+  "frase": "Duplo padrão moral, memória e indignação seletivas, falsa equivalência…",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "duplo-padrao-moral-memoria-e-indignacao-seletivas-e13c0a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ee-b3d4-ca8494af5f63",
+  "frase": "Cuidado com a falácia da falsa equivalência",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "cuidado-com-a-falacia-da-falsa-equivalencia-c0618c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f6-b30d-e49f54ee4256",
+  "frase": "Entendi a explicação, mas não concordo com a justificativa.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "entendi-a-explicacao-mas-nao-concordo-com-a-justif-4edb8a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f7-8597-c969e3ad5655",
+  "frase": "Falência do brasileiro como cidadão",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "falencia-do-brasileiro-como-cidadao-9c3ee7.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81fa-8c20-ce7c4dfb4ba9",
+  "frase": "Enquanto escolhermos entre o mal menor ao invés do bem maior, vai ser isso aí, viu",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "enquanto-escolhermos-entre-o-mal-menor-ao-inves-do-2ea270.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8101-8067-e8345c91548d",
+  "frase": "Corrupção caminha de mãos dadas com miséria, tanto miséria moral quanto miséria social. Falar em prol dos menos favorecidos e apoiar corrupto é algo que pra mim é uma grande falta de coerência.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "corrupcao-caminha-de-maos-dadas-com-miseria-tanto-09a7e5.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8107-90f0-f8aa593d4fb3",
+  "frase": "A palavra se sendo crucial",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-palavra-se-sendo-crucial-bc8140.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-810f-88a8-e9d8584962f5",
+  "frase": "Caridade que funciona é a caridade civil. A caridade do Estado é ineficiente de certa forma e é só uma fração do que recebe é aplicado. A verdadeira qualidade do Estado está disponível para quem está mais próximo dos meus amigos do rei.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "caridade-que-funciona-e-a-caridade-civil-a-caridad-b149f4.mp3"
  },
  {
   "id": "43b710ed-cde3-8148-bdb8-de675fe25a7b",
