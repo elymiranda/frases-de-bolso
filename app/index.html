@@ -15,6 +15,7 @@
     <h1>Frases de bolso</h1>
     <div>
       <button id="btn-adicionar" class="icone so-editor" aria-label="Adicionar frase" hidden>＋</button>
+      <button id="btn-modo" class="icone com-token" aria-label="Modo edição" aria-pressed="false" title="Modo edição" hidden>✏️</button>
       <button id="btn-config" class="icone" aria-label="Opções">⚙︎</button>
     </div>
   </header>
@@ -66,7 +67,7 @@
       <p class="ajuda">Cole um token do GitHub com acesso só a este repositório e permissão <b>Actions: Read and write</b>. Ele fica guardado apenas neste aparelho.
         <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Criar token</a></p>
       <input id="txt-token" type="password" placeholder="github_pat_..." autocomplete="off">
-      <button id="btn-sincronizar" class="discreto so-editor" hidden>🔄 Gerar áudios pendentes agora</button>
+      <button id="btn-sincronizar" class="discreto com-token" hidden>🔄 Gerar áudios pendentes agora</button>
       <p id="pendentes" class="ajuda"></p>
     </details>
     <button id="btn-fechar">Fechar</button>

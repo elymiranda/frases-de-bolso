@@ -85,7 +85,7 @@ function mostrar(frase) {
   $('autor').textContent = frase?.autor ? `— ${frase.autor}` : '';
   $('aviso').hidden = !frase?.pendente;
   $('aviso').textContent = 'Atualizando… o áudio novo fica pronto em uns 2 a 3 minutos.';
-  $('acoes').hidden = !estado.token || !frase;
+  $('acoes').hidden = !estado.token || !estado.modoEdicao || !frase;
   let fav = !!frase && estado.favoritas.has(frase.id);
   $('btn-favorita').textContent = fav ? '★' : '☆';
   $('btn-favorita').classList.toggle('ativa', fav);
@@ -502,10 +502,21 @@ $('btn-sincronizar').addEventListener('click', async () => {
   }
 });
 
+// Modo player (padrão) x modo edição: os botões de editar só aparecem com o modo edição ligado.
 function atualizarModoEditor() {
-  document.querySelectorAll('.so-editor').forEach((el) => { el.hidden = !estado.token; });
+  if (!estado.token) estado.modoEdicao = false;
+  document.querySelectorAll('.com-token').forEach((el) => { el.hidden = !estado.token; });
+  document.querySelectorAll('.so-editor').forEach((el) => { el.hidden = !estado.modoEdicao; });
+  $('btn-modo').setAttribute('aria-pressed', String(!!estado.modoEdicao));
+  document.body.classList.toggle('editando', !!estado.modoEdicao);
   mostrar(estado.atual);
 }
+
+$('btn-modo').addEventListener('click', () => {
+  estado.modoEdicao = !estado.modoEdicao;
+  atualizarModoEditor();
+  avisar(estado.modoEdicao ? 'Modo edição ligado: ＋ adiciona, ✏️ altera, 🗑️ exclui.' : 'Modo player.');
+});
 
 $('txt-token').value = estado.token;
 $('txt-token').addEventListener('change', (e) => {

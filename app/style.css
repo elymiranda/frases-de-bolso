@@ -150,3 +150,6 @@ fieldset#cats label { margin: .2rem 0; font-size: .9rem; color: var(--texto); }
   padding: .7rem 1rem; max-width: 90vw; font-size: .9rem; z-index: 10;
 }
 header > div { display: flex; }
+
+#btn-modo[aria-pressed="true"] { background: var(--destaque, #e0b44c); color: #111; border-radius: 999px; }
+body.editando #cartao { outline: 2px dashed var(--destaque, #e0b44c); outline-offset: 6px; }
