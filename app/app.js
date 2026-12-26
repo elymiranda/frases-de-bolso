@@ -591,5 +591,12 @@ async function iniciar() {
   escolherModo(estado.modo);
 }
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  // Quando uma versão nova do app assume, recarrega uma vez (se não estiver tocando).
+  let tinhaControle = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (tinhaControle && player.paused) location.reload();
+  });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
+}
 iniciar();
