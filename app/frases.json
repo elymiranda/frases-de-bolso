@@ -237,20 +237,6 @@
   "audio": "todo-populista-se-apresenta-como-o-incorporado-do-5fa22e.mp3"
  },
  {
-  "id": "43b710ed-cde3-815c-b1a6-e3a451b755fc",
-  "frase": "Tenho tido o cuidado de criticar pouco, muito eventualmente, e no máximo, o que está errado. Prefiro falar de esperança, vibe positiva e prosperidade com as pessoas. Ver as situações que não estão sob nosso controle apenas com viés cognitivo da antipatia pode levar você a cometer equívocos grosseiros e criar inúmeros pontos cegos.",
-  "autor": null,
-  "categorias": [
-   "Serenidade",
-   "Convivência",
-   "Filosófica"
-  ],
-  "modo": "serenidade",
-  "pesada": false,
-  "favorita": false,
-  "audio": "tenho-tido-o-cuidado-de-criticar-pouco-muito-event-98d3d0.mp3"
- },
- {
   "id": "43b710ed-cde3-815e-96e2-df3443cadbd2",
   "frase": "Talent and potential mean nothing if you can't consistently do the boring things when you don't feel like doing them",
   "autor": null,
@@ -640,16 +626,16 @@
  },
  {
   "id": "43b710ed-cde3-81e8-92c3-df2cafc57bae",
-  "frase": "Respeitar um ambiente que não é seu",
+  "frase": "Você deve respeitar um ambiente que não é seu",
   "autor": null,
   "categorias": [
-   "Convivência",
-   "Serenidade"
+   "Serenidade",
+   "Convivência"
   ],
   "modo": "serenidade",
   "pesada": false,
   "favorita": false,
-  "audio": "respeitar-um-ambiente-que-nao-e-seu-fd1091.mp3"
+  "audio": "voce-deve-respeitar-um-ambiente-que-nao-e-seu-c7da52.mp3"
  },
  {
   "id": "43b710ed-cde3-8103-a0b9-db523bd69c6f",
