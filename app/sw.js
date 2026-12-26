@@ -1,5 +1,6 @@
 // Guarda o app e os áudios já ouvidos no aparelho, para abrir rápido e funcionar offline.
-let VERSAO = 'frases-de-bolso-v9'; // v4: sessão montada no aparelho
+let VERSAO = 'frases-de-bolso-v10'; // muda a cada versão do app
+let AUDIOS = 'frases-de-bolso-audios'; // os áudios ficam num cache próprio, que sobrevive às atualizações
 let BASE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icone.svg',
   'silencio-1.mp3', 'silencio-3.mp3', 'silencio-6.mp3', 'silencio-12.mp3', 'silencio-20.mp3'];
 
@@ -10,7 +11,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((nomes) => Promise.all(nomes.filter((n) => n !== VERSAO).map((n) => caches.delete(n))))
+      .then((nomes) => Promise.all(nomes.filter((n) => n !== VERSAO && n !== AUDIOS).map((n) => caches.delete(n))))
       .then(() => self.clients.claim()),
   );
 });
@@ -22,7 +23,7 @@ self.addEventListener('fetch', (e) => {
   // Áudios: do cache, se já tiver; senão baixa e guarda.
   if (url.pathname.includes('/audios/')) {
     e.respondWith(
-      caches.open(VERSAO).then(async (cache) => {
+      caches.open(AUDIOS).then(async (cache) => {
         let salvo = await cache.match(e.request, { ignoreSearch: true });
         if (salvo) return salvo;
         let res = await fetch(e.request);

@@ -99,6 +99,64 @@ function mostrar(frase) {
 // ---------- MP3: emendar sem recomprimir e saber onde cada frase começa ----------
 
 let cacheBytes = new Map();
+let CACHE_AUDIOS = 'frases-de-bolso-audios'; // o mesmo nome usado no sw.js
+
+// ---------- Frases guardadas no aparelho (offline) ----------
+
+let urlAudio = (f) => new URL(`audios/${f.audio}`, location.href).href;
+
+async function audiosGuardados() {
+  if (!('caches' in window)) return new Set();
+  let cache = await caches.open(CACHE_AUDIOS);
+  return new Set((await cache.keys()).map((r) => r.url.split('?')[0]));
+}
+
+let baixandoTudo = null;
+// Baixa para o aparelho os áudios que faltam (e apaga os que não existem mais).
+function baixarTodas({ silencioso = false } = {}) {
+  if (baixandoTudo) return baixandoTudo;
+  baixandoTudo = (async () => {
+    let cache = await caches.open(CACHE_AUDIOS);
+    let validas = new Set(estado.frases.map(urlAudio));
+    for (let r of await cache.keys()) if (!validas.has(r.url.split('?')[0])) await cache.delete(r);
+    let guardados = await audiosGuardados();
+    let faltam = [...validas].filter((u) => !guardados.has(u));
+    let feitos = 0, falhas = 0;
+    for (let i = 0; i < faltam.length; i += 4) {
+      await Promise.all(faltam.slice(i, i + 4).map(async (u) => {
+        try {
+          let res = await fetch(u, { cache: 'no-cache' });
+          if (!res.ok) throw new Error(res.status);
+          await cache.put(u, res);
+          feitos++;
+        } catch { falhas++; }
+      }));
+      if (!silencioso || $('config').open) $('status-offline').textContent = `Baixando… ${feitos + falhas}/${faltam.length}`;
+    }
+    await atualizarStatusOffline();
+    if (!silencioso) avisar(falhas ? `Faltaram ${falhas} áudios (sem internet?). Tente de novo depois.` : 'Pronto: todas as frases funcionam sem internet.');
+  })().catch(() => {}).finally(() => { baixandoTudo = null; });
+  return baixandoTudo;
+}
+
+async function atualizarStatusOffline() {
+  if (!('caches' in window)) { $('offline').hidden = true; return; }
+  let guardados = await audiosGuardados();
+  let total = estado.frases.length;
+  let prontas = estado.frases.filter((f) => guardados.has(urlAudio(f))).length;
+  let mb = '';
+  try { let e = await navigator.storage.estimate(); mb = ` · ${(e.usage / 1e6).toFixed(0)} MB usados`; } catch {}
+  $('status-offline').textContent = prontas >= total
+    ? `✅ As ${total} frases estão guardadas no aparelho${mb}.`
+    : `${prontas} de ${total} frases guardadas no aparelho${mb}.`;
+  $('btn-baixar').hidden = prontas >= total;
+}
+
+// No Wi-Fi, baixa sozinho em segundo plano (no 4G, só se você pedir).
+function baixarSeWifi() {
+  let c = navigator.connection;
+  if (c && c.type === 'wifi' && !c.saveData) baixarTodas({ silencioso: true });
+}
 
 async function baixar(url) {
   if (!cacheBytes.has(url)) {
@@ -160,8 +218,13 @@ function duracao(b) {
 }
 
 async function montarSessao() {
-  let frases = embaralhar(frasesDoModo()).slice(0, MAX_NA_SESSAO);
-  if (!frases.length) return null;
+  let todas = embaralhar(frasesDoModo());
+  if (!todas.length) return null;
+  // Se já houver bastante coisa guardada no aparelho, monta só com elas (começa na hora, sem gastar 4G).
+  let guardados = await audiosGuardados().catch(() => new Set());
+  let noAparelho = todas.filter((f) => guardados.has(urlAudio(f)));
+  if (noAparelho.length >= Math.min(20, todas.length) || !navigator.onLine) todas = noAparelho.length ? noAparelho : todas;
+  let frases = todas.slice(0, MAX_NA_SESSAO);
   estado.montando = true;
   $('contador').textContent = `Preparando ${frases.length} frases…`;
   try {
@@ -169,9 +232,14 @@ async function montarSessao() {
     let audios = [];
     // Baixa de 6 em 6 (ficam guardados no aparelho para as próximas vezes).
     for (let i = 0; i < frases.length; i += 6) {
-      audios.push(...await Promise.all(frases.slice(i, i + 6).map((f) => baixar(`audios/${f.audio}`))));
+      let lote = await Promise.allSettled(frases.slice(i, i + 6).map((f) => baixar(`audios/${f.audio}`)));
+      audios.push(...lote.map((r) => (r.status === 'fulfilled' ? r.value : null)));
       $('contador').textContent = `Preparando ${audios.length}/${frases.length} frases…`;
     }
+    // Deixa de fora as que não baixaram (ex.: sem sinal).
+    frases = frases.filter((_, i) => audios[i]);
+    audios = audios.filter(Boolean);
+    if (!frases.length) throw new Error('nenhum áudio disponível');
     let partes = [inicio];
     let itens = [];
     let t = duracao(inicio);
@@ -517,6 +585,9 @@ $('btn-excluir').addEventListener('click', async () => {
   }
 });
 
+$('btn-baixar').addEventListener('click', () => baixarTodas());
+$('btn-config').addEventListener('click', () => atualizarStatusOffline());
+
 $('btn-sincronizar').addEventListener('click', async () => {
   try {
     await dispararWorkflow('sincronizar.yml', {});
@@ -583,6 +654,9 @@ async function carregarFrases() {
 async function iniciar() {
   await carregarFrases();
   atualizarModoEditor();
+  try { navigator.storage?.persist?.(); } catch {}
+  setTimeout(baixarSeWifi, 3000);
+  navigator.connection?.addEventListener?.('change', baixarSeWifi);
   vigiarPendentes();
   if (!estado.frases.length) {
     $('frase').textContent = 'Os áudios ainda estão sendo gerados. Volte daqui a pouco.';
