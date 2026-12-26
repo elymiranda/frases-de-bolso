@@ -9,12 +9,22 @@ import difflib
 import json
 import re
 import sys
+import subprocess
 import unicodedata
+
+import numpy
 
 from faster_whisper import WhisperModel
 
 MODELO = sys.argv[1] if len(sys.argv) > 1 else "small"
 modelo = WhisperModel(MODELO, device="cpu", compute_type="int8")
+
+
+def carregar(arquivo):
+    """Decodifica com o ffmpeg (16 kHz, mono) para não depender da biblioteca de áudio do Whisper."""
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", arquivo, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    return numpy.frombuffer(pcm, numpy.int16).astype(numpy.float32) / 32768
 
 NUMEROS = {
     "0": "zero", "1": "um", "2": "dois", "3": "tres", "4": "quatro", "5": "cinco",
@@ -33,7 +43,7 @@ def parecida(a, b):
 
 
 def conferir(arquivo, texto):
-    segmentos, _ = modelo.transcribe(arquivo, language="pt", beam_size=1, vad_filter=False,
+    segmentos, _ = modelo.transcribe(carregar(arquivo), language="pt", beam_size=1, vad_filter=False,
                                      condition_on_previous_text=False)
     ouvido = " ".join(s.text.strip() for s in segmentos)
     esperadas = palavras(texto)
@@ -58,4 +68,5 @@ for linha in sys.stdin:
         ok, ouvido = conferir(pedido["arquivo"], pedido["texto"])
         print(json.dumps({"ok": ok, "ouvido": ouvido}, ensure_ascii=False), flush=True)
     except Exception as erro:  # um áudio problemático não derruba a conferência
+        print(f"conferir.py: erro em {pedido.get('arquivo')}: {erro}", file=sys.stderr, flush=True)
         print(json.dumps({"ok": True, "erro": str(erro)}), flush=True)

@@ -283,6 +283,7 @@ async function main() {
     let cortadas = 0;
     for (let f of aConferir) {
       let c = await conferir(path.join(PASTA_AUDIOS, f.audio), f.frase);
+      if (c.erro) continue; // não deu para conferir: tenta de novo na próxima
       if (c.ok) conferidos.add(f.audio);
       else { f.regravar = true; pendentes.push(f); cortadas++; console.log(`   cortado: "${f.frase.slice(-40)}" → ouvi "…${(c.ouvido || '').slice(-40)}"`); }
     }
