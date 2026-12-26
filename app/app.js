@@ -40,6 +40,8 @@ let estado = {
   sequencia: false,
   baralho: [],
   historico: [], // frases avulsas já mostradas, para o botão voltar
+  fundo: guardado('fundo', ''),
+  volumeFundo: guardado('volumeFundo', 0.35),
   atual: null,
   sessao: null,      // { url, itens: [{ id, inicio }] } quando tocando em sequência
   montando: false,
@@ -118,7 +120,7 @@ function baixarTodas({ silencioso = false } = {}) {
   baixandoTudo = (async () => {
     let cache = await caches.open(CACHE_AUDIOS);
     let validas = new Set(estado.frases.map(urlAudio));
-    for (let r of await cache.keys()) if (!validas.has(r.url.split('?')[0])) await cache.delete(r);
+    for (let r of await cache.keys()) if (!r.url.includes('/fundos/') && !validas.has(r.url.split('?')[0])) await cache.delete(r);
     let guardados = await audiosGuardados();
     let faltam = [...validas].filter((u) => !guardados.has(u));
     let feitos = 0, falhas = 0;
@@ -278,6 +280,7 @@ function irPara(indice) {
 
 function soltarPlayer() {
   player.pause();
+  pararFundo(); // o load() abaixo descarta o evento "pause", então para o fundo aqui
   player.loop = false;
   player.removeAttribute('src');
   player.load();
@@ -401,11 +404,53 @@ $('chk-sequencia').addEventListener('change', (e) => {
   soltarPlayer();
 });
 
+// ---------- Som de fundo ----------
+// Um segundo player, em loop, que acompanha o das frases (toca, pausa e para junto).
+let fundo = new Audio();
+fundo.loop = true;
+fundo.preload = 'none';
+let extensaoFundo = fundo.canPlayType('audio/ogg; codecs=opus') ? 'ogg' : 'mp3';
+let fadeFundo = null;
+
+function ajustarVolumeFundo(alvo, segundos, depois) {
+  clearInterval(fadeFundo);
+  let passos = Math.max(1, Math.round(segundos * 10));
+  let inicio = fundo.volume;
+  let k = 0;
+  fadeFundo = setInterval(() => {
+    k++;
+    fundo.volume = Math.min(1, Math.max(0, inicio + (alvo - inicio) * (k / passos)));
+    if (k >= passos) { clearInterval(fadeFundo); depois?.(); }
+  }, 100);
+}
+
+function tocarFundo() {
+  if (!estado.fundo) return;
+  let src = new URL(`fundos/${estado.fundo}.${extensaoFundo}`, location.href).href;
+  if (fundo.src !== src) {
+    fundo.src = src;
+    fundo.volume = 0;
+    // Guarda o arquivo inteiro no aparelho (o player pede em pedaços, que não ficam guardados).
+    if ('caches' in window) caches.open(CACHE_AUDIOS).then(async (c) => { if (!(await c.match(src))) c.add(src); }).catch(() => {});
+  }
+  if (fundo.paused) fundo.volume = 0;
+  fundo.play().catch(() => {});
+  ajustarVolumeFundo(estado.volumeFundo, 2);
+}
+
+function pararFundo(segundos = 0.6) {
+  if (fundo.paused) return;
+  ajustarVolumeFundo(0, segundos, () => fundo.pause());
+}
+
 player.addEventListener('play', () => {
+  tocarFundo();
   atualizarBotaoTocar();
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
 });
 player.addEventListener('pause', () => {
+  // Frase avulsa que terminou: o fundo sai devagar; pausa pelo botão: sai rápido.
+  pararFundo(player.ended ? 4 : 0.6);
   atualizarBotaoTocar();
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
 });
@@ -417,7 +462,16 @@ player.addEventListener('timeupdate', () => {
   if (!estado.sessao) return;
   let frase = estado.porId.get(estado.sessao.itens[indiceNaSessao(player.currentTime)].id);
   if (frase && frase !== estado.atual) mostrar(frase);
-  if (estado.fimDoTimer && Date.now() > estado.fimDoTimer) pararSequencia();
+  if (estado.fimDoTimer && Date.now() > estado.fimDoTimer) {
+    // Fim do timer do Dormir: abaixa frases e fundo devagar (10 s) e então para.
+    estado.fimDoTimer = null;
+    ajustarVolumeFundo(0, 10);
+    let k = 0;
+    let fade = setInterval(() => {
+      player.volume = Math.max(0, 1 - ++k / 100);
+      if (k >= 100) { clearInterval(fade); pararSequencia(); player.volume = 1; }
+    }, 100);
+  }
 });
 
 if ('mediaSession' in navigator) {
@@ -441,6 +495,26 @@ $('chk-pesadas').addEventListener('change', (e) => {
   if (!estado.sessao) mostrar(estado.atual && (!estado.atual.pesada || estado.pesadas) ? estado.atual : proximaFrase());
 });
 $('sel-pausa').addEventListener('change', (e) => { estado.pausa = Number(e.target.value); guardar('pausa', estado.pausa); });
+$('sel-fundo').value = estado.fundo;
+$('rng-fundo').value = String(estado.volumeFundo);
+$('linha-volume').hidden = !estado.fundo;
+$('sel-fundo').addEventListener('change', (e) => {
+  estado.fundo = e.target.value;
+  guardar('fundo', estado.fundo);
+  $('linha-volume').hidden = !estado.fundo;
+  if (!estado.fundo) { pararFundo(); return; }
+  fundo.pause();
+  tocarFundo();
+  // Sem frase tocando, é só uma amostra de alguns segundos.
+  if (player.paused) setTimeout(() => { if (player.paused) pararFundo(1.5); }, 6000);
+});
+$('rng-fundo').addEventListener('input', (e) => {
+  estado.volumeFundo = Number(e.target.value);
+  guardar('volumeFundo', estado.volumeFundo);
+  clearInterval(fadeFundo);
+  if (!fundo.paused) fundo.volume = estado.volumeFundo;
+});
+
 $('sel-timer').addEventListener('change', (e) => { estado.timer = Number(e.target.value); guardar('timer', estado.timer); });
 
 // ---------- Editar pelo app ----------
