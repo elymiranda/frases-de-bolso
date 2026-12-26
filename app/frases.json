@@ -1966,6 +1966,136 @@
   "audio": "caridade-que-funciona-e-a-caridade-civil-a-caridad-b149f4.mp3"
  },
  {
+  "id": "43b710ed-cde3-810f-9bf8-ced22bee7a0d",
+  "frase": "Bom senso partir do incomodado é foda",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "bom-senso-partir-do-incomodado-e-foda-697a41.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-810f-bd07-c543ff69ba7a",
+  "frase": "Como podemos julgar a realidade do outro se a minha realidade é outra",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "como-podemos-julgar-a-realidade-do-outro-se-a-minh-d350ad.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8110-a53b-d7491d446196",
+  "frase": "Algumas relações são convergências de interesses",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "algumas-relacoes-sao-convergencias-de-interesses-a902f7.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8123-b6db-e9290b2a243e",
+  "frase": "As nossas preferências não determinam o que é a verdade",
+  "autor": "Carl Sagan",
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "as-nossas-preferencias-nao-determinam-o-que-e-a-ve-4c1064.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8127-a9fc-ce5f2ef8ebd7",
+  "frase": "A criatividade, que buscava ardentemente, mas raramente encontrava a virtude, muitas vezes é uma violação até então inimaginável das regras do sistema de onde surge",
+  "autor": "Daniel Dennett",
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-criatividade-que-buscava-ardentemente-mas-rarame-aa8b7c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8129-8fff-eb250b13a710",
+  "frase": "Cuidado com sua bússola moral em áreas cinzas",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "cuidado-com-sua-bussola-moral-em-areas-cinzas-5dbaac.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8136-850f-dc25e8940e41",
+  "frase": "\"Aumento da renda média\" muitas vezes vem junto com o aumento bem maior dos preços das coisas. Aumento da renda, sem aumento da produtividade = inflação.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "aumento-da-renda-media-muitas-vezes-vem-junto-com-284202.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813a-bd13-e975eebb5c8d",
+  "frase": "Certa vez, tive a certeza de que poderia convencer um milionário na sexta-feira a investir em uma revolução no sábado, com a qual ele faria um grande lucro no domingo, ainda que estivesse certo de que seria executado na segunda.",
+  "autor": "Saul Alinsky",
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "certa-vez-tive-a-certeza-de-que-poderia-convencer-63383c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813d-9a49-f1a4ff05ea7d",
+  "frase": "Deu aula pra quem precisava aprender, mas foi duro com quem precisava de compaixão",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "deu-aula-pra-quem-precisava-aprender-mas-foi-duro-0552c8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8146-9638-c82ef65687ad",
+  "frase": "Carinho ensaiado do povo",
+  "autor": null,
+  "categorias": [
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "carinho-ensaiado-do-povo-b130d5.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8148-bdb8-de675fe25a7b",
   "frase": "Se sua boca estiver aberta, você não está aprendendo. / Ninguém jamais foi despedido por escutar demais.",
   "autor": "Buda / Calvin Coolidge",
@@ -1993,6 +2123,47 @@
   "audio": "crescer-doi-955d1b.mp3"
  },
  {
+  "id": "43b710ed-cde3-815b-9562-d8d88647479a",
+  "frase": "Antes de discutir política, descubra se a pessoa entende o básico sobre inflação, Selic, câmbio, dívida pública e política fiscal. Se não, preserve sua paz.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "antes-de-discutir-politica-descubra-se-a-pessoa-en-1b4806.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8173-ae4d-e5df1d78cd31",
+  "frase": "A pessoa que recebia a ajuda não aprendia nada com a situação e não evoluía e eu posava de bonzao. quem qr tirar vantagem nas minimas coisas causa problema pelas coisas menores. sempre depois me foi cobrado cada centavo e o que cedi parece que não teve relevância alguma.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-pessoa-que-recebia-a-ajuda-nao-aprendia-nada-com-08d991.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8175-b462-ccf51549335f",
+  "frase": "A cultura da desonestidade é exaustiva",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-cultura-da-desonestidade-e-exaustiva-26a8b2.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8178-9bfc-e7cf06f660ee",
   "frase": "A gente pode até discordar em muita coisa, mas temos em comum a vontade que o produto dê certo",
   "autor": null,
@@ -2007,6 +2178,80 @@
   "audio": "a-gente-pode-ate-discordar-em-muita-coisa-mas-temo-ddb561.mp3"
  },
  {
+  "id": "43b710ed-cde3-817d-b44e-f4bc83b6814e",
+  "frase": "Área cinza",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "area-cinza-5705f1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-817f-a467-c624a0d64507",
+  "frase": "A morte a doença e a fome fazendo em conjunto uma apoiando a outra",
+  "autor": null,
+  "categorias": [
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-morte-a-doenca-e-a-fome-fazendo-em-conjunto-uma-0cd699.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8189-b756-e95a7cd422cd",
+  "frase": "A bomba de hiroshima veio, mas eu acredito que não virá a de nagasaki",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-bomba-de-hiroshima-veio-mas-eu-acredito-que-nao-864f84.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818b-8bf2-cca48a943e90",
+  "frase": "Administração é fazer as coisas direito. Liderança é fazer as coisas certas. Quando você vê um negócio bem-sucedido é porque alguém, algum dia, tomou uma decisão corajosa. A única fonte de lucro é o cliente.",
+  "autor": "Peter Drucker",
+  "categorias": [
+   "Trabalho",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "administracao-e-fazer-as-coisas-direito-lideranca-4486ff.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818d-ae6c-df9b8f0010a6",
+  "frase": "Discernimento obscurecido pela emoção",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "discernimento-obscurecido-pela-emocao-59b975.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8192-b289-cec4b97a20b0",
+  "frase": "Acreditar nas próprias mentiras",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "acreditar-nas-proprias-mentiras-bb3381.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8194-b10d-ecfbc35ac44c",
   "frase": "Creio que a chance de dar encheção de saco para você é nula, mas o teste do travesseiro é o melhor que há!",
   "autor": null,
@@ -2018,6 +2263,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "creio-que-a-chance-de-dar-enchecao-de-saco-para-vo-8e6913.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8196-8fb2-e33e8eecab5c",
+  "frase": "A cada século conseguimos resolver mais coisas que não dependem do estado.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-cada-seculo-conseguimos-resolver-mais-coisas-que-d87299.mp3"
  },
  {
   "id": "43b710ed-cde3-81ba-8db7-fd29bcc31bb2",
