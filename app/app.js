@@ -39,6 +39,7 @@ let estado = {
   timer: guardado('timer', 20),
   sequencia: false,
   baralho: [],
+  historico: [], // frases avulsas já mostradas, para o botão voltar
   atual: null,
   sessao: null,      // { url, itens: [{ id, inicio }] } quando tocando em sequência
   montando: false,
@@ -244,7 +245,27 @@ function avancar() {
     irPara((indiceNaSessao(player.currentTime) + 1) % estado.sessao.itens.length);
     return;
   }
+  if (estado.atual) estado.historico = [...estado.historico.slice(-49), estado.atual];
   mostrar(proximaFrase());
+  tocarAvulsa();
+}
+
+// Voltar: com mais de 3 s da frase já tocados, recomeça a mesma; senão, vai para a anterior.
+function voltar() {
+  if (estado.sessao) {
+    let n = estado.sessao.itens.length;
+    let i = indiceNaSessao(player.currentTime);
+    let jaTocou = player.currentTime - estado.sessao.itens[i].inicio;
+    irPara(jaTocou > 3 ? i : (i - 1 + n) % n);
+    return;
+  }
+  let tocando = player.currentSrc && !player.paused;
+  if (tocando && player.currentTime > 3) { player.currentTime = 0; return; }
+  let anterior = estado.historico.pop();
+  if (anterior && estado.porId.has(anterior.id)) {
+    if (estado.atual) estado.baralho.unshift(estado.atual); // o avançar volta a ela depois
+    mostrar(estado.porId.get(anterior.id));
+  }
   tocarAvulsa();
 }
 
@@ -260,6 +281,7 @@ function escolherModo(id) {
   estado.modo = id;
   guardar('modo', id);
   estado.baralho = [];
+  estado.historico = [];
   descartarSessao();
   soltarPlayer();
   document.querySelectorAll('.modo').forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === id));
@@ -295,6 +317,7 @@ $('btn-tocar').addEventListener('click', () => {
 });
 
 $('btn-proxima').addEventListener('click', avancar);
+$('btn-anterior').addEventListener('click', voltar);
 
 $('btn-favorita').addEventListener('click', () => {
   let f = estado.atual;
@@ -333,6 +356,7 @@ if ('mediaSession' in navigator) {
   navigator.mediaSession.setActionHandler('play', () => player.play());
   navigator.mediaSession.setActionHandler('pause', () => player.pause());
   navigator.mediaSession.setActionHandler('nexttrack', avancar);
+  navigator.mediaSession.setActionHandler('previoustrack', voltar);
   navigator.mediaSession.setActionHandler('stop', pararSequencia);
 }
 
