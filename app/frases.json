@@ -2266,6 +2266,68 @@
   "audio": "a-cada-seculo-conseguimos-resolver-mais-coisas-que-d87299.mp3"
  },
  {
+  "id": "43b710ed-cde3-81ab-9ccd-c70af99cef92",
+  "frase": "A lama do se",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-lama-do-se-f75848.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ac-bda1-fc882d3479ee",
+  "frase": "Capítulo final de uma história de perdas",
+  "autor": null,
+  "categorias": [
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "capitulo-final-de-uma-historia-de-perdas-591352.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ad-90c4-d3fbc39f7718",
+  "frase": "Austero contundente e o eloquente",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "austero-contundente-e-o-eloquente-a74e0a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b4-8ca9-e3b96e7db63d",
+  "frase": "Atalhos nocivos: prometer sem reformar, gastar sem limite, crescer o estado em vez de fortalecer (em sentido amplo) o cidadão e meio para livres trocas. A culpa pelo que dá errado é sempre do outro, do externo, do rico, dos empresários. Todo mundo quer salvar o país, mas não quer estudar 30 anos de história para ver o que deu errado",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "atalhos-nocivos-prometer-sem-reformar-gastar-sem-l-d80001.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b4-a6f6-c86e437f62ff",
+  "frase": "Apelo ao medo leva à receptividade passiva pra doutrinações que você não aceitaria em outra situação",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "apelo-ao-medo-leva-a-receptividade-passiva-pra-dou-72fafe.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ba-8db7-fd29bcc31bb2",
   "frase": "Algo foge do meu controle? Preciso necessariamente me transtornar ou entrar em aflição? Preciso entrar em guerra com essa pessoa por ela pensar diferente de mim?",
   "autor": null,
