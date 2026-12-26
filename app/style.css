@@ -153,3 +153,8 @@ header > div { display: flex; }
 
 #btn-modo[aria-pressed="true"] { background: var(--destaque, #e0b44c); color: #111; border-radius: 999px; }
 body.editando #cartao { outline: 2px dashed var(--destaque, #e0b44c); outline-offset: 6px; }
+
+#cartao { position: relative; }
+#cartao #btn-favorita { position: absolute; top: .4rem; right: .4rem; font-size: 1.4rem; opacity: .7; }
+#cartao #btn-favorita.ativa { opacity: 1; }
+#frase { padding-right: 1.6rem; }
