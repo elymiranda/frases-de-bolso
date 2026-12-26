@@ -10,7 +10,8 @@
 
 import { readFile, writeFile, mkdir, readdir, access, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { execFile } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
+import readline from 'node:readline';
 import { promisify } from 'node:util';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,6 +29,12 @@ let DELAY_MS = Number(process.env.DELAY_MS || 7000); // nível pago 1: 10 pedido
 let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 95); // nível pago 1: 100 pedidos por dia
 // Após uma edição pelo app, gera só as marcadas como "Nova" (rápido); o resto fica para a sincronização diária.
 let SOMENTE_NOVAS = process.env.SOMENTE_NOVAS === '1';
+// O Gemini às vezes corta a última palavra. Depois de gerar, o áudio é "escutado" (Whisper, scripts/conferir.py)
+// para ver se a última palavra foi dita; se não foi, pede de novo. Sem Python/Whisper, gera sem conferir.
+let TENTATIVAS_CORTE = 3;
+let MODELO_WHISPER = process.env.MODELO_WHISPER || 'small';
+// Áudios já conferidos (ou regravados) por causa de final cortado, para não regravar em loop.
+let ARQUIVO_CONFERIDOS = path.join(RAIZ, 'scripts', 'finais-conferidos.json');
 
 // Ordem de geração: primeiro as marcadas como "Nova", depois por modo, nesta ordem.
 let PRIORIDADE = ['serenidade', 'motivacao', 'reflexao', 'ironia', 'zoacao'];
@@ -110,15 +117,18 @@ async function lerFrasesDoNotion() {
 
 let formato = 'atual'; // vira 'legado' sozinho se a API recusar o formato atual
 
+// Reticências no fim pedem uma pausa depois da última palavra.
+let comPausaFinal = (frase) => `${frase.trim().replace(/[.…]+$/, '')}…`;
+
 function corpoRequisicao(frase, estilo) {
   if (formato === 'atual') {
     return {
-      contents: [{ role: 'user', parts: [{ text: frase, speech_metadata: { style: estilo } }] }],
+      contents: [{ role: 'user', parts: [{ text: comPausaFinal(frase), speech_metadata: { style: estilo } }] }],
       generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { voice: VOZ } } },
     };
   }
   return {
-    contents: [{ role: 'user', parts: [{ text: `${estilo}\nLeia em português do Brasil, exatamente, o texto a seguir:\n${frase}` }] }],
+    contents: [{ role: 'user', parts: [{ text: `${estilo}\nLeia em português do Brasil, exatamente, o texto a seguir:\n${comPausaFinal(frase)}` }] }],
     generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOZ } } } },
   };
 }
@@ -135,15 +145,52 @@ async function chamarGemini(frase, estilo) {
     erro.status = res.status;
     throw erro;
   }
-  let parte = json?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData || p.inline_data);
-  let dados = parte?.inlineData?.data || parte?.inline_data?.data;
-  if (!dados) throw new Error('A resposta veio sem áudio: ' + JSON.stringify(json).slice(0, 300));
-  return Buffer.from(dados, 'base64');
+  let candidato = json?.candidates?.[0];
+  // A resposta pode vir em mais de um pedaço de áudio: junta todos.
+  let pedacos = (candidato?.content?.parts || [])
+    .map((p) => p.inlineData?.data || p.inline_data?.data)
+    .filter(Boolean)
+    .map((d) => pcmDe(Buffer.from(d, 'base64')));
+  if (!pedacos.length) throw new Error('A resposta veio sem áudio: ' + JSON.stringify(json).slice(0, 300));
+  return { pcm: Buffer.concat(pedacos), fim: candidato?.finishReason || '' };
 }
 
-async function sintetizar(frase, estilo) {
+// Devolve só as amostras PCM (tira o cabeçalho, se vier em WAV).
+function pcmDe(buf) {
+  if (buf.subarray(0, 4).toString('ascii') !== 'RIFF') return buf;
+  let i = 12;
+  while (i + 8 <= buf.length) {
+    let id = buf.subarray(i, i + 4).toString('ascii');
+    let tam = buf.readUInt32LE(i + 4);
+    if (id === 'data') return buf.subarray(i + 8, i + 8 + tam);
+    i += 8 + tam + (tam % 2);
+  }
+  return buf.subarray(44);
+}
+
+let pedidos = 0; // pedidos ao Gemini nesta execução (o limite diário conta pedidos, não frases)
+
+// Gera o áudio (e grava em `destino`); se a última palavra não foi dita, tenta de novo.
+async function gerarConferido(f, destino, salvar) {
+  let ultimo = null;
+  for (let t = 1; t <= TENTATIVAS_CORTE; t++) {
+    let r = await pedirAudio(f.frase, ESTILOS[f.modo]);
+    await salvar(garantirWav(r.pcm));
+    let c = await conferir(destino, f.frase);
+    if (c.ok) return true;
+    ultimo = c.ouvido;
+    console.log(`   final cortado (ouvi: "…${(c.ouvido || '').slice(-50)}"); pedindo de novo`);
+    if (pedidos >= MAX_POR_EXECUCAO) break;
+    await esperar(DELAY_MS);
+  }
+  console.log(`   continua cortado depois de ${TENTATIVAS_CORTE} tentativas; fica o último (ouvi: "…${(ultimo || '').slice(-50)}")`);
+  return false;
+}
+
+async function pedirAudio(frase, estilo) {
   for (let tentativa = 1; ; tentativa++) {
     try {
+      pedidos++;
       return await chamarGemini(frase, estilo);
     } catch (erro) {
       if (erro.status === 400 && formato === 'atual') {
@@ -175,6 +222,31 @@ function garantirWav(buf) {
   return Buffer.concat([cab, buf]);
 }
 
+// ---------- Conferência (Whisper) ----------
+
+let conferidor = null;
+async function iniciarConferidor() {
+  let proc = spawn('python3', [path.join(RAIZ, 'scripts', 'conferir.py'), MODELO_WHISPER], { stdio: ['pipe', 'pipe', 'inherit'] });
+  let linhas = readline.createInterface({ input: proc.stdout });
+  let fila = [];
+  let pronto = new Promise((ok, falha) => {
+    proc.on('error', falha);
+    proc.on('exit', (c) => { falha(new Error(`conferidor saiu (${c})`)); fila.splice(0).forEach((f) => f.falha(new Error('conferidor saiu'))); });
+    linhas.once('line', () => ok());
+  });
+  linhas.on('line', (l) => { let r = JSON.parse(l); if (!r.pronto) fila.shift()?.ok(r); });
+  await pronto;
+  conferidor = {
+    conferir: (arquivo, texto) => new Promise((ok, falha) => { fila.push({ ok, falha }); proc.stdin.write(JSON.stringify({ arquivo, texto }) + '\n'); }),
+    fechar: () => proc.stdin.end(),
+  };
+}
+
+async function conferir(arquivo, texto) {
+  if (!conferidor) return { ok: true };
+  try { return await conferidor.conferir(arquivo, texto); } catch { return { ok: true }; }
+}
+
 // ---------- Principal ----------
 
 async function main() {
@@ -192,29 +264,51 @@ async function main() {
     .map((f) => ({ ...f, modo: escolherModo(f.categorias), audio: `${nomeArquivo(f.frase)}.${ext}` }));
   console.log(`${todas.length} frases no Notion, ${validas.length} entram no app.`);
 
+  let conferidos = new Set(JSON.parse(await readFile(ARQUIVO_CONFERIDOS, 'utf8').catch(() => '[]')));
+  await iniciarConferidor().then(
+    () => console.log('Conferência de final cortado: ligada.'),
+    () => console.log('Conferência de final cortado: desligada (sem Python/faster-whisper).'),
+  );
   let pendentes = [];
+  let aConferir = [];
   for (let f of validas) {
-    if (f.nova || (!SOMENTE_NOVAS && !(await existe(path.join(PASTA_AUDIOS, f.audio))))) pendentes.push(f);
+    let arquivo = path.join(PASTA_AUDIOS, f.audio);
+    let tem = await existe(arquivo);
+    if (f.nova || (!SOMENTE_NOVAS && !tem)) pendentes.push(f);
+    else if (tem && !SOMENTE_NOVAS && conferidor && !conferidos.has(f.audio)) aConferir.push(f);
   }
-  pendentes.sort((a, b) => (b.nova - a.nova) || (PRIORIDADE.indexOf(a.modo) - PRIORIDADE.indexOf(b.modo)));
+  // Áudios antigos ainda não conferidos: os cortados entram na fila para regravar (uma vez só).
+  if (aConferir.length) {
+    console.log(`Conferindo ${aConferir.length} áudios já existentes…`);
+    let cortadas = 0;
+    for (let f of aConferir) {
+      let c = await conferir(path.join(PASTA_AUDIOS, f.audio), f.frase);
+      if (c.ok) conferidos.add(f.audio);
+      else { f.regravar = true; pendentes.push(f); cortadas++; console.log(`   cortado: "${f.frase.slice(-40)}" → ouvi "…${(c.ouvido || '').slice(-40)}"`); }
+    }
+    console.log(`${cortadas} de ${aConferir.length} estão com o final cortado e vão ser regravados.`);
+  }
+  // Ordem: "Nova" primeiro, depois as cortadas, depois as que faltam (por modo).
+  pendentes.sort((a, b) => (b.nova - a.nova) || ((b.regravar || 0) - (a.regravar || 0)) || (PRIORIDADE.indexOf(a.modo) - PRIORIDADE.indexOf(b.modo)));
   console.log(`${pendentes.length} precisam de áudio${pendentes.length > MAX_POR_EXECUCAO ? ` (faço ${MAX_POR_EXECUCAO} agora, o resto na próxima)` : ''}.\n`);
 
   let geradas = 0, falhas = 0;
-  for (let [i, f] of pendentes.slice(0, MAX_POR_EXECUCAO).entries()) {
-    console.log(`[${i + 1}/${Math.min(pendentes.length, MAX_POR_EXECUCAO)}] (${f.modo}) ${f.frase.slice(0, 70)}`);
+  for (let [i, f] of pendentes.entries()) {
+    if (pedidos >= MAX_POR_EXECUCAO) { console.log(`\nLimite de ${MAX_POR_EXECUCAO} pedidos nesta execução; o resto fica para a próxima.`); break; }
+    console.log(`[${i + 1}/${pendentes.length}]${f.regravar ? ' (regravando)' : ''} (${f.modo}) ${f.frase.slice(0, 70)}`);
     try {
-      let wav = garantirWav(await sintetizar(f.frase, ESTILOS[f.modo]));
       let destino = path.join(PASTA_AUDIOS, f.audio);
-      if (temFfmpeg) {
+      let salvar = async (wav) => {
+        if (!temFfmpeg) return writeFile(destino, wav);
         let temp = `${destino}.tmp.wav`;
         await writeFile(temp, wav);
         // Meio segundo de silêncio no início: sem ele, celulares e fones Bluetooth costumam engolir a primeira sílaba.
         await exec('ffmpeg', ['-y', '-loglevel', 'error', '-i', temp, '-af', 'adelay=500:all=1,apad=pad_dur=0.3', '-ac', '1', '-b:a', '64k', destino]);
         await unlink(temp);
-      } else {
-        await writeFile(destino, wav);
-      }
+      };
+      await gerarConferido(f, destino, salvar);
       if (f.nova) await notion('PATCH', `pages/${f.id}`, { properties: { Nova: { checkbox: false } } });
+      conferidos.add(f.audio);
       geradas++;
     } catch (erro) {
       if (erro.cotaDiaria) {
@@ -242,6 +336,9 @@ async function main() {
   for (let arq of await readdir(PASTA_AUDIOS)) {
     if (/\.(mp3|wav)$/.test(arq) && !usados.has(arq)) { await unlink(path.join(PASTA_AUDIOS, arq)); removidos++; }
   }
+
+  conferidor?.fechar();
+  await writeFile(ARQUIVO_CONFERIDOS, JSON.stringify([...conferidos].filter((a) => usados.has(a)).sort(), null, 1) + '\n');
 
   console.log(`\nPronto: ${geradas} áudios gerados, ${falhas} falhas, ${removidos} removidos. O app tem ${noApp.length} frases.`);
 }
