@@ -1,5 +1,45 @@
 [
  {
+  "id": "43b710ed-cde3-81d0-b325-e0ffe0a5551d",
+  "frase": "Eu sempre vou tentar uma solução que não tenha que falar com ser humano",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "eu-sempre-vou-tentar-uma-solucao-que-nao-tenha-que-7d7458.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-811f-9f02-c246ef5cb2c3",
+  "frase": "Você está trazendo lógica e argumentação coesa. Não é assim que as discussões funcionam atualmente na internet",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-esta-trazendo-logica-e-argumentacao-coesa-nao-27bb3c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8138-9928-eb57ae2c84aa",
+  "frase": "Venderam a ideia que a escola deve ser sempre divertida, e o professor tem que ser um animador de plateia.",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "venderam-a-ideia-que-a-escola-deve-ser-sempre-dive-565ab2.mp3"
+ },
+ {
   "id": "43b710ed-cde3-814a-a273-d6009200d111",
   "frase": "Você deve se forçar a considerar argumentos opostos, especialmente quando eles desafiam suas ideias favoritas",
   "autor": null,
@@ -120,6 +160,20 @@
   "audio": "ter-o-direito-de-fazer-uma-coisa-nao-e-o-mesmo-que-106962.mp3"
  },
  {
+  "id": "43b710ed-cde3-8114-a8bb-d500091887c3",
+  "frase": "Tem corrupto dormindo no seu coração",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tem-corrupto-dormindo-no-seu-coracao-a13adc.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8118-887c-d18491006cba",
   "frase": "Uma coisa morta pode ir com a corrente, mas só uma coisa viva pode ir contra ela",
   "autor": null,
@@ -171,6 +225,20 @@
   "audio": "talvez-eu-calado-voces-escutem-melhor-a6b698.mp3"
  },
  {
+  "id": "43b710ed-cde3-8125-b6c3-ca9c181d25ac",
+  "frase": "Sinalizar virtude em vez de gerar real impacto positivo",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "sinalizar-virtude-em-vez-de-gerar-real-impacto-pos-8a5702.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8134-952e-f922ff8be989",
   "frase": "Uma das poucas leis férreas da história é que os luxos tendem a se tornar necessidades e gerar novas obrigações.",
   "autor": null,
@@ -211,6 +279,19 @@
   "audio": "um-homem-em-paz-nao-negocia-com-a-loucura-9304a3.mp3"
  },
  {
+  "id": "43b710ed-cde3-813f-a539-d3bc04b2a93f",
+  "frase": "Tudo que parece pirâmide é pirâmide, especialmente se você precisa explicar que não é pirâmide",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tudo-que-parece-piramide-e-piramide-especialmente-18e9ea.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8146-ae26-ed196d608fcd",
   "frase": "Tornar os problemas ainda mais pesados não vai ajudar",
   "autor": null,
@@ -224,6 +305,31 @@
   "audio": "tornar-os-problemas-ainda-mais-pesados-nao-vai-aju-55f669.mp3"
  },
  {
+  "id": "43b710ed-cde3-814d-b30e-f0d77488099c",
+  "frase": "Visão exacerbada a respeito de si",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "visao-exacerbada-a-respeito-de-si-4d10f2.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814f-8084-c6b57fcba7f2",
+  "frase": "Só não sei como iremos explicar isso quando os extraterrestres chegarem",
+  "autor": null,
+  "categorias": [
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "so-nao-sei-como-iremos-explicar-isso-quando-os-ext-294bdf.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8159-88e1-fe96e0e1dab1",
   "frase": "Todo populista se apresenta como o incorporado do povo contra alguma elite corrupta",
   "autor": null,
@@ -235,6 +341,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "todo-populista-se-apresenta-como-o-incorporado-do-5fa22e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-815e-8d28-f1688e26e419",
+  "frase": "Todo homem que ataca a livre iniciativa desfruta em silêncio de tudo o que ela lhe deu",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "todo-homem-que-ataca-a-livre-iniciativa-desfruta-e-2738da.mp3"
  },
  {
   "id": "43b710ed-cde3-815e-96e2-df3443cadbd2",
@@ -303,6 +423,47 @@
   "audio": "uma-boa-conversa-nao-tem-ganhador-nao-se-precisa-c-544fb2.mp3"
  },
  {
+  "id": "43b710ed-cde3-8197-97d1-e951ca8f3bba",
+  "frase": "Taxação sobre grandes pobrezas",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "taxacao-sobre-grandes-pobrezas-d5ae58.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819d-8dbc-dc46b9861ea2",
+  "frase": "Vamos acabar com a polarização destruindo um dos polos.",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vamos-acabar-com-a-polarizacao-destruindo-um-dos-p-1098cd.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819d-b6be-ff60072779ed",
+  "frase": "Vamos trabalhar, senão as contas do governo não fecham",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Trabalho"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vamos-trabalhar-senao-as-contas-do-governo-nao-fec-c6e1c7.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ac-9dee-f7ef4820de72",
   "frase": "Tira a emoção da jogada que a análise fica melhor.",
   "autor": null,
@@ -315,6 +476,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "tira-a-emocao-da-jogada-que-a-analise-fica-melhor-3519ef.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ac-9f3d-ce6bc771f256",
+  "frase": "Vejo tantos heróis trabalhando por amor que se atrasar o pagamento não sobra 1",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Trabalho"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vejo-tantos-herois-trabalhando-por-amor-que-se-atr-26b953.mp3"
  },
  {
   "id": "43b710ed-cde3-81b5-9ab6-cc371d291b46",
@@ -344,6 +518,20 @@
   "audio": "todo-conhecimento-parte-da-duvida-a-duvida-leva-a-e003f3.mp3"
  },
  {
+  "id": "43b710ed-cde3-81ca-8bb1-eada5a6b60e0",
+  "frase": "Toda assistência é bem-vinda, desde que a necessidade dela não tenha sido causada por você",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "toda-assistencia-e-bem-vinda-desde-que-a-necessida-b3eb04.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81d1-aab1-cbfea208101d",
   "frase": "Todo excesso esconde uma falta",
   "autor": null,
@@ -354,6 +542,34 @@
   "pesada": false,
   "favorita": false,
   "audio": "todo-excesso-esconde-uma-falta-bed5ef.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d3-9533-efbbc85e7b67",
+  "frase": "Universidade não pode ser só um cartório pra emitir um papel com carimbo chamado diploma",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "universidade-nao-pode-ser-so-um-cartorio-pra-emiti-0c3a9e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81db-a937-d2d891d33214",
+  "frase": "Um pagaré renegado nas 3 últimas eleições. Ministro ecomunista sem conhecimento da pasta e sem poder de comando. Aprendeu na cartilha militante a mentir muito e falar mal dos outros. Não vai demorar a culpar o capitalismo e os americanos quando a ladainha do governo anterior ficar defasada.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "um-pagare-renegado-nas-3-ultimas-eleicoes-ministro-acd8a2.mp3"
  },
  {
   "id": "43b710ed-cde3-81fb-9191-f5f421c73e61",
@@ -382,6 +598,19 @@
   "audio": "supersalario-nao-e-direito-e-distorcao-fc8b68.mp3"
  },
  {
+  "id": "43b710ed-cde3-8106-85d3-def51412fa99",
+  "frase": "Quando está no poder, o PT nunca sabe de nada e acaba sendo culpado injustamente. É o eterno retorno da ignorância vitimista, alegada nos escândalos do Mensalão, Petrolão e Lava-jato. O governo e a militância petista logo tentam transferir a culpa para gestões da oposição anteriores. Essa falácia, porém, é derrubada pela realidade dos números.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quando-esta-no-poder-o-pt-nunca-sabe-de-nada-e-aca-2d67bf.mp3"
+ },
+ {
   "id": "43b710ed-cde3-810a-93b5-ee6af9d85f7f",
   "frase": "Quando as pessoas querem acreditar, a realidade não é mais importante",
   "autor": null,
@@ -394,6 +623,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "quando-as-pessoas-querem-acreditar-a-realidade-nao-10780d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8118-88dd-d91a752aa600",
+  "frase": "Segurança não é mais um direito, mas sim um serviço",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "seguranca-nao-e-mais-um-direito-mas-sim-um-servico-38e126.mp3"
  },
  {
   "id": "43b710ed-cde3-8118-9f50-d65437ecc098",
@@ -409,6 +651,32 @@
   "audio": "saber-que-vamos-morrer-um-dia-nao-deve-ser-um-apoi-c31d28.mp3"
  },
  {
+  "id": "43b710ed-cde3-812e-ac0f-c6094856ecb9",
+  "frase": "Roubado é mais gostoso. Aplaudir o malandro e sorrir da vítima. Se duvidar, colocando a culpa ou na vítima ou em quem o denuncia.",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "roubado-e-mais-gostoso-aplaudir-o-malandro-e-sorri-d1141e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8140-bfa7-ecb22b5a861d",
+  "frase": "Se não tem meu carimbo, vou proteger os brasileiros dos serviços gratuitos e de boa qualidade",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-nao-tem-meu-carimbo-vou-proteger-os-brasileiros-df1736.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8141-a8f2-f6bbbb3dcc8c",
   "frase": "Saber ouvir é importante. Tem pessoas que estão o tempo todo julgando, vendo pontos de exceção, o que é certo ou errado.",
   "autor": null,
@@ -422,6 +690,19 @@
   "audio": "saber-ouvir-e-importante-tem-pessoas-que-estao-o-t-a0e82c.mp3"
  },
  {
+  "id": "43b710ed-cde3-8149-aa11-de4ec37311dd",
+  "frase": "Se tivesse feito isso, não estaria expressando sua ignorância",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-tivesse-feito-isso-nao-estaria-expressando-sua-a15be4.mp3"
+ },
+ {
   "id": "43b710ed-cde3-814b-aece-ddc8dc526b79",
   "frase": "Se a gente traz a tecnologia na frente, não necessariamente estaremos resolvendo o problema dos outros",
   "autor": null,
@@ -433,6 +714,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "se-a-gente-traz-a-tecnologia-na-frente-nao-necessa-3bebbe.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8151-9814-f4318b652a48",
+  "frase": "Quebramos e avisamos",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quebramos-e-avisamos-28b3cf.mp3"
  },
  {
   "id": "43b710ed-cde3-8166-8e57-d45fc60e6337",
@@ -475,6 +769,20 @@
   "audio": "se-nao-tem-importancia-a-ordem-acaba-importando-a-d92856.mp3"
  },
  {
+  "id": "43b710ed-cde3-8183-8ffc-fb26e96c33b7",
+  "frase": "Revolta contra a responsabilidade fiscal",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "revolta-contra-a-responsabilidade-fiscal-fbbaba.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8193-95ff-c191341de217",
   "frase": "Se preocupa com o que você pode mudar. Isso você não pode mudar. E nem aconteceu ainda. E mesmo que aconteça, e daí? A filosofia não muda.",
   "autor": null,
@@ -502,6 +810,20 @@
   "audio": "resolver-o-problema-errado-inutil-20390d.mp3"
  },
  {
+  "id": "43b710ed-cde3-8195-8172-cfb87a76f461",
+  "frase": "Se o estado precisa trocar uma lâmpada ele contrata um eletricista para segurar a lâmpada e outros 4 para girarem a escada",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-o-estado-precisa-trocar-uma-lampada-ele-contrat-bfbc33.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8195-b6b3-e48742371db8",
   "frase": "Quando descobrirem que assim se vive bem melhor e se ganha mais dinheiro, talvez a lei de Gerson perca espaço, mas vai demorar, o país é continental e tudo muda muito, de região para região.",
   "autor": null,
@@ -514,6 +836,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "quando-descobrirem-que-assim-se-vive-bem-melhor-e-2491b1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8197-9be7-d877fb4cc81d",
+  "frase": "Pretensa coragem que denota um claro medo",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pretensa-coragem-que-denota-um-claro-medo-74d6bc.mp3"
  },
  {
   "id": "43b710ed-cde3-8199-bac3-f88275a44e35",
@@ -556,6 +891,32 @@
   "audio": "sempre-que-vc-relata-seus-problemas-como-justifica-83253b.mp3"
  },
  {
+  "id": "43b710ed-cde3-81a8-85ce-c3523b48a9ce",
+  "frase": "Semblante de eleição",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "semblante-de-eleicao-737167.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b0-b235-ef860e1635af",
+  "frase": "Ser ignorante de propósito",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ser-ignorante-de-proposito-02d85d.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81b3-a6db-f6e8bb7b1603",
   "frase": "Se você joga um jogo no qual outras pessoas têm aptidão e você não, você perderá.",
   "autor": null,
@@ -568,6 +929,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "se-voce-joga-um-jogo-no-qual-outras-pessoas-tem-ap-5978ee.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b4-a2e7-ca47ad95f865",
+  "frase": "Serviço público: garantiu duas coisas, não ser pobre e não ser rico. Trabalho voluntário: se fizer ou não fizer, nada acontece",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Trabalho",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "servico-publico-garantiu-duas-coisas-nao-ser-pobre-70a951.mp3"
  },
  {
   "id": "43b710ed-cde3-81b6-99bc-c3cf57d337b2",
@@ -598,6 +973,20 @@
   "audio": "principios-nao-sao-principios-quando-voce-escolhe-95b69e.mp3"
  },
  {
+  "id": "43b710ed-cde3-81d2-bc37-fc8d111b2d67",
+  "frase": "Pronto para civilizar os bárbaros que pensam ligeiramente diferentes",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pronto-para-civilizar-os-barbaros-que-pensam-ligei-4d2b84.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81df-9589-c7ffe26a4a4b",
   "frase": "Quem é ou já foi professor de qualquer coisa sabe: o ser humano em geral gosta de ter 1 caminho a seguir e de não ter que refletir sobre isso. É mais confortável, todos somos assim em maior ou menor grau.",
   "autor": null,
@@ -622,6 +1011,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "voce-deve-respeitar-um-ambiente-que-nao-e-seu-c7da52.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ee-a49f-c0378c68a2ff",
+  "frase": "Realidade cancelada... mau gosto achar que o PT é solução pra alguma coisa",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "realidade-cancelada-mau-gosto-achar-que-o-pt-e-sol-aa5a19.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81fc-871e-d6146ea5b76b",
+  "frase": "Reclamar o dia todo pra legitimar a desgraça, mas dar um passo além e buscar uma mudança, de jeito nenhum... ainda não tá ruim o suficiente, dá pra ficar só reclamando.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "reclamar-o-dia-todo-pra-legitimar-a-desgraca-mas-d-e1fb99.mp3"
  },
  {
   "id": "43b710ed-cde3-8103-a0b9-db523bd69c6f",
@@ -673,6 +1089,88 @@
   "pesada": false,
   "favorita": false,
   "audio": "nunca-confie-em-quem-mente-para-si-mesmo-pois-quem-a0dde5.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8131-a227-f060bc3b2d06",
+  "frase": "O próprio boçal não sabe o que diz, mas os tolos o seguem cegamente",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-proprio-bocal-nao-sabe-o-que-diz-mas-os-tolos-o-12cca3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8137-be5b-d7080ea25f55",
+  "frase": "O Brasil sempre está flertando à beira do abismo, no final, quando tudo vai dando errado, algo acontece e regressamos à média",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Finanças",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-brasil-sempre-esta-flertando-a-beira-do-abismo-n-49fae4.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8149-accc-c918e2458bfe",
+  "frase": "O pobre na malha fina",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-pobre-na-malha-fina-bff346.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814f-af0b-df907b6de130",
+  "frase": "Pornografia fiscal",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pornografia-fiscal-a4b5b1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8158-8112-da74b2f3a28e",
+  "frase": "O Brasil muda o tamanho do gol conforme o placar",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-brasil-muda-o-tamanho-do-gol-conforme-o-placar-cdc4c4.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8158-b609-c632e611b106",
+  "frase": "O grande problema da segurança no Brasil é o exagero no encarceramento",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-grande-problema-da-seguranca-no-brasil-e-o-exage-48e5c7.mp3"
  },
  {
   "id": "43b710ed-cde3-8159-8415-d13876ecbb1a",
@@ -730,6 +1228,19 @@
   "audio": "pare-de-fazer-coisas-que-nao-gosta-que-vai-parar-d-7df338.mp3"
  },
  {
+  "id": "43b710ed-cde3-8162-b56d-ed09014de36f",
+  "frase": "Open bar de tragédias",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "open-bar-de-tragedias-31b784.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8164-901e-eb74a97cbfce",
   "frase": "Pensar no inverno durante o verão",
   "autor": null,
@@ -768,6 +1279,32 @@
   "pesada": false,
   "favorita": false,
   "audio": "numa-guerra-a-primeira-vitima-e-a-verdade-toda-vez-b02f2f.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8167-80ca-fc445d480fbc",
+  "frase": "O país da descondenação",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-pais-da-descondenacao-2b8ec0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816a-a245-ce62cbe30c0b",
+  "frase": "Presidente transplantado do presídio pra presidência",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "presidente-transplantado-do-presidio-pra-presidenc-8bd2da.mp3"
  },
  {
   "id": "43b710ed-cde3-816e-ae97-c037e5c048d2",
@@ -822,6 +1359,34 @@
   "pesada": false,
   "favorita": false,
   "audio": "o-dinheiro-esta-na-mente-nao-no-bolso-2072c6.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8180-955f-eb1e8352e256",
+  "frase": "Números bem triturados dão qualquer resultado",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "numeros-bem-triturados-dao-qualquer-resultado-baebbe.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8182-98ac-fd7cbf33b70f",
+  "frase": "O carrapato está maior que o boi",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-carrapato-esta-maior-que-o-boi-368b58.mp3"
  },
  {
   "id": "43b710ed-cde3-818e-8b22-e15f87e7d20f",
@@ -901,6 +1466,19 @@
   "audio": "o-problema-do-seu-post-e-este-sempre-gosto-de-fala-d848f4.mp3"
  },
  {
+  "id": "43b710ed-cde3-81ab-bf00-d7e9c2cdbf18",
+  "frase": "Pedindo socorro por dentro. Todo excesso esconde uma falta. Forçar felicidade nas redes sociais e o tarja preta dizendo a todo custo na cabeça que ele está bem",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pedindo-socorro-por-dentro-todo-excesso-esconde-um-9c728e.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ba-8517-d3579ce7b709",
   "frase": "Por fins metodológicos, a entrevista deve ser sem a presença do gestor",
   "autor": null,
@@ -925,6 +1503,20 @@
   "audio": "para-onde-olho-ha-degeneracao-5150b0.mp3"
  },
  {
+  "id": "43b710ed-cde3-81be-be1a-ca3bd61416c1",
+  "frase": "O pagamento está garantido, não importa a quantidade do serviço",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Trabalho"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-pagamento-esta-garantido-nao-importa-a-quantidad-4e4fb7.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81c0-9557-e43b4572c409",
   "frase": "O que promove justiça social é a responsabilidade fiscal, é o olhar cuidadoso da gestão, é a tomada de decisões difíceis quando necessário pelo bem de todos.",
   "autor": "Governador de São Paulo",
@@ -937,6 +1529,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "o-que-promove-justica-social-e-a-responsabilidade-a98a63.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d4-8567-f80d745c1ff7",
+  "frase": "O estado quebra suas pernas e depois dá uma muleta para dizer que sem ele você não conseguiria andar",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-estado-quebra-suas-pernas-e-depois-da-uma-muleta-dcb7f8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e5-b0d8-f4c24238fe57",
+  "frase": "O negócio é explicar pros alienígenas que tem gente que cobra presunção de inocência pra quem foi condenado em várias instâncias, ao tempo que corre no caminhão tombado e compra produto de receptação.",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-negocio-e-explicar-pros-alienigenas-que-tem-gent-e72998.mp3"
  },
  {
   "id": "43b710ed-cde3-81eb-9548-ed3708863dd9",
@@ -976,6 +1595,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "ninguem-que-algum-dia-deu-seu-melhor-se-arrependeu-d8e0fa.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-811f-8cdb-d641610d3abb",
+  "frase": "Não tem freio moral. Transformam roubo em caridade e ajuda ao próximo.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-tem-freio-moral-transformam-roubo-em-caridade-9de8eb.mp3"
  },
  {
   "id": "43b710ed-cde3-8121-a816-d714db0f7b9e",
@@ -1042,6 +1674,19 @@
   "audio": "nao-esta-ouvindo-esta-recarregando-a-municao-40f73e.mp3"
  },
  {
+  "id": "43b710ed-cde3-8144-ab4a-d588824bcd5d",
+  "frase": "Não somos uma ditadura! Parem de dizer que somos ou vamos prender todo mundo, para provar que somos uma democracia",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-somos-uma-ditadura-parem-de-dizer-que-somos-ou-5819f6.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8146-bb35-e45adffeef4f",
   "frase": "Mova-se em silêncio",
   "autor": null,
@@ -1054,6 +1699,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "mova-se-em-silencio-594d73.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-814f-ba7e-db99879b6074",
+  "frase": "Nós não estamos mais pagando impostos para receber um ou outro serviço de volta. Estamos pagando impostos para não sermos presos",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nos-nao-estamos-mais-pagando-impostos-para-receber-6e4311.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8157-a497-f18eb633cdf2",
+  "frase": "Não é segurança, é sabor tipo segurança",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-e-seguranca-e-sabor-tipo-seguranca-687c2a.mp3"
  },
  {
   "id": "43b710ed-cde3-8158-861d-c4645c0ca20e",
@@ -1136,6 +1808,33 @@
   "audio": "ninguem-e-enganado-voluntariamente-6f8844.mp3"
  },
  {
+  "id": "43b710ed-cde3-819a-952d-dd744a962af9",
+  "frase": "No setor público a incompetência não só é aceita, como é promovida",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Trabalho"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "no-setor-publico-a-incompetencia-nao-so-e-aceita-c-3f0365.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819f-9edd-f2f5863e7958",
+  "frase": "Ninguém nunca perdeu dinheiro subestimando o mau gosto do brasileiro",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ninguem-nunca-perdeu-dinheiro-subestimando-o-mau-g-cf9f76.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81a6-a110-e6a233ddbaef",
   "frase": "Não se pode ignorar por muito tempo resultados ou ausência deles",
   "autor": null,
@@ -1164,6 +1863,19 @@
   "audio": "nao-aposte-toda-a-sua-satisfacao-realizacao-neste-51f3ac.mp3"
  },
  {
+  "id": "43b710ed-cde3-81b4-b404-dbd1d8f16869",
+  "frase": "Muito namaste e pouco bom dia para o porteiro",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "muito-namaste-e-pouco-bom-dia-para-o-porteiro-828e00.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81b5-b7cc-e8dbfd048cb5",
   "frase": "Nossos corpos só se fortalecem quando há esforço e enfrentam dificuldades, ficando mais hábeis e resistentes",
   "autor": null,
@@ -1189,6 +1901,20 @@
   "audio": "na-etica-o-certo-e-o-certo-e-o-errado-e-errado-nao-f14254.mp3"
  },
  {
+  "id": "43b710ed-cde3-81bd-9890-d283e4def6ad",
+  "frase": "Não aprendem nada, não esquecem nada",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-aprendem-nada-nao-esquecem-nada-5e44a0.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81bf-bd9a-ff4694bb6ac7",
   "frase": "Não conheço nenhum fato mais animador do que a incontestável capacidade do homem de elevar sua vida pelo esforço consciente.",
   "autor": "Henry David Thoreau",
@@ -1200,6 +1926,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "nao-conheco-nenhum-fato-mais-animador-do-que-a-inc-ad4f08.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c3-99c2-e132848c0a0d",
+  "frase": "Não nos surpreende em nos decepcionar",
+  "autor": null,
+  "categorias": [
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-nos-surpreende-em-nos-decepcionar-d7a150.mp3"
  },
  {
   "id": "43b710ed-cde3-81c5-937c-f04068120d6d",
@@ -1242,6 +1980,18 @@
   "audio": "muitos-de-nos-nao-escutamos-com-a-intencao-de-ente-40d6ae.mp3"
  },
  {
+  "id": "43b710ed-cde3-81de-a0d5-e80f75a03ac9",
+  "frase": "Morrer abraçado com a algo deve dar direito a alguma premiação, sei lá, uma medalha…",
+  "autor": null,
+  "categorias": [
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "morrer-abracado-com-a-algo-deve-dar-direito-a-algu-9052ec.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81df-b1b9-ce1ea2e5a432",
   "frase": "Não tome um cego por guia",
   "autor": null,
@@ -1266,6 +2016,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "mostre-me-o-homem-e-eu-lhe-direi-o-crime-c98059.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ea-ac13-f491df678d94",
+  "frase": "No mercado de almas, toda imoralidade será devidamente encoberta por uma boa causa. Aliás, quanto mais imoral a motivação, mais moral e virtuosa a fachada, exatamente como o uso das palavras \"República Popular Democrática\" no nome oficial da Coreia do Norte.",
+  "autor": "Paula Schmitt",
+  "categorias": [
+   "Política",
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "no-mercado-de-almas-toda-imoralidade-sera-devidame-1612e6.mp3"
  },
  {
   "id": "43b710ed-cde3-81ec-be8b-ce902c55440b",
@@ -1295,6 +2059,34 @@
   "audio": "negociacoes-devem-ser-do-tipo-ganha-ganha-1b98d0.mp3"
  },
  {
+  "id": "43b710ed-cde3-8102-8bf4-c487e4fb3ed4",
+  "frase": "Malabarismo mental e seletividade moral",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "malabarismo-mental-e-seletividade-moral-d08539.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8104-847b-d90c2fab4711",
+  "frase": "Imposto sobre rodas",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "imposto-sobre-rodas-3c50f5.mp3"
+ },
+ {
   "id": "43b710ed-cde3-810b-9f0b-f4173a408485",
   "frase": "Governos não criam riquezas, mas podem criar pobreza. Quem cria riqueza é a livre iniciativa. É o câmbio de produtos e serviços por valores.",
   "autor": null,
@@ -1308,6 +2100,19 @@
   "audio": "governos-nao-criam-riquezas-mas-podem-criar-pobrez-6e2fbf.mp3"
  },
  {
+  "id": "43b710ed-cde3-8122-bc66-c11c64c8e1f2",
+  "frase": "Garganta de aluguel",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "garganta-de-aluguel-00df84.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8123-be08-f1e0fa8ceb24",
   "frase": "Jamais presuma que ali há boas intenções",
   "autor": null,
@@ -1319,6 +2124,46 @@
   "pesada": false,
   "favorita": false,
   "audio": "jamais-presuma-que-ali-ha-boas-intencoes-78d9a3.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8127-9a8d-da25723d938c",
+  "frase": "Impressão minha ou a grande mídia não é mais a mesma? Estão até falando a verdade",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "impressao-minha-ou-a-grande-midia-nao-e-mais-a-mes-7efebc.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8128-a4e3-c6cf54c4347f",
+  "frase": "Legado da copa e das olimpíadas",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "legado-da-copa-e-das-olimpiadas-dfdf12.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8129-9dc1-f88ed3611692",
+  "frase": "Minha questão sempre é a parte subjetiva das leis que são interpretadas de forma free style ou mesmo a hermenêutica constitucional retirada daquele orifício. Aí pode estar diante de um rolê aleatório tributário pior que o que temos",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "minha-questao-sempre-e-a-parte-subjetiva-das-leis-168e00.mp3"
  },
  {
   "id": "43b710ed-cde3-8131-8ac1-fcc01e802729",
@@ -1348,6 +2193,32 @@
   "audio": "jamais-morreria-pelas-minhas-crencas-porque-elas-p-3d20ab.mp3"
  },
  {
+  "id": "43b710ed-cde3-8137-9414-d887df8c2040",
+  "frase": "Gente sem empatia, juízes morais (argh!) acima de qualquer suspeita, incapazes de pensar em qualquer dimensão humana, na real situação",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "gente-sem-empatia-juizes-morais-argh-acima-de-qual-7a74fe.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813a-a211-d9d8938629b4",
+  "frase": "Metodologia de gestão baseada em gritos",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "metodologia-de-gestao-baseada-em-gritos-e1fac7.mp3"
+ },
+ {
   "id": "43b710ed-cde3-814c-a270-d0188b0e5f1a",
   "frase": "Meia-verdade é uma mentira inteira",
   "autor": "Provérbio iídiche",
@@ -1373,6 +2244,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "genio-e-o-homem-capaz-de-tomar-uma-atitude-mediana-b96963.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8153-acfd-ee71306a91be",
+  "frase": "Fazer marketing de produto ruim",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "fazer-marketing-de-produto-ruim-447fff.mp3"
  },
  {
   "id": "43b710ed-cde3-815e-8681-fcb316c46d17",
@@ -1415,6 +2299,19 @@
   "audio": "tento-ignorar-conselhos-de-quem-eu-jamais-seria-bc9b6f.mp3"
  },
  {
+  "id": "43b710ed-cde3-816f-a90e-d0543356f9ae",
+  "frase": "Julgadores de internet passam o dia julgando, salvando, condenando e não produzem porra nenhuma",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": true,
+  "favorita": false,
+  "audio": "julgadores-de-internet-passam-o-dia-julgando-salva-6bd43e.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8171-b7f0-cc4bf1234cb5",
   "frase": "Me ajude a entender melhor essa questão sob a sua perspectiva",
   "autor": null,
@@ -1426,6 +2323,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "me-ajude-a-entender-melhor-essa-questao-sob-a-sua-566c52.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818a-9954-e4af528a568d",
+  "frase": "Minha felicidade está onde não estou... vou largar tudo e fazer tudo aquilo",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "minha-felicidade-esta-onde-nao-estou-vou-largar-tu-77f7a0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818b-a3ff-f6ed56336045",
+  "frase": "Mediocridade administrada/controlada",
+  "autor": null,
+  "categorias": [
+   "Trabalho",
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "mediocridade-administrada-controlada-a47ffe.mp3"
  },
  {
   "id": "43b710ed-cde3-8197-9b85-f937fe161dea",
@@ -1476,6 +2400,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "mau-exemplo-que-vem-de-cima-4bea80.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81bd-8f43-efc8eaccc99e",
+  "frase": "Ladrões imaginários dos preços dos ovos",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ladroes-imaginarios-dos-precos-dos-ovos-0103d3.mp3"
  },
  {
   "id": "43b710ed-cde3-81c4-87c5-f3c28b8bfb59",
@@ -1582,6 +2520,32 @@
   "audio": "mesmo-sangrando-nao-entregarei-poder-ao-caos-692a48.mp3"
  },
  {
+  "id": "43b710ed-cde3-81f2-810d-f732e8b29d9e",
+  "frase": "Hipocrisia é a homenagem que o vício presta à virtude. Ele sabe o que é vício e virtude, mas está disposto a esconder o vício",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "hipocrisia-e-a-homenagem-que-o-vicio-presta-a-virt-0a382c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f2-ba60-c629e0c4966c",
+  "frase": "Lula sempre foi um buquê de preconceitos: pelotas, grelo duro, a recente Nise Yamaguchi, japonesa",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": true,
+  "favorita": false,
+  "audio": "lula-sempre-foi-um-buque-de-preconceitos-pelotas-g-8f347a.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81fb-9a88-dd6af9ec7ecb",
   "frase": "Você fez isso, pois provavelmente pq algo estava te incomodando, posso saber o que é para não acontecer mais?",
   "autor": null,
@@ -1592,6 +2556,32 @@
   "pesada": false,
   "favorita": false,
   "audio": "voce-fez-isso-pois-provavelmente-pq-algo-estava-te-3e4afa.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-810f-8a79-eadde7725cda",
+  "frase": "Estado quadrilha",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "estado-quadrilha-223688.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8110-9347-dc44768b9199",
+  "frase": "Excesso de opinadores sem autoridade, sem consistência e sem lastro moral pra isso, apenas vácuo.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "excesso-de-opinadores-sem-autoridade-sem-consisten-1f8c67.mp3"
  },
  {
   "id": "43b710ed-cde3-8112-b624-e70683ccdaeb",
@@ -1636,6 +2626,19 @@
   "audio": "evasao-de-compromissos-1ab2af.mp3"
  },
  {
+  "id": "43b710ed-cde3-8136-9410-d660f59c99b3",
+  "frase": "Fato: caiu um prédio. Comentário: não concordo com a sua opinião",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "fato-caiu-um-predio-comentario-nao-concordo-com-a-0ce9e7.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8138-a72d-eece2c80e70c",
   "frase": "Então quando você ensina um conceito, muitas pessoas pegam aquele conceito e o tornam em algo absoluto. E saem repetindo como papagaio.",
   "autor": null,
@@ -1660,6 +2663,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "eu-sou-completamente-convencido-de-que-ate-para-ac-3914eb.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813d-8dbb-eca49c4898d8",
+  "frase": "Estádio de sítio de Atibaia.",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "estadio-de-sitio-de-atibaia-6bd843.mp3"
  },
  {
   "id": "43b710ed-cde3-813e-a103-ee0d11e8afd9",
@@ -1689,6 +2705,19 @@
   "audio": "e-melhor-um-final-horroroso-que-um-horror-sem-fim-032cd6.mp3"
  },
  {
+  "id": "43b710ed-cde3-8167-b3ba-fdaa6986198d",
+  "frase": "Esse discurso não explica nem justifica a falta de caráter, de brio. A única coisa que prestou foi o escancaramento do seu caráter. Antes, tivesse feito como em 2018. Continuaria honrado. Quanto foi?",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "esse-discurso-nao-explica-nem-justifica-a-falta-de-2b8a20.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8169-8bc4-f2dad4b27ef5",
   "frase": "Entendo que as circunstâncias que estão ao meu redor são motivos pra eu me desenvolver e me adaptar sem culpar um terceiro e dar o melhor de mim pra moldar minha realidade e prosperar no cenário atual",
   "autor": null,
@@ -1703,6 +2732,19 @@
   "audio": "entendo-que-as-circunstancias-que-estao-ao-meu-red-c3b6cc.mp3"
  },
  {
+  "id": "43b710ed-cde3-816f-8454-fdd877db0a65",
+  "frase": "Eleitores têm que sair das urnas para defender o presidente",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "eleitores-tem-que-sair-das-urnas-para-defender-o-p-f2e819.mp3"
+ },
+ {
   "id": "43b710ed-cde3-817f-8aae-fd1d3b287cb4",
   "frase": "É notável a vantagem que nós temos ao procurar não ser estúpidos, ao invés de tentar ser muito inteligentes.",
   "autor": null,
@@ -1715,6 +2757,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "e-notavel-a-vantagem-que-nos-temos-ao-procurar-nao-e2e8b1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8182-b8ec-d37939bf2c76",
+  "frase": "Fale mais sobre a criação de riqueza e prosperidade pelo estado",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "fale-mais-sobre-a-criacao-de-riqueza-e-prosperidad-6f264d.mp3"
  },
  {
   "id": "43b710ed-cde3-818c-9f21-db05f00b35d8",
@@ -1742,6 +2798,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "entao-o-educador-incluindo-obviamente-o-educador-f-4a22fa.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8192-9f7a-f98e6e9201f8",
+  "frase": "É uma daquelas justiças sociais que não são justas nem sociais",
+  "autor": "Huerta de Soto",
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "e-uma-daquelas-justicas-sociais-que-nao-sao-justas-3608ac.mp3"
  },
  {
   "id": "43b710ed-cde3-8194-a8db-c58edf833abe",
@@ -1822,6 +2891,19 @@
   "audio": "escuridao-escassez-e-rancor-33d1e5.mp3"
  },
  {
+  "id": "43b710ed-cde3-81d8-b37e-d9d32554d200",
+  "frase": "Errado é roubar e não conseguir carregar",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "errado-e-roubar-e-nao-conseguir-carregar-d8e456.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81e5-ba37-c872c4f3eade",
   "frase": "Duplo padrão moral, memória e indignação seletivas, falsa equivalência…",
   "autor": null,
@@ -1834,6 +2916,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "duplo-padrao-moral-memoria-e-indignacao-seletivas-e13c0a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ea-983a-f4dbee8ad2be",
+  "frase": "Esgotou tua capacidade de refletir sobre o espectro diametralmente oposto ao que você está confortável",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Ironia",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "esgotou-tua-capacidade-de-refletir-sobre-o-espectr-a8b85b.mp3"
  },
  {
   "id": "43b710ed-cde3-81ee-b3d4-ca8494af5f63",
@@ -1901,6 +2997,20 @@
   "audio": "corrupcao-caminha-de-maos-dadas-com-miseria-tanto-09a7e5.mp3"
  },
  {
+  "id": "43b710ed-cde3-8101-8e22-ccae12352a05",
+  "frase": "Direitos máximos e deveres mínimos",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "direitos-maximos-e-deveres-minimos-19afa1.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8107-90f0-f8aa593d4fb3",
   "frase": "A palavra se sendo crucial",
   "autor": null,
@@ -1964,6 +3074,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "algumas-relacoes-sao-convergencias-de-interesses-a902f7.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8121-a014-e6fe26b4759c",
+  "frase": "A culpa é sempre de alguém, nunca do ser de luz",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-culpa-e-sempre-de-alguem-nunca-do-ser-de-luz-cbef41.mp3"
  },
  {
   "id": "43b710ed-cde3-8123-b6db-e9290b2a243e",
@@ -2300,6 +3423,31 @@
   "audio": "apelo-ao-medo-leva-a-receptividade-passiva-pra-dou-72fafe.mp3"
  },
  {
+  "id": "43b710ed-cde3-81b5-96af-cbd9bdf8c84e",
+  "frase": "Do jeito que a sociedade está desenhada, você acaba sendo obrigado a ter algum nível de cooperação com o mal. O negócio é cooperar tão pouco, sem intenção e o mais indiretamente possível.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "do-jeito-que-a-sociedade-esta-desenhada-voce-acaba-9fdf46.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b8-8d9f-d6b1ea2c18ef",
+  "frase": "Criar monstros dentro de vc",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "criar-monstros-dentro-de-vc-fe4a74.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ba-8db7-fd29bcc31bb2",
   "frase": "Algo foge do meu controle? Preciso necessariamente me transtornar ou entrar em aflição? Preciso entrar em guerra com essa pessoa por ela pensar diferente de mim?",
   "autor": null,
@@ -2312,6 +3460,20 @@
   "pesada": false,
   "favorita": false,
   "audio": "algo-foge-do-meu-controle-preciso-necessariamente-c6759f.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81bc-9833-f88a77c3d079",
+  "frase": "Devendo deveres",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "devendo-deveres-33f81c.mp3"
  },
  {
   "id": "43b710ed-cde3-81bd-ba6e-d572f2ee3647",
@@ -2328,6 +3490,32 @@
   "audio": "as-vezes-o-silencio-e-uma-bencao-89b01b.mp3"
  },
  {
+  "id": "43b710ed-cde3-81c4-878b-c514063d86db",
+  "frase": "A pessoa já sai de casa com alguns alertas. Caso uma palavra seja mencionada, não interessa a ideia que você tente construir",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-pessoa-ja-sai-de-casa-com-alguns-alertas-caso-um-67bd2d.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c4-96a4-cdc7a3f5c3ef",
+  "frase": "A burrice ou ignorância não inocenta você",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-burrice-ou-ignorancia-nao-inocenta-voce-174b86.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81c7-bfbe-cd5bba002b66",
   "frase": "A porta só abre pra dentro.",
   "autor": null,
@@ -2339,6 +3527,45 @@
   "pesada": false,
   "favorita": false,
   "audio": "a-porta-so-abre-pra-dentro-56725a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81cc-9dc4-e7718c2aefb1",
+  "frase": "Compreender a simplicidade quando todos os demais estavam perdidos na desordem.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "compreender-a-simplicidade-quando-todos-os-demais-1a04d4.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d0-a8f9-ec4ce861c566",
+  "frase": "A internet é tao ampla qie podemos provar tudo. a unica firma da gebte crescer é estar aberto a ouvir ideias contrapostas e verificar sem emoção a logica delas",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-internet-e-tao-ampla-qie-podemos-provar-tudo-a-u-a66e64.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d5-adcc-c4efd005723d",
+  "frase": "Aprender é uma escolha pessoal. Não aprendo por causa do material, não aprendo por causa do professor, não aprendo por não ter tempo, não aprendo por outros motivos",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "aprender-e-uma-escolha-pessoal-nao-aprendo-por-cau-43fc24.mp3"
  },
  {
   "id": "43b710ed-cde3-81d7-8141-d96e832562d9",
@@ -2353,6 +3580,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "comeco-a-falar-apenas-quando-tenho-certeza-de-que-e06e48.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81df-8a5b-e895fa4f0160",
+  "frase": "Confundir os jovens e persuadir os mais fracos",
+  "autor": null,
+  "categorias": [
+   "Política"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "confundir-os-jovens-e-persuadir-os-mais-fracos-fba7c4.mp3"
  },
  {
   "id": "43b710ed-cde3-81e4-a053-e6c9e808f535",
@@ -2408,5 +3647,31 @@
   "pesada": false,
   "favorita": false,
   "audio": "a-verdade-e-que-nao-ha-nada-de-digno-em-ser-superi-8f8255.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f7-9cde-e366bcade221",
+  "frase": "Assim como em vários âmbitos, o sucesso no mercado de ações depende de trabalho duro, inteligência e honestidade. Muitos de nós podemos ter nascido com uma quantidade maior ou menor de cada uma destas características em relação aos demais.",
+  "autor": null,
+  "categorias": [
+   "Finanças",
+   "Trabalho",
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "assim-como-em-varios-ambitos-o-sucesso-no-mercado-e21715.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f9-91b5-d6dba6ed59c3",
+  "frase": "Distorções incuráveis da realidade",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "distorcoes-incuraveis-da-realidade-ae1ef0.mp3"
  }
 ]
