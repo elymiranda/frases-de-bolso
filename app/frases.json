@@ -1,5 +1,17 @@
 [
  {
+  "id": "444710ed-cde3-81fa-9a4d-f389150e4230",
+  "frase": "O diabo cita as escrituras quando lhe convém",
+  "autor": null,
+  "categorias": [
+   "Filosófica"
+  ],
+  "modo": "reflexao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-diabo-cita-as-escrituras-quando-lhe-convem-dfd780.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81d0-b325-e0ffe0a5551d",
   "frase": "Eu sempre vou tentar uma solução que não tenha que falar com ser humano",
   "autor": null,
