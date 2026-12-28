@@ -67,6 +67,19 @@
   "audio": "voce-nao-tem-direitos-voce-tem-no-maximo-concessoe-baa7a6.mp3"
  },
  {
+  "id": "43b710ed-cde3-8160-8b99-db6cbb2bd453",
+  "frase": "Vou me permitir, mediante a insignificância do seu comentário, não me sentir insultado.",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vou-me-permitir-mediante-a-insignificancia-do-seu-2c94a9.mp3"
+ },
+ {
   "id": "43b710ed-cde3-816a-98be-e8dcc53f72aa",
   "frase": "Determinada coisa não garante nada, mas você tem que colocar as chances a seu favor",
   "autor": null,
@@ -92,6 +105,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "voce-sofre-demais-pq-seu-limite-e-baixo-pra-lidar-033a6c.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8175-8d5d-fb898a601f66",
+  "frase": "Você não pode fazer um caranguejo andar em linha reta",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Convivência",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-nao-pode-fazer-um-caranguejo-andar-em-linha-r-dbf506.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8177-8964-e3c039f3adcd",
+  "frase": "Você está supondo uma história de amor onde ela não existe",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "voce-esta-supondo-uma-historia-de-amor-onde-ela-na-21a4e1.mp3"
  },
  {
   "id": "43b710ed-cde3-819a-95e3-ce6148635802",
@@ -132,6 +172,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "voce-pode-ignorar-a-realidade-mas-nao-as-consequen-ce32fc.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8109-9f19-f30e2fba0aa1",
+  "frase": "Uma vez eu bebi até ficar como você comentando essas coisas",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "uma-vez-eu-bebi-ate-ficar-como-voce-comentando-ess-4e577f.mp3"
  },
  {
   "id": "43b710ed-cde3-8110-9782-edbc972c646a",
@@ -292,6 +345,19 @@
   "audio": "tudo-que-parece-piramide-e-piramide-especialmente-18e9ea.mp3"
  },
  {
+  "id": "43b710ed-cde3-8146-a26c-df3ec91cccee",
+  "frase": "Tem gente que passa metade da vida complicando a outra metade",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tem-gente-que-passa-metade-da-vida-complicando-a-o-6d4343.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8146-ae26-ed196d608fcd",
   "frase": "Tornar os problemas ainda mais pesados não vai ajudar",
   "autor": null,
@@ -423,6 +489,18 @@
   "audio": "uma-boa-conversa-nao-tem-ganhador-nao-se-precisa-c-544fb2.mp3"
  },
  {
+  "id": "43b710ed-cde3-818d-b223-c14101723a1f",
+  "frase": "Sua deformidade mental não pode ser o padrão para a educação dos outros",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "sua-deformidade-mental-nao-pode-ser-o-padrao-para-3460ec.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8197-97d1-e951ca8f3bba",
   "frase": "Taxação sobre grandes pobrezas",
   "autor": null,
@@ -435,6 +513,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "taxacao-sobre-grandes-pobrezas-d5ae58.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819a-bef9-f2198bff4e81",
+  "frase": "Trabalha com o quê? Preguiça e vontade de ir embora",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "trabalha-com-o-que-preguica-e-vontade-de-ir-embora-c40b9a.mp3"
  },
  {
   "id": "43b710ed-cde3-819d-8dbc-dc46b9861ea2",
@@ -462,6 +553,57 @@
   "pesada": false,
   "favorita": false,
   "audio": "vamos-trabalhar-senao-as-contas-do-governo-nao-fec-c6e1c7.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819f-9818-dbcc35f60387",
+  "frase": "Valor simbólico, só o PIB da Venezuela",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "valor-simbolico-so-o-pib-da-venezuela-8645ea.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a2-a91f-efd2842cdbe4",
+  "frase": "Um caso claro de uma opinião expressa sem necessidade",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "um-caso-claro-de-uma-opiniao-expressa-sem-necessid-a9b6c0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a4-92ce-e1ce62c8e373",
+  "frase": "Vim do futuro só pra dizer que …",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vim-do-futuro-so-pra-dizer-que-c20702.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a5-bccc-f2560e2fcf84",
+  "frase": "Tanto fez por mim e eu só posso retribuir com o silêncio",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "tanto-fez-por-mim-e-eu-so-posso-retribuir-com-o-si-ef863a.mp3"
  },
  {
   "id": "43b710ed-cde3-81ac-9dee-f7ef4820de72",
@@ -558,6 +700,19 @@
   "audio": "universidade-nao-pode-ser-so-um-cartorio-pra-emiti-0c3a9e.mp3"
  },
  {
+  "id": "43b710ed-cde3-81d5-813a-fd0166024bd6",
+  "frase": "Shampoo do CR7 é 15 conto o litrão. Shampoo bom de mulher começa em 150 reais e frasco de 200ml",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Finanças"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "shampoo-do-cr7-e-15-conto-o-litrao-shampoo-bom-de-68ac5c.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81db-a937-d2d891d33214",
   "frase": "Um pagaré renegado nas 3 últimas eleições. Ministro ecomunista sem conhecimento da pasta e sem poder de comando. Aprendeu na cartilha militante a mentir muito e falar mal dos outros. Não vai demorar a culpar o capitalismo e os americanos quando a ladainha do governo anterior ficar defasada.",
   "autor": null,
@@ -570,6 +725,31 @@
   "pesada": false,
   "favorita": false,
   "audio": "um-pagare-renegado-nas-3-ultimas-eleicoes-ministro-acd8a2.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e5-8c8b-d2a5593c89f8",
+  "frase": "Vc acaba de se importar com algo que não é importante para vc",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Filosófica"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "vc-acaba-de-se-importar-com-algo-que-nao-e-importa-69295a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81f5-9011-dbc2e024921b",
+  "frase": "Trato intestinal do capiroto",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "trato-intestinal-do-capiroto-b3863a.mp3"
  },
  {
   "id": "43b710ed-cde3-81fb-9191-f5f421c73e61",
@@ -596,6 +776,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "supersalario-nao-e-direito-e-distorcao-fc8b68.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8104-b490-cfa529ed9164",
+  "frase": "Quem é bom em arranjar desculpas, raramente é bom em qualquer outra coisa",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Trabalho",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quem-e-bom-em-arranjar-desculpas-raramente-e-bom-e-e19619.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8105-a565-e491063ef0c6",
+  "frase": "Se importa de receber um conselho não solicitado?",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-importa-de-receber-um-conselho-nao-solicitado-107757.mp3"
  },
  {
   "id": "43b710ed-cde3-8106-85d3-def51412fa99",
@@ -625,6 +832,19 @@
   "audio": "quando-as-pessoas-querem-acreditar-a-realidade-nao-10780d.mp3"
  },
  {
+  "id": "43b710ed-cde3-810b-8a7e-c587f6522c2a",
+  "frase": "Se quiser que o mundo saiba de uma determinada história, escolha a pessoa certa, conte e peça segredo absoluto",
+  "autor": "Danuza Leão",
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-quiser-que-o-mundo-saiba-de-uma-determinada-his-0f4003.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8118-88dd-d91a752aa600",
   "frase": "Segurança não é mais um direito, mas sim um serviço",
   "autor": null,
@@ -649,6 +869,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "saber-que-vamos-morrer-um-dia-nao-deve-ser-um-apoi-c31d28.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8128-afdd-d15557b16c72",
+  "frase": "Rapaz. É muita idade média pra pouca inteligência. Dos mesmos autores das tabelas no word do IFPI... eu perguntaria aos gênios que propuseram: vocês são burros assim mesmo ou estão de sacanagem?",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "rapaz-e-muita-idade-media-pra-pouca-inteligencia-d-b5b6b0.mp3"
  },
  {
   "id": "43b710ed-cde3-812e-ac0f-c6094856ecb9",
@@ -690,6 +923,18 @@
   "audio": "saber-ouvir-e-importante-tem-pessoas-que-estao-o-t-a0e82c.mp3"
  },
  {
+  "id": "43b710ed-cde3-8142-abb6-df5a1b0ce3ea",
+  "frase": "Sua mente se reduziu a um escopo muito reduzido",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "sua-mente-se-reduziu-a-um-escopo-muito-reduzido-b2d951.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8149-aa11-de4ec37311dd",
   "frase": "Se tivesse feito isso, não estaria expressando sua ignorância",
   "autor": null,
@@ -729,6 +974,19 @@
   "audio": "quebramos-e-avisamos-28b3cf.mp3"
  },
  {
+  "id": "43b710ed-cde3-8160-89a9-e8cdf15f756e",
+  "frase": "Se for pra me convencer, venha com fatos. Na base do eu acho, o meu vale mais que o seu",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-for-pra-me-convencer-venha-com-fatos-na-base-do-782ab0.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8166-8e57-d45fc60e6337",
   "frase": "Quero menos informações sobre o assunto",
   "autor": null,
@@ -740,6 +998,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "quero-menos-informacoes-sobre-o-assunto-9e5133.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-816a-b02e-f6bcbb4b1022",
+  "frase": "Se você vai fazer alguma coisa errada, aproveite",
+  "autor": "Provérbio iídiche",
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-voce-vai-fazer-alguma-coisa-errada-aproveite-6faf29.mp3"
  },
  {
   "id": "43b710ed-cde3-816e-aaf0-c719958f5c7a",
@@ -756,6 +1026,19 @@
   "audio": "qualquer-um-pode-tomar-o-leme-quando-o-mar-esta-ca-cf7b45.mp3"
  },
  {
+  "id": "43b710ed-cde3-8175-8045-d34f736076e0",
+  "frase": "Se você colocou uma conjunção adversativa num contexto bizarro como esse eu já fico preocupado com o que irá dizer.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "se-voce-colocou-uma-conjuncao-adversativa-num-cont-dd24dd.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8177-8936-f2296f6a3e15",
   "frase": "Se não tem importância a ordem, acaba importando a ordem que você coloca",
   "autor": null,
@@ -767,6 +1050,33 @@
   "pesada": false,
   "favorita": false,
   "audio": "se-nao-tem-importancia-a-ordem-acaba-importando-a-d92856.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-817b-9dd8-cdebccd8ce1c",
+  "frase": "Quando a pessoa pede a sua opinião ela não quer a SUA opinião. Ela quer ouvir a opinião DELA saindo pela sua boca.",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Zoação",
+   "Filosófica"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quando-a-pessoa-pede-a-sua-opiniao-ela-nao-quer-a-1a3fca.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8183-8240-e54b9fe7715f",
+  "frase": "Que pena. Que pena que você é o tipo de pessoa que precisa dizer isso em voz alta",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "que-pena-que-pena-que-voce-e-o-tipo-de-pessoa-que-6c687f.mp3"
  },
  {
   "id": "43b710ed-cde3-8183-8ffc-fb26e96c33b7",
@@ -781,6 +1091,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "revolta-contra-a-responsabilidade-fiscal-fbbaba.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8184-aa57-d5651be088e1",
+  "frase": "Pulou do muro do hospício com o portão aberto.",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "pulou-do-muro-do-hospicio-com-o-portao-aberto-578d43.mp3"
  },
  {
   "id": "43b710ed-cde3-8193-95ff-c191341de217",
@@ -865,6 +1187,19 @@
   "audio": "quando-uma-pessoa-tem-crencas-ou-atitudes-ela-muit-04a4d1.mp3"
  },
  {
+  "id": "43b710ed-cde3-819f-a33b-fa87b3cc65bd",
+  "frase": "Quem disse que ganhar ou perder não importa, provavelmente perdeu",
+  "autor": "Martina Navratilova",
+  "categorias": [
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quem-disse-que-ganhar-ou-perder-nao-importa-provav-fb9370.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81a4-adde-d7051112cee6",
   "frase": "Se vc ficar procurando todo centavo que entrar e sair da sua conta vai dedicar sua vida a isso",
   "autor": null,
@@ -902,6 +1237,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "semblante-de-eleicao-737167.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81a8-8b2b-d72929388f5b",
+  "frase": "Realização sexual reduzida, por isso o foco em redes sociais.",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "realizacao-sexual-reduzida-por-isso-o-foco-em-rede-d165f3.mp3"
  },
  {
   "id": "43b710ed-cde3-81b0-b235-ef860e1635af",
@@ -973,6 +1320,32 @@
   "audio": "principios-nao-sao-principios-quando-voce-escolhe-95b69e.mp3"
  },
  {
+  "id": "43b710ed-cde3-81ce-b7f3-c1017a25fd17",
+  "frase": "Próxima ficha pra reclamar é minha",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "proxima-ficha-pra-reclamar-e-minha-368081.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81d0-acfb-f19f3bbb6885",
+  "frase": "Quando você resume as coisas dessa forma, realmente fica ruim a minha situação",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Convivência"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "quando-voce-resume-as-coisas-dessa-forma-realmente-cedb67.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81d2-bc37-fc8d111b2d67",
   "frase": "Pronto para civilizar os bárbaros que pensam ligeiramente diferentes",
   "autor": null,
@@ -985,6 +1358,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "pronto-para-civilizar-os-barbaros-que-pensam-ligei-4d2b84.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81dd-9544-f71ead3f064f",
+  "frase": "Qualquer investigação da vida sexual alheia é uma mera suposição",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "qualquer-investigacao-da-vida-sexual-alheia-e-uma-f81ff9.mp3"
  },
  {
   "id": "43b710ed-cde3-81df-9589-c7ffe26a4a4b",
@@ -1091,6 +1477,33 @@
   "audio": "nunca-confie-em-quem-mente-para-si-mesmo-pois-quem-a0dde5.mp3"
  },
  {
+  "id": "43b710ed-cde3-811f-92f7-d33bc083bdd4",
+  "frase": "O molho sai mais caro que o macarrão",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Finanças"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-molho-sai-mais-caro-que-o-macarrao-d031aa.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-812a-b06a-e53ed22fc838",
+  "frase": "Nunca discuta com um idiota. Ele o arrastará até o nível dele e o vencerá pela experiência",
+  "autor": "Mark Twain",
+  "categorias": [
+   "Convivência",
+   "Zoação",
+   "Filosófica"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nunca-discuta-com-um-idiota-ele-o-arrastara-ate-o-32ae36.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8131-a227-f060bc3b2d06",
   "frase": "O próprio boçal não sabe o que diz, mas os tolos o seguem cegamente",
   "autor": null,
@@ -1117,6 +1530,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "o-brasil-sempre-esta-flertando-a-beira-do-abismo-n-49fae4.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8140-a6ac-d856c3de84df",
+  "frase": "O que esperar vindo de quem veio",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-que-esperar-vindo-de-quem-veio-0be360.mp3"
  },
  {
   "id": "43b710ed-cde3-8149-accc-c918e2458bfe",
@@ -1389,6 +1814,18 @@
   "audio": "o-carrapato-esta-maior-que-o-boi-368b58.mp3"
  },
  {
+  "id": "43b710ed-cde3-818a-9d89-d1864ae50795",
+  "frase": "Pior que ele está certo. Errado tá o psiquiatra que deu alta",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "pior-que-ele-esta-certo-errado-ta-o-psiquiatra-que-843fc9.mp3"
+ },
+ {
   "id": "43b710ed-cde3-818e-8b22-e15f87e7d20f",
   "frase": "O que nós sabemos sobre o futuro é muito pouco comparado ao que nós não conseguimos – nem somos capazes de – saber.",
   "autor": null,
@@ -1425,6 +1862,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "passar-um-tempo-ensinando-os-conceitos-basicos-bdef9e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-819c-b1b3-fac42dd80381",
+  "frase": "O cara para ser petista deve ter alguma formação, não pode ser uma burrice tão natural. Esse curso deve estar em algum lugar.",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Política"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "o-cara-para-ser-petista-deve-ter-alguma-formacao-n-0290ed.mp3"
  },
  {
   "id": "43b710ed-cde3-81a4-819d-ef4fb5b2ed35",
@@ -1479,6 +1929,20 @@
   "audio": "pedindo-socorro-por-dentro-todo-excesso-esconde-um-9c728e.mp3"
  },
  {
+  "id": "43b710ed-cde3-81b1-a445-d175d390f14d",
+  "frase": "O zagueiro com o braço levantado é sempre o que tira o atacante do impedimento.",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "o-zagueiro-com-o-braco-levantado-e-sempre-o-que-ti-dab3e1.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ba-8517-d3579ce7b709",
   "frase": "Por fins metodológicos, a entrevista deve ser sem a presença do gestor",
   "autor": null,
@@ -1531,6 +1995,30 @@
   "audio": "o-que-promove-justica-social-e-a-responsabilidade-a98a63.mp3"
  },
  {
+  "id": "43b710ed-cde3-81c2-ad24-c559594e8a7c",
+  "frase": "Olha, não querendo concordar e nem discordar de tudo que foi dito aqui nesse tópico, mas gostaria de deixar registrado o que penso sobre isso:",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "olha-nao-querendo-concordar-e-nem-discordar-de-tud-a01bd1.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c3-99d2-d379178e6052",
+  "frase": "Os homens mentiriam muito menos se as mulheres fizessem menos perguntas",
+  "autor": "Max Nunes",
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "os-homens-mentiriam-muito-menos-se-as-mulheres-fiz-8cb93f.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81d4-8567-f80d745c1ff7",
   "frase": "O estado quebra suas pernas e depois dá uma muleta para dizer que sem ele você não conseguiria andar",
   "autor": null,
@@ -1543,6 +2031,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "o-estado-quebra-suas-pernas-e-depois-da-uma-muleta-dcb7f8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e5-845a-d9e1401315c6",
+  "frase": "Ora ora se não são ali as consequências das minhas próprias atitudes",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Filosófica"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "ora-ora-se-nao-sao-ali-as-consequencias-das-minhas-8394f9.mp3"
  },
  {
   "id": "43b710ed-cde3-81e5-b0d8-f4c24238fe57",
@@ -1597,6 +2098,18 @@
   "audio": "ninguem-que-algum-dia-deu-seu-melhor-se-arrependeu-d8e0fa.mp3"
  },
  {
+  "id": "43b710ed-cde3-810d-a50c-c28d45a655e9",
+  "frase": "Nenhuma dessas palavras está na bíblia",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nenhuma-dessas-palavras-esta-na-biblia-037288.mp3"
+ },
+ {
   "id": "43b710ed-cde3-811f-8cdb-d641610d3abb",
   "frase": "Não tem freio moral. Transformam roubo em caridade e ajuda ao próximo.",
   "autor": null,
@@ -1608,6 +2121,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "nao-tem-freio-moral-transformam-roubo-em-caridade-9de8eb.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8120-b16a-fe6ebd11f3a8",
+  "frase": "Não gosto de fofoca e nem de saber da vida dos outros, meu primo perguntou se alguém tem o vídeo completo.",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-gosto-de-fofoca-e-nem-de-saber-da-vida-dos-out-e9a154.mp3"
  },
  {
   "id": "43b710ed-cde3-8121-a816-d714db0f7b9e",
@@ -1648,6 +2173,31 @@
   "audio": "muitas-vezes-a-pessoa-ate-conhece-bons-conceitos-e-872033.mp3"
  },
  {
+  "id": "43b710ed-cde3-8124-ad86-c3f58c6c702d",
+  "frase": "Não adianta falar em balcão de bar que é você que manda em casa, se todo mundo sabe que é sua mulher que dá as ordens e às vezes até te bate",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "nao-adianta-falar-em-balcao-de-bar-que-e-voce-que-28ebe0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-812d-837a-ff7248eace57",
+  "frase": "Ninguém tá preocupado com seus problemas, aliás tá todo mundo cagando para eles",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Filosófica"
+  ],
+  "modo": "zoacao",
+  "pesada": true,
+  "favorita": false,
+  "audio": "ninguem-ta-preocupado-com-seus-problemas-alias-ta-00ac6c.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8135-a6e8-d445df2f0e7c",
   "frase": "Não há detalhe mais bonito que a atenção",
   "autor": null,
@@ -1661,6 +2211,19 @@
   "audio": "nao-ha-detalhe-mais-bonito-que-a-atencao-c9e684.mp3"
  },
  {
+  "id": "43b710ed-cde3-8139-bf16-ebfcd1857484",
+  "frase": "Não faz muita falta apesar de tentar parecer que faz",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-faz-muita-falta-apesar-de-tentar-parecer-que-f-2a3342.mp3"
+ },
+ {
   "id": "43b710ed-cde3-813c-b3ef-d1098707bbb9",
   "frase": "Não está ouvindo. Está recarregando a munição",
   "autor": null,
@@ -1672,6 +2235,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "nao-esta-ouvindo-esta-recarregando-a-municao-40f73e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-813d-aa3d-d112b5c61728",
+  "frase": "Não me considere o chefe; considere-me um colega de trabalho que tem sempre razão",
+  "autor": "Bob Thaves",
+  "categorias": [
+   "Zoação",
+   "Trabalho"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nao-me-considere-o-chefe-considere-me-um-colega-de-93a60b.mp3"
  },
  {
   "id": "43b710ed-cde3-8144-ab4a-d588824bcd5d",
@@ -1715,6 +2291,19 @@
   "audio": "nos-nao-estamos-mais-pagando-impostos-para-receber-6e4311.mp3"
  },
  {
+  "id": "43b710ed-cde3-8150-8723-de4ef30f58ff",
+  "frase": "Minha vida tá fácil, deixa eu complicar ela aqui.",
+  "autor": null,
+  "categorias": [
+   "Zoação",
+   "Filosófica"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "minha-vida-ta-facil-deixa-eu-complicar-ela-aqui-ca14e6.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8157-a497-f18eb633cdf2",
   "frase": "Não é segurança, é sabor tipo segurança",
   "autor": null,
@@ -1740,6 +2329,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "muitas-vezes-ao-inves-de-gastarmos-tempo-para-econ-de5c9f.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8158-9478-cbd33562552b",
+  "frase": "Nadar pelado em água rasa",
+  "autor": null,
+  "categorias": [
+   "Zoação"
+  ],
+  "modo": "zoacao",
+  "pesada": false,
+  "favorita": false,
+  "audio": "nadar-pelado-em-agua-rasa-5e774c.mp3"
  },
  {
   "id": "43b710ed-cde3-815d-bcb2-d77e59b9b5c1",
@@ -3127,6 +3728,19 @@
   "audio": "cuidado-com-sua-bussola-moral-em-areas-cinzas-5dbaac.mp3"
  },
  {
+  "id": "43b710ed-cde3-8129-9567-fd87f35c8b13",
+  "frase": "Doação filmada",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "doacao-filmada-e42b6f.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8136-850f-dc25e8940e41",
   "frase": "\"Aumento da renda média\" muitas vezes vem junto com o aumento bem maior dos preços das coisas. Aumento da renda, sem aumento da produtividade = inflação.",
   "autor": null,
@@ -3179,6 +3793,32 @@
   "audio": "carinho-ensaiado-do-povo-b130d5.mp3"
  },
  {
+  "id": "43b710ed-cde3-8147-9a4a-fd7506760c81",
+  "frase": "Conforto não se abandona, se amplia",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "conforto-nao-se-abandona-se-amplia-486433.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8148-b51d-d81d1d1925ac",
+  "frase": "Complexo industrial da censura",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "complexo-industrial-da-censura-2d7f9b.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8148-bdb8-de675fe25a7b",
   "frase": "Se sua boca estiver aberta, você não está aprendendo. / Ninguém jamais foi despedido por escutar demais.",
   "autor": "Buda / Calvin Coolidge",
@@ -3206,6 +3846,47 @@
   "audio": "crescer-doi-955d1b.mp3"
  },
  {
+  "id": "43b710ed-cde3-8150-9686-e9ec2f4254af",
+  "frase": "20 tantos anos de PT e o pessoal precisa de auxílio-gás. O Brasil realmente desenvolveu muito.",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "20-tantos-anos-de-pt-e-o-pessoal-precisa-de-auxili-ad4951.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8150-b36a-f490953044aa",
+  "frase": "Bernie Sanders: era contra os milionários, mas depois que ficou milionário, agora é contra os bilionários",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "bernie-sanders-era-contra-os-milionarios-mas-depoi-87d735.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8151-9b33-ed3300af2f89",
+  "frase": "A militância diz que eu não posso opinar",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-militancia-diz-que-eu-nao-posso-opinar-4010e7.mp3"
+ },
+ {
   "id": "43b710ed-cde3-815b-9562-d8d88647479a",
   "frase": "Antes de discutir política, descubra se a pessoa entende o básico sobre inflação, Selic, câmbio, dívida pública e política fiscal. Se não, preserve sua paz.",
   "autor": null,
@@ -3220,6 +3901,57 @@
   "audio": "antes-de-discutir-politica-descubra-se-a-pessoa-en-1b4806.mp3"
  },
  {
+  "id": "43b710ed-cde3-815c-a715-c93f1970428c",
+  "frase": "Calma, gente. O Brasil precisa apenas de um milagre",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "calma-gente-o-brasil-precisa-apenas-de-um-milagre-136c7a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8165-abea-e8c650876adc",
+  "frase": "Coloquei os livros de Karl Marx na seção de comédia",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "coloquei-os-livros-de-karl-marx-na-secao-de-comedi-efe1b8.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8165-b58b-faa2e7993851",
+  "frase": "Às vezes pagamos um preço muito alto por saber ler",
+  "autor": null,
+  "categorias": [
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "as-vezes-pagamos-um-preco-muito-alto-por-saber-ler-171d80.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8170-ac6d-dbf3f1db672d",
+  "frase": "Calado me deito, sem processo levanto",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "calado-me-deito-sem-processo-levanto-2d30af.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8173-ae4d-e5df1d78cd31",
   "frase": "A pessoa que recebia a ajuda não aprendia nada com a situação e não evoluía e eu posava de bonzao. quem qr tirar vantagem nas minimas coisas causa problema pelas coisas menores. sempre depois me foi cobrado cada centavo e o que cedi parece que não teve relevância alguma.",
   "autor": null,
@@ -3232,6 +3964,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "a-pessoa-que-recebia-a-ajuda-nao-aprendia-nada-com-08d991.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-8173-b21a-ec3af433e1a0",
+  "frase": "Alguém escreveu uma estupidez na internet, preciso ir lá corrigir!",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "alguem-escreveu-uma-estupidez-na-internet-preciso-a29955.mp3"
  },
  {
   "id": "43b710ed-cde3-8175-b462-ccf51549335f",
@@ -3285,6 +4030,19 @@
   "audio": "a-morte-a-doenca-e-a-fome-fazendo-em-conjunto-uma-0cd699.mp3"
  },
  {
+  "id": "43b710ed-cde3-8187-9dd4-dd5a94449527",
+  "frase": "Distribuição de diploma pra semianalfabetos",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "distribuicao-de-diploma-pra-semianalfabetos-d9d4cb.mp3"
+ },
+ {
   "id": "43b710ed-cde3-8189-b756-e95a7cd422cd",
   "frase": "A bomba de hiroshima veio, mas eu acredito que não virá a de nagasaki",
   "autor": null,
@@ -3308,6 +4066,46 @@
   "pesada": false,
   "favorita": false,
   "audio": "administracao-e-fazer-as-coisas-direito-lideranca-4486ff.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818d-9190-db23a670d8e9",
+  "frase": "Acredita que o estado cria riquezas",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política",
+   "Finanças"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "acredita-que-o-estado-cria-riquezas-fc0a4e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818d-9743-ee0b33fb259c",
+  "frase": "A normativa caiu, o desejo de monitorar, não.",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-normativa-caiu-o-desejo-de-monitorar-nao-00dd28.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-818d-a120-e60aebaa8bdd",
+  "frase": "Depressão disfarçada de empoderamento",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Filosófica"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "depressao-disfarcada-de-empoderamento-83e135.mp3"
  },
  {
   "id": "43b710ed-cde3-818d-ae6c-df9b8f0010a6",
@@ -3361,6 +4159,46 @@
   "audio": "a-cada-seculo-conseguimos-resolver-mais-coisas-que-d87299.mp3"
  },
  {
+  "id": "43b710ed-cde3-8197-8bb0-fe41dc0346f8",
+  "frase": "Assim você ofende a corrupção",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "assim-voce-ofende-a-corrupcao-ab486e.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81aa-a1de-d2d89feed0ca",
+  "frase": "Briga por ver quem está mais errado",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Convivência"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "briga-por-ver-quem-esta-mais-errado-7eaed0.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81aa-b90c-c391cd168489",
+  "frase": "Banalizar o grave e criminalizar o banal",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "banalizar-o-grave-e-criminalizar-o-banal-1b489d.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81ab-9ccd-c70af99cef92",
   "frase": "A lama do se",
   "autor": null,
@@ -3371,6 +4209,18 @@
   "pesada": false,
   "favorita": false,
   "audio": "a-lama-do-se-f75848.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81ac-ba5c-fbcb0650336f",
+  "frase": "A academia brasileira de letras se compõe de 39 membros e 1 morto rotativo",
+  "autor": "Millôr Fernandes",
+  "categorias": [
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-academia-brasileira-de-letras-se-compoe-de-39-me-fefc76.mp3"
  },
  {
   "id": "43b710ed-cde3-81ac-bda1-fc882d3479ee",
@@ -3395,6 +4245,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "austero-contundente-e-o-eloquente-a74e0a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b3-97f4-e3ecf7e2436a",
+  "frase": "Avalie a conduta do cara esquecendo as condenações",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "avalie-a-conduta-do-cara-esquecendo-as-condenacoes-7d061f.mp3"
  },
  {
   "id": "43b710ed-cde3-81b4-8ca9-e3b96e7db63d",
@@ -3434,6 +4297,32 @@
   "pesada": false,
   "favorita": false,
   "audio": "do-jeito-que-a-sociedade-esta-desenhada-voce-acaba-9fdf46.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b6-9007-c7dee6675cef",
+  "frase": "Caso fizermos uma análise mais racional ponderada e assertiva, nenhuma letra da sua argumentação fica de pé",
+  "autor": null,
+  "categorias": [
+   "Convivência",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "caso-fizermos-uma-analise-mais-racional-ponderada-18cc22.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81b6-a884-f5f745da0fcb",
+  "frase": "Absorção de banalidades, passam o dia tomando nota de assuntos banais. Repetição banal de uma realidade macabra",
+  "autor": null,
+  "categorias": [
+   "Filosófica",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "absorcao-de-banalidades-passam-o-dia-tomando-nota-13dd72.mp3"
  },
  {
   "id": "43b710ed-cde3-81b8-8d9f-d6b1ea2c18ef",
@@ -3476,6 +4365,19 @@
   "audio": "devendo-deveres-33f81c.mp3"
  },
  {
+  "id": "43b710ed-cde3-81bc-a4a6-cb51a58f6fec",
+  "frase": "Decisões judiciais criativas que só chancelam absurdos",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "decisoes-judiciais-criativas-que-so-chancelam-absu-97b480.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81bd-ba6e-d572f2ee3647",
   "frase": "Às vezes o silêncio é uma benção",
   "autor": null,
@@ -3488,6 +4390,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "as-vezes-o-silencio-e-uma-bencao-89b01b.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c4-8126-ed1c54b6f368",
+  "frase": "A meia noite taxarei sua alma",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-meia-noite-taxarei-sua-alma-fd427a.mp3"
  },
  {
   "id": "43b710ed-cde3-81c4-878b-c514063d86db",
@@ -3514,6 +4429,32 @@
   "pesada": false,
   "favorita": false,
   "audio": "a-burrice-ou-ignorancia-nao-inocenta-voce-174b86.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c5-aa45-c3f8930f5324",
+  "frase": "Do \"eu não sabia\" para o \"a culpa é sua\": petrolão, mensalão, fundos de pensão, estatais, ONGs e tantos outros",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "do-eu-nao-sabia-para-o-a-culpa-e-sua-petrolao-mens-ba4e59.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81c6-bbd5-d0a35724672f",
+  "frase": "A sociedade brasileira é composta por milhões de pessoas procurando segurança e proteção. Sendo que você paga muito caro pra não ter segurança de andar na rua",
+  "autor": null,
+  "categorias": [
+   "Política",
+   "Ironia"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-sociedade-brasileira-e-composta-por-milhoes-de-p-af5cad.mp3"
  },
  {
   "id": "43b710ed-cde3-81c7-bfbe-cd5bba002b66",
@@ -3594,6 +4535,32 @@
   "audio": "confundir-os-jovens-e-persuadir-os-mais-fracos-fba7c4.mp3"
  },
  {
+  "id": "43b710ed-cde3-81df-a747-e356cb11d2a4",
+  "frase": "Bem vindo ao brasilquimenistao, onde: 1) A democracia é relativa 2) Não tem ditadura, apenas um regime desagradável 3) Seus direitos e liberdades são apenas concessões e podem ser retiradas",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "bem-vindo-ao-brasilquimenistao-onde-1-a-democracia-65d40a.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e3-b6eb-d29c3909e5b6",
+  "frase": "Por adolescente melindroso do STF",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "por-adolescente-melindroso-do-stf-38df44.mp3"
+ },
+ {
   "id": "43b710ed-cde3-81e4-a053-e6c9e808f535",
   "frase": "Alguém sempre encontrará falhas em qualquer coisa que você faça",
   "autor": null,
@@ -3606,6 +4573,19 @@
   "pesada": false,
   "favorita": false,
   "audio": "alguem-sempre-encontrara-falhas-em-qualquer-coisa-5e4b20.mp3"
+ },
+ {
+  "id": "43b710ed-cde3-81e8-86a6-f3c6081c1594",
+  "frase": "A união faz a força: pessoas de bom coração devolvendo a mercadoria ao caminhão tombado ao som de The Scientist do Coldplay. #oldButGold",
+  "autor": null,
+  "categorias": [
+   "Ironia",
+   "Política"
+  ],
+  "modo": "ironia",
+  "pesada": false,
+  "favorita": false,
+  "audio": "a-uniao-faz-a-forca-pessoas-de-bom-coracao-devolve-58d45e.mp3"
  },
  {
   "id": "43b710ed-cde3-81ee-9fdf-ec595148e764",
