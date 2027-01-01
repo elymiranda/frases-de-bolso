@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ['app/**']
   workflow_run: # depois de cada sincronização (commits do bot não disparam o "push")
-    workflows: ['Sincronizar frases do Notion', 'Editar frase (pelo app)']
+    workflows: ['Sincronizar frases do Notion', 'Editar frase (pelo app)', 'Amostras de voz']
     types: [completed]
   workflow_dispatch:
 
