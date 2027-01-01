@@ -26,7 +26,7 @@ let NOTION_DATABASE_ID = process.env.NOTION_DATABASE_ID || '43b710edcde381f0a5b6
 let GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 let MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
 let DELAY_MS = Number(process.env.DELAY_MS || 7000); // nível pago 1: 10 pedidos por minuto
-let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 10); // ritmo modesto: até 10 pedidos por execução (o limite do Gemini é ~100/dia)
+let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 95); // o limite do Gemini é ~100 pedidos por dia
 // Após uma edição pelo app, gera só as marcadas como "Nova" (rápido); o resto fica para a sincronização diária.
 let SOMENTE_NOVAS = process.env.SOMENTE_NOVAS === '1';
 // O Gemini às vezes corta a última palavra. Depois de gerar, o áudio é "escutado" (Whisper, scripts/conferir.py)
