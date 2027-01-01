@@ -26,7 +26,7 @@ let NOTION_DATABASE_ID = process.env.NOTION_DATABASE_ID || '43b710edcde381f0a5b6
 let GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 let MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
 let DELAY_MS = Number(process.env.DELAY_MS || 7000); // nível pago 1: 10 pedidos por minuto
-let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 95); // nível pago 1: 100 pedidos por dia
+let MAX_POR_EXECUCAO = Number(process.env.MAX_POR_EXECUCAO || 10); // ritmo modesto: até 10 pedidos por execução (o limite do Gemini é ~100/dia)
 // Após uma edição pelo app, gera só as marcadas como "Nova" (rápido); o resto fica para a sincronização diária.
 let SOMENTE_NOVAS = process.env.SOMENTE_NOVAS === '1';
 // O Gemini às vezes corta a última palavra. Depois de gerar, o áudio é "escutado" (Whisper, scripts/conferir.py)
@@ -40,13 +40,19 @@ let ARQUIVO_CONFERIDOS = path.join(RAIZ, 'scripts', 'finais-conferidos.json');
 let PRIORIDADE = ['serenidade', 'motivacao', 'reflexao', 'ironia', 'zoacao'];
 
 // Uma voz só (a Alnilam, escolhida no teste); o que muda entre os modos é a interpretação.
-let VOZ = process.env.GEMINI_VOZ || 'Alnilam';
+let VOZ = process.env.GEMINI_VOZ || 'Charon';
+// Muda quando a voz ou o jeito de ler mudam: os áudios passam a ser regravados aos poucos
+// (cada frase segue com o áudio antigo até o novo ficar pronto).
+let VERSAO_VOZ = 'charon-neutra-1';
+// Leitura serena, neutra e direta em todos os modos (sem sorrir, rir ou dramatizar).
+let NEUTRA = 'Leia de forma serena, neutra e direta, como um narrador tranquilo. Ritmo calmo e constante, '
+  + 'sem emoção exagerada, sem sorrir, sem rir e sem dramatizar. Apenas diga o texto com clareza e naturalidade.';
 let ESTILOS = {
-  serenidade: 'Voz suave e acolhedora, ritmo lento, com pausas naturais, quase sussurrando, como quem fala com alguém que está pegando no sono.',
-  motivacao: 'Voz firme e confiante, com energia contida e sem exagero, como um conselho sincero de um amigo no começo do dia.',
-  ironia: 'Tom seco e irônico, levemente debochado, com uma pequena pausa antes do final para a ironia aparecer. Nada de leitura neutra.',
-  zoacao: 'Tom descontraído e brincalhão, como quem conta uma piada para os amigos no bar, segurando o riso.',
-  reflexao: 'Voz calma e pensativa, ritmo pausado, como quem compartilha uma reflexão em voz alta.',
+  serenidade: NEUTRA + ' Fale um pouco mais devagar e mais baixo, com suavidade.',
+  motivacao: NEUTRA,
+  ironia: NEUTRA,
+  zoacao: NEUTRA,
+  reflexao: NEUTRA,
 };
 
 function escolherModo(categorias) {
@@ -58,12 +64,12 @@ function escolherModo(categorias) {
 }
 
 // O nome do arquivo vem do texto: se a frase for editada no Notion, ganha áudio novo.
-function nomeArquivo(frase) {
+function nomeArquivo(frase, versao = '') {
   let base = frase
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
     .slice(0, 50).replace(/-$/, '');
-  let hash = createHash('sha1').update(frase).digest('hex').slice(0, 6);
+  let hash = createHash('sha1').update(versao ? `${versao}|${frase}` : frase).digest('hex').slice(0, 6);
   return `${base || 'frase'}-${hash}`;
 }
 
@@ -261,7 +267,12 @@ async function main() {
   let todas = await lerFrasesDoNotion();
   let validas = todas
     .filter((f) => f.frase && f.categorias.length && !f.categorias.includes('Revisar') && !/https?:\/\//.test(f.frase))
-    .map((f) => ({ ...f, modo: escolherModo(f.categorias), audio: `${nomeArquivo(f.frase)}.${ext}` }));
+    .map((f) => ({
+      ...f,
+      modo: escolherModo(f.categorias),
+      audio: `${nomeArquivo(f.frase, VERSAO_VOZ)}.${ext}`, // áudio na voz atual
+      antigo: `${nomeArquivo(f.frase)}.${ext}`, // áudio da voz anterior (Alnilam), enquanto não for regravado
+    }));
   console.log(`${todas.length} frases no Notion, ${validas.length} entram no app.`);
 
   let conferidos = new Set(JSON.parse(await readFile(ARQUIVO_CONFERIDOS, 'utf8').catch(() => '[]')));
@@ -271,12 +282,16 @@ async function main() {
   );
   let pendentes = [];
   let aConferir = [];
+  let aMigrar = 0;
   for (let f of validas) {
-    let arquivo = path.join(PASTA_AUDIOS, f.audio);
-    let tem = await existe(arquivo);
-    if (f.nova || (!SOMENTE_NOVAS && !tem)) pendentes.push(f);
-    else if (tem && !SOMENTE_NOVAS && conferidor && !conferidos.has(f.audio)) aConferir.push(f);
+    let tem = await existe(path.join(PASTA_AUDIOS, f.audio));
+    f.temAntigo = !tem && (await existe(path.join(PASTA_AUDIOS, f.antigo)));
+    if (f.nova || (!SOMENTE_NOVAS && !tem)) {
+      if (!f.nova && f.temAntigo) { f.migrar = true; aMigrar++; }
+      pendentes.push(f);
+    } else if (tem && !SOMENTE_NOVAS && conferidor && !conferidos.has(f.audio)) aConferir.push(f);
   }
+  if (aMigrar) console.log(`${aMigrar} frases ainda estão na voz anterior e vão ser regravadas aos poucos.`);
   // Áudios antigos ainda não conferidos: os cortados entram na fila para regravar (uma vez só).
   if (aConferir.length) {
     console.log(`Conferindo ${aConferir.length} áudios já existentes…`);
@@ -289,14 +304,15 @@ async function main() {
     }
     console.log(`${cortadas} de ${aConferir.length} estão com o final cortado e vão ser regravados.`);
   }
-  // Ordem: "Nova" primeiro, depois as cortadas, depois as que faltam (por modo).
-  pendentes.sort((a, b) => (b.nova - a.nova) || ((b.regravar || 0) - (a.regravar || 0)) || (PRIORIDADE.indexOf(a.modo) - PRIORIDADE.indexOf(b.modo)));
+  // Ordem: "Nova", cortadas, sem áudio nenhum, e por último as que só trocam de voz (por modo).
+  pendentes.sort((a, b) => (b.nova - a.nova) || ((b.regravar || 0) - (a.regravar || 0))
+    || ((a.migrar || 0) - (b.migrar || 0)) || (PRIORIDADE.indexOf(a.modo) - PRIORIDADE.indexOf(b.modo)));
   console.log(`${pendentes.length} precisam de áudio${pendentes.length > MAX_POR_EXECUCAO ? ` (faço ${MAX_POR_EXECUCAO} agora, o resto na próxima)` : ''}.\n`);
 
   let geradas = 0, falhas = 0;
   for (let [i, f] of pendentes.entries()) {
     if (pedidos >= MAX_POR_EXECUCAO) { console.log(`\nLimite de ${MAX_POR_EXECUCAO} pedidos nesta execução; o resto fica para a próxima.`); break; }
-    console.log(`[${i + 1}/${pendentes.length}]${f.regravar ? ' (regravando)' : ''} (${f.modo}) ${f.frase.slice(0, 70)}`);
+    console.log(`[${i + 1}/${pendentes.length}]${f.regravar ? ' (regravando)' : f.migrar ? ' (voz nova)' : ''} (${f.modo}) ${f.frase.slice(0, 70)}`);
     try {
       let destino = path.join(PASTA_AUDIOS, f.audio);
       let salvar = async (wav) => {
@@ -322,17 +338,19 @@ async function main() {
     await esperar(DELAY_MS);
   }
 
-  // O app só lista frases que já têm áudio.
+  // O app só lista frases que já têm áudio (o novo; enquanto não houver, o da voz anterior).
   let noApp = [];
+  let usados = new Set(validas.map((f) => f.audio));
   for (let f of validas) {
-    if (await existe(path.join(PASTA_AUDIOS, f.audio))) {
-      noApp.push({ id: f.id, frase: f.frase, autor: f.autor, categorias: f.categorias, modo: f.modo, pesada: f.pesada, favorita: f.favorita, audio: f.audio });
-    }
+    let audio = (await existe(path.join(PASTA_AUDIOS, f.audio))) ? f.audio
+      : (await existe(path.join(PASTA_AUDIOS, f.antigo))) ? f.antigo : null;
+    if (!audio) continue;
+    usados.add(audio);
+    noApp.push({ id: f.id, frase: f.frase, autor: f.autor, categorias: f.categorias, modo: f.modo, pesada: f.pesada, favorita: f.favorita, audio });
   }
   await writeFile(ARQUIVO_FRASES, JSON.stringify(noApp, null, 1) + '\n');
 
-  // Áudios de frases apagadas ou editadas no Notion saem do repositório.
-  let usados = new Set(validas.map((f) => f.audio));
+  // Áudios de frases apagadas/editadas no Notion, e os da voz anterior já substituídos, saem do repositório.
   let removidos = 0;
   for (let arq of await readdir(PASTA_AUDIOS)) {
     if (/\.(mp3|wav)$/.test(arq) && !usados.has(arq)) { await unlink(path.join(PASTA_AUDIOS, arq)); removidos++; }
